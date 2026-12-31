@@ -14,13 +14,13 @@
       "date": "2026-12-21",
       "type": "AT",
       "payout": "97.8〜110.6%",
-      "source": "https://p-town.dmm.com/machines/5131",
-      "checked": "2026-12-31",
+      "source": "https://1geki.jp/slot/l_bluereflection/",
+      "checked": "2027-01-01",
       "cards": [
         {
           "cat": "設定示唆",
           "title": "フリスペ！メーターのメール",
-          "body": "コメントに奇・偶の文字があれば対応する設定の示唆。金文字は高設定示唆。履歴はメニューで確認できる。",
+          "body": "メッセージに奇・偶の字が含まれるものは対応する設定の示唆。高設定・次回ゾーン・恩恵の告知もある。履歴はメニューで確認できる。",
           "tags": [
             "メール",
             "フリスペ",
@@ -32,7 +32,7 @@
             "メーター",
             "フリスペ！メーター"
           ],
-          "source": "https://p-town.dmm.com/machines/5131#anc-title-96391",
+          "source": "https://1geki.jp/slot/l_bluereflection/6/#:~:text=%E3%83%95%E3%83%AA%E3%82%B9%E3%83%9A%EF%BC%81%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%81%AE%E7%A4%BA%E5%94%86",
           "sourceType": "section",
           "terms": [
             {
@@ -41,8 +41,29 @@
               "cue": "メーターが満タンになった後のメール画面。メニューで前回の内容も確認できる。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/5131#anc-title-96391"
+                  "label": "一撃：メーターの位置と履歴",
+                  "url": "https://1geki.jp/slot/l_bluereflection/49/#:~:text=%E3%83%95%E3%83%AA%E3%82%B9%E3%83%9A%EF%BC%81%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC"
+                },
+                {
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_bluereflection/6/#:~:text=%E3%83%95%E3%83%AA%E3%82%B9%E3%83%9A%EF%BC%81%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%81%AE%E7%A4%BA%E5%94%86"
+                }
+              ],
+              "images": [
+                {
+                  "label": "リール右側のメーター",
+                  "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou17.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_bluereflection/49/"
+                },
+                {
+                  "label": "メッセージ開封",
+                  "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou18.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_bluereflection/49/"
+                },
+                {
+                  "label": "奇数設定示唆のメッセージ例",
+                  "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou62.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_bluereflection/6/"
                 }
               ]
             }
@@ -60,7 +81,7 @@
             "リセット",
             "CZ・スルー"
           ],
-          "source": "https://p-town.dmm.com/machines/5131#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "source": "https://1geki.jp/slot/l_bluereflection/3/",
           "sourceType": "section",
           "terms": [
             {
@@ -69,8 +90,8 @@
               "cue": "ゲーム数表示と連続失敗数を別々に確認する。",
               "references": [
                 {
-                  "label": "用語・条件の詳しい出典を見る",
-                  "url": "https://p-town.dmm.com/machines/5131#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_bluereflection/3/"
                 }
               ]
             }
@@ -89,7 +110,7 @@
             "画像",
             "白フラッシュ・押し順"
           ],
-          "source": "https://p-town.dmm.com/machines/5131#anc-title-96343",
+          "source": "https://1geki.jp/slot/l_bluereflection/2/#:~:text=%E9%80%9A%E5%B8%B8%E6%99%82%E3%81%AE%E6%89%93%E3%81%A1%E6%96%B9",
           "sourceType": "section",
           "terms": [
             {
@@ -98,8 +119,12 @@
               "cue": "通常時の話とAT中などの例外を区別する。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/5131#anc-title-96343"
+                  "label": "一撃：白フラッシュ時の実機画像",
+                  "url": "https://1geki.jp/slot/l_bluereflection/63/"
+                },
+                {
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_bluereflection/2/#:~:text=%E9%80%9A%E5%B8%B8%E6%99%82%E3%81%AE%E6%89%93%E3%81%A1%E6%96%B9"
                 }
               ]
             }
@@ -121,9 +146,8 @@
             "AT",
             "バトル"
           ],
-          "source": "https://p-town.dmm.com/upload/machines/5131/flow.jpg?t=1798738538",
-          "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5131",
+          "source": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+          "sourceType": "section",
           "terms": [
             {
               "name": "CZ・AT",
@@ -131,8 +155,8 @@
               "cue": "機種の流れを図で確認できる。",
               "references": [
                 {
-                  "label": "ゲームフローの参考画像（元サイト）",
-                  "url": "https://p-town.dmm.com/upload/machines/5131/flow.jpg?t=1798738538"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
                 }
               ]
             }
@@ -140,10 +164,11 @@
         }
       ],
       "sections": {
-        "設定示唆": "https://p-town.dmm.com/machines/5131#anc-point",
-        "天井・やめ時": "https://p-town.dmm.com/machines/5131#anc-zone",
-        "打ち方": "https://p-town.dmm.com/machines/5131#anc-stroke",
-        "演出・モード": "https://p-town.dmm.com/machines/5131#anc-capture_normal"
+        "設定示唆": "https://1geki.jp/slot/l_bluereflection/6/",
+        "天井・やめ時": "https://1geki.jp/slot/l_bluereflection/3/",
+        "打ち方": "https://1geki.jp/slot/l_bluereflection/2/",
+        "演出・モード": "https://1geki.jp/slot/l_bluereflection/49/",
+        "ゲーム性": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
       },
       "ceiling": {
         "modes": [
@@ -188,7 +213,7 @@
             "note": ""
           }
         ],
-        "source": "https://p-town.dmm.com/machines/5131#anc-category-ceiling"
+        "source": "https://1geki.jp/slot/l_bluereflection/3/"
       }
     },
     {
@@ -203,9 +228,8 @@
       "date": "2026-12-07",
       "type": "A＋ART",
       "payout": "97.9〜110.8%（完全攻略時）",
-      "source": "https://p-town.dmm.com/machines/5101",
-      "official": "https://www.sammy.co.jp/japanese/news/detail/?id=306",
-      "checked": "2026-12-31",
+      "source": "https://1geki.jp/slot/l_twinangel2/",
+      "checked": "2027-01-01",
       "cards": [
         {
           "cat": "天井・やめ時",
@@ -216,7 +240,7 @@
             "ハマり",
             "ゲーム数"
           ],
-          "source": "https://p-town.dmm.com/machines/5101#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "source": "https://1geki.jp/slot/l_twinangel2/3/#:~:text=%E5%A4%A9%E4%BA%95",
           "sourceType": "section",
           "terms": [
             {
@@ -225,8 +249,8 @@
               "cue": "何ゲーム回しても天井到達による当たりは設定されていない。",
               "references": [
                 {
-                  "label": "用語・条件の詳しい出典を見る",
-                  "url": "https://p-town.dmm.com/machines/5101#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_twinangel2/3/#:~:text=%E5%A4%A9%E4%BA%95"
                 }
               ]
             }
@@ -244,7 +268,7 @@
             "ART",
             "純ハズレ"
           ],
-          "source": "https://p-town.dmm.com/machines/5101#anc-title-96093",
+          "source": "https://1geki.jp/slot/l_twinangel2/0/#:~:text=ART%E4%B8%AD%E3%81%AE%E7%B4%94%E3%83%8F%E3%82%BA%E3%83%AC%E7%A2%BA%E7%8E%87",
           "sourceType": "section",
           "terms": [
             {
@@ -253,8 +277,8 @@
               "cue": "リールの停止形や内部ボーナス成立の有無を区別する。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/5101#anc-title-96093"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_twinangel2/0/#:~:text=ART%E4%B8%AD%E3%81%AE%E7%B4%94%E3%83%8F%E3%82%BA%E3%83%AC%E7%A2%BA%E7%8E%87"
                 }
               ]
             }
@@ -271,7 +295,7 @@
             "ボーナス",
             "異色BIG・ロリロリBIG"
           ],
-          "source": "https://p-town.dmm.com/machines/5101#anc-title-96091",
+          "source": "https://1geki.jp/slot/l_twinangel2/69/#:~:text=%E3%83%AD%E3%83%AA%E3%83%AD%E3%83%AABIG",
           "sourceType": "section",
           "terms": [
             {
@@ -280,8 +304,20 @@
               "cue": "異色BIG当選・昇格の場面で確認する。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/5101#anc-title-96091"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_twinangel2/69/#:~:text=%E3%83%AD%E3%83%AA%E3%83%AD%E3%83%AABIG"
+                }
+              ],
+              "images": [
+                {
+                  "label": "ロリロリBIG突入時",
+                  "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou28.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_twinangel2/"
+                },
+                {
+                  "label": "ロリロリBIG中の背景例",
+                  "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou29.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_twinangel2/"
                 }
               ]
             }
@@ -303,9 +339,8 @@
             "ボーナス",
             "ART抽選・消化"
           ],
-          "source": "https://p-town.dmm.com/upload/machines/5101/flow.jpg?t=1798738531",
-          "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5101",
+          "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+          "sourceType": "section",
           "terms": [
             {
               "name": "A＋ART",
@@ -313,8 +348,8 @@
               "cue": "通常時・ボーナス・ARTへの移行を図で確認。",
               "references": [
                 {
-                  "label": "ゲームフローの参考画像（元サイト）",
-                  "url": "https://p-town.dmm.com/upload/machines/5101/flow.jpg?t=1798738531"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
                 }
               ]
             }
@@ -322,15 +357,16 @@
         }
       ],
       "sections": {
-        "設定示唆": "https://p-town.dmm.com/machines/5101#anc-point",
-        "天井・やめ時": "https://p-town.dmm.com/machines/5101#anc-zone",
-        "打ち方": "https://p-town.dmm.com/machines/5101#anc-stroke",
-        "演出・モード": "https://p-town.dmm.com/machines/5101#anc-capture_normal"
+        "設定示唆": "https://1geki.jp/slot/l_twinangel2/0/",
+        "天井・やめ時": "https://1geki.jp/slot/l_twinangel2/3/",
+        "打ち方": "https://1geki.jp/slot/l_twinangel2/2/",
+        "演出・モード": "https://1geki.jp/slot/l_twinangel2/0/",
+        "ゲーム性": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
       },
       "ceiling": {
         "none": true,
         "note": "ゲーム数天井は搭載されていません。",
-        "source": "https://p-town.dmm.com/machines/5101#anc-category-ceiling"
+        "source": "https://1geki.jp/slot/l_twinangel2/3/"
       }
     },
     {
@@ -345,8 +381,8 @@
       "date": "2026-12-07",
       "type": "AT",
       "payout": "97.5〜112.5%",
-      "source": "https://p-town.dmm.com/machines/5109",
-      "checked": "2026-12-31",
+      "source": "https://1geki.jp/slot/l_zegapain3/",
+      "checked": "2027-01-01",
       "cards": [
         {
           "cat": "設定示唆",
@@ -360,7 +396,7 @@
             "示唆",
             "画像"
           ],
-          "source": "https://p-town.dmm.com/machines/5109#anc-title-96085",
+          "source": "https://1geki.jp/slot/l_zegapain3/49/#:~:text=%E3%82%B5%E3%83%96%E6%B6%B2%E6%99%B6%E3%82%AD%E3%83%A3%E3%83%A9%E7%B4%B9%E4%BB%8B",
           "sourceType": "section",
           "terms": [
             {
@@ -369,8 +405,15 @@
               "cue": "サブ液晶に表示される人物と連続回数を確認。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/5109#anc-title-96085"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_zegapain3/49/#:~:text=%E3%82%B5%E3%83%96%E6%B6%B2%E6%99%B6%E3%82%AD%E3%83%A3%E3%83%A9%E7%B4%B9%E4%BB%8B"
+                }
+              ],
+              "images": [
+                {
+                  "label": "サブ液晶のキャラ表示例",
+                  "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou04.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_zegapain3/49/"
                 }
               ]
             }
@@ -389,7 +432,7 @@
             "画面",
             "エピソード・直撃"
           ],
-          "source": "https://p-town.dmm.com/machines/5109#anc-title-95862",
+          "source": "https://1geki.jp/slot/l_zegapain3/69/#:~:text=%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E3%81%AE%E7%A8%AE%E9%A1%9E",
           "sourceType": "section",
           "terms": [
             {
@@ -398,8 +441,20 @@
               "cue": "エピソード開始時のタイトル・番号に注目する。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/5109#anc-title-95862"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_zegapain3/69/#:~:text=%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E3%81%AE%E7%A8%AE%E9%A1%9E"
+                }
+              ],
+              "images": [
+                {
+                  "label": "エピソード06・幻体",
+                  "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou61.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_zegapain3/69/"
+                },
+                {
+                  "label": "エピソード26・森羅万象・前編",
+                  "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou65.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_zegapain3/69/"
                 }
               ]
             }
@@ -418,7 +473,7 @@
             "ゲーム数",
             "CZ間・CZスルー"
           ],
-          "source": "https://p-town.dmm.com/machines/5109#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "source": "https://1geki.jp/slot/l_zegapain3/3/",
           "sourceType": "section",
           "terms": [
             {
@@ -427,8 +482,8 @@
               "cue": "液晶のCZ間カウンターと、通常時ゲーム数を区別する。",
               "references": [
                 {
-                  "label": "用語・条件の詳しい出典を見る",
-                  "url": "https://p-town.dmm.com/machines/5109#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_zegapain3/3/"
                 }
               ]
             }
@@ -451,9 +506,8 @@
             "ボーナス",
             "ゼーガシステム"
           ],
-          "source": "https://p-town.dmm.com/upload/machines/5109/flow.jpg?t=1798738533",
-          "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5109",
+          "source": "https://1geki.jp/slot/l_zegapain3/81/",
+          "sourceType": "section",
           "terms": [
             {
               "name": "ゼーガシステム",
@@ -461,8 +515,8 @@
               "cue": "ボーナスが終わった後の流れ・画面名を確認する。",
               "references": [
                 {
-                  "label": "ゲームフローの参考画像（元サイト）",
-                  "url": "https://p-town.dmm.com/upload/machines/5109/flow.jpg?t=1798738533"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_zegapain3/81/"
                 }
               ]
             }
@@ -470,10 +524,11 @@
         }
       ],
       "sections": {
-        "設定示唆": "https://p-town.dmm.com/machines/5109#anc-point",
-        "天井・やめ時": "https://p-town.dmm.com/machines/5109#anc-zone",
-        "打ち方": "https://p-town.dmm.com/machines/5109#anc-stroke",
-        "演出・モード": "https://p-town.dmm.com/machines/5109#anc-capture_normal"
+        "設定示唆": "https://1geki.jp/slot/l_zegapain3/0/",
+        "天井・やめ時": "https://1geki.jp/slot/l_zegapain3/3/",
+        "打ち方": "https://1geki.jp/slot/l_zegapain3/2/",
+        "演出・モード": "https://1geki.jp/slot/l_zegapain3/49/",
+        "ゲーム性": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
       },
       "ceiling": {
         "modes": [
@@ -532,21 +587,21 @@
             "note": ""
           },
           {
-            "label": "ハル決戦敗北後・ゼーガシステム抜け後",
+            "label": "ハル決戦敗北後のゼーガシステム転落時",
             "rules": [
               {
-                "label": "ボーナス間ゲーム数",
+                "label": "CZ間ゲーム数",
                 "unit": "G",
                 "limit": 200,
                 "extra": "＋α",
-                "note": ""
+                "note": "CZ間の短縮条件"
               }
             ],
             "note": "該当状態が確認できた場合のみ。"
           }
         ],
         "note": "液晶のCZ間ゲーム数と通常時ゲーム数は別。",
-        "source": "https://p-town.dmm.com/machines/5109#anc-category-ceiling"
+        "source": "https://1geki.jp/slot/l_zegapain3/3/"
       }
     },
     {
@@ -562,8 +617,8 @@
       "date": "2026-10-05",
       "type": "AT",
       "payout": "97.5〜112.4%",
-      "source": "https://p-town.dmm.com/machines/5095",
-      "checked": "2026-12-31",
+      "source": "https://1geki.jp/slot/l_mh_sun/",
+      "checked": "2027-01-01",
       "cards": [
         {
           "cat": "設定示唆",
@@ -577,7 +632,7 @@
             "設定6",
             "画像"
           ],
-          "source": "https://p-town.dmm.com/machines/5095#anc-title-94865",
+          "source": "https://1geki.jp/slot/l_mh_sun/83/#:~:text=3G%E7%9B%AE%E3%82%AB%E3%83%83%E3%83%88%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3",
           "sourceType": "section",
           "terms": [
             {
@@ -586,8 +641,19 @@
               "cue": "盟勇クエストの討伐パート3G目のカットインを確認。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/5095#anc-title-94865"
+                  "label": "一撃：エンタライオンの外見（終了画面の例）",
+                  "url": "https://1geki.jp/slot/l_mh_sun/6/#:~:text=AT%E7%B5%82%E4%BA%86%E7%94%BB%E9%9D%A2"
+                },
+                {
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_mh_sun/83/#:~:text=3G%E7%9B%AE%E3%82%AB%E3%83%83%E3%83%88%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3"
+                }
+              ],
+              "images": [
+                {
+                  "label": "エンタライオンの外見（終了画面の例・カットインとは別）",
+                  "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_ekishou105.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_mh_sun/6/"
                 }
               ]
             }
@@ -603,7 +669,7 @@
             "確率",
             "設定差"
           ],
-          "source": "https://p-town.dmm.com/machines/5095#anc-title-94693",
+          "source": "https://1geki.jp/slot/l_mh_sun/0/#:~:text=%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AF%E3%82%BE%E3%83%BC%E3%83%B3",
           "sourceType": "section",
           "terms": [
             {
@@ -612,8 +678,8 @@
               "cue": "CZの種類ごとの当選確率は解析表で確認できる。",
               "references": [
                 {
-                  "label": "用語・条件の詳しい出典を見る",
-                  "url": "https://p-town.dmm.com/machines/5095#anc-title-94693"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_mh_sun/0/#:~:text=%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AF%E3%82%BE%E3%83%BC%E3%83%B3"
                 }
               ]
             }
@@ -636,9 +702,8 @@
             "AT",
             "盟勇クエスト"
           ],
-          "source": "https://p-town.dmm.com/upload/machines/5095/flow.jpg?t=1798738540",
-          "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5095",
+          "source": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+          "sourceType": "section",
           "terms": [
             {
               "name": "サンブレイクラッシュ",
@@ -646,8 +711,8 @@
               "cue": "通常時からCZ、ATへの流れを図で確認する。",
               "references": [
                 {
-                  "label": "ゲームフローの参考画像（元サイト）",
-                  "url": "https://p-town.dmm.com/upload/machines/5095/flow.jpg?t=1798738540"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
                 }
               ]
             }
@@ -667,7 +732,7 @@
             "AT終了画面・アイキャッチ"
           ],
           "kind": "link",
-          "source": "https://p-town.dmm.com/machines/5095#anc-title-94173",
+          "source": "https://1geki.jp/slot/l_mh_sun/6/#:~:text=AT%E7%B5%82%E4%BA%86%E7%94%BB%E9%9D%A2",
           "sourceType": "section",
           "terms": [
             {
@@ -676,8 +741,19 @@
               "cue": "表示されたキャラや絵柄・タイミングを記録し、出典のパターンと照合。",
               "references": [
                 {
-                  "label": "用語・条件の詳しい出典を見る",
-                  "url": "https://p-town.dmm.com/machines/5095#anc-title-94173"
+                  "label": "一撃：設定示唆のまとめ",
+                  "url": "https://1geki.jp/slot/l_mh_sun/0/"
+                },
+                {
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_mh_sun/6/#:~:text=AT%E7%B5%82%E4%BA%86%E7%94%BB%E9%9D%A2"
+                }
+              ],
+              "images": [
+                {
+                  "label": "エンタライオンの終了画面",
+                  "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_ekishou105.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_mh_sun/6/"
                 }
               ]
             }
@@ -695,7 +771,7 @@
             "狙い目",
             "AT間・CZ間・CZスルー"
           ],
-          "source": "https://p-town.dmm.com/machines/5095#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "source": "https://1geki.jp/slot/l_mh_sun/3/#:~:text=%E5%A4%A9%E4%BA%95",
           "sourceType": "section",
           "terms": [
             {
@@ -704,8 +780,8 @@
               "cue": "機種によって別の上限が設定される。",
               "references": [
                 {
-                  "label": "用語・条件の詳しい出典を見る",
-                  "url": "https://p-town.dmm.com/machines/5095#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_mh_sun/3/#:~:text=%E5%A4%A9%E4%BA%95"
                 }
               ]
             }
@@ -713,10 +789,11 @@
         }
       ],
       "sections": {
-        "設定示唆": "https://p-town.dmm.com/machines/5095#anc-point",
-        "天井・やめ時": "https://p-town.dmm.com/machines/5095#anc-zone",
-        "打ち方": "https://p-town.dmm.com/machines/5095#anc-stroke",
-        "演出・モード": "https://p-town.dmm.com/machines/5095#anc-capture_normal"
+        "設定示唆": "https://1geki.jp/slot/l_mh_sun/0/",
+        "天井・やめ時": "https://1geki.jp/slot/l_mh_sun/3/",
+        "打ち方": "https://1geki.jp/slot/l_mh_sun/2/",
+        "演出・モード": "https://1geki.jp/slot/l_mh_sun/6/",
+        "ゲーム性": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
       },
       "ceiling": {
         "modes": [
@@ -749,7 +826,7 @@
           }
         ],
         "note": "設定変更に関する追加条件は元記事のリセット仕様を参照。",
-        "source": "https://p-town.dmm.com/machines/5095#anc-category-ceiling"
+        "source": "https://1geki.jp/slot/l_mh_sun/3/"
       }
     },
     {
@@ -764,13 +841,13 @@
       "date": "2026-09-07",
       "type": "AT",
       "payout": "97.7〜114.9%",
-      "source": "https://p-town.dmm.com/machines/5065",
-      "checked": "2026-12-30",
+      "source": "https://1geki.jp/slot/l_kanokari/",
+      "checked": "2027-01-01",
       "cards": [
         {
           "cat": "天井・やめ時",
           "title": "ボーナス間の上限",
-          "body": "REG後800G、BIG後1000G、設定変更後600G。REG連続回数にも上限抽選がある（最大6回）。",
+          "body": "REG後800G＋α、BIG後1000G＋α、設定変更後600G＋αで救済発動。REG連続回数による条件も出典で確認。",
           "tags": [
             "天井",
             "REG",
@@ -780,7 +857,7 @@
             "スルー",
             "REG・BIG"
           ],
-          "source": "https://p-town.dmm.com/machines/5065#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "source": "https://1geki.jp/slot/l_kanokari/3/#:~:text=%E5%A4%A9%E4%BA%95",
           "sourceType": "section",
           "terms": [
             {
@@ -789,8 +866,8 @@
               "cue": "前回ボーナスの種類によって天井条件が異なるため、履歴で確認。",
               "references": [
                 {
-                  "label": "用語・条件の詳しい出典を見る",
-                  "url": "https://p-town.dmm.com/machines/5065#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_kanokari/3/#:~:text=%E5%A4%A9%E4%BA%95"
                 }
               ]
             }
@@ -807,7 +884,7 @@
             "設定差",
             "ユメカノモード・引き戻し"
           ],
-          "source": "https://p-town.dmm.com/machines/5065#anc-title-94101",
+          "source": "https://1geki.jp/slot/l_kanokari/53/#:~:text=%E3%83%A6%E3%83%A1%E3%82%AB%E3%83%8E%E3%83%A2%E3%83%BC%E3%83%89",
           "sourceType": "section",
           "terms": [
             {
@@ -816,8 +893,15 @@
               "cue": "引き戻し区間の種類を確認する。モードが不明なら断定しない。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/5065#anc-title-94101"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_kanokari/53/#:~:text=%E3%83%A6%E3%83%A1%E3%82%AB%E3%83%8E%E3%83%A2%E3%83%BC%E3%83%89"
+                }
+              ],
+              "images": [
+                {
+                  "label": "ユメカノモードの紫色の発光",
+                  "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_ekishou34.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_kanokari/53/"
                 }
               ]
             }
@@ -836,7 +920,7 @@
             "画像",
             "リール・ナビ"
           ],
-          "source": "https://p-town.dmm.com/machines/5065#anc-title-93487",
+          "source": "https://1geki.jp/slot/l_kanokari/2/#:~:text=%E9%80%9A%E5%B8%B8%E6%99%82%E3%81%AE%E6%89%93%E3%81%A1%E6%96%B9",
           "sourceType": "section",
           "terms": [
             {
@@ -845,8 +929,8 @@
               "cue": "実際のリール停止形と押し順を出典画像で確認できる。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/5065#anc-title-93487"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_kanokari/2/#:~:text=%E9%80%9A%E5%B8%B8%E6%99%82%E3%81%AE%E6%89%93%E3%81%A1%E6%96%B9"
                 }
               ]
             }
@@ -869,9 +953,8 @@
             "ボーナス",
             "1Gレンチャンス"
           ],
-          "source": "https://p-town.dmm.com/upload/machines/5065/flow.jpg?t=1798738543",
-          "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5065",
+          "source": "https://1geki.jp/slot/l_kanokari/81/",
+          "sourceType": "section",
           "terms": [
             {
               "name": "1Gレンチャンス",
@@ -879,8 +962,8 @@
               "cue": "ボーナス終了後のゲームフローで位置を確認。",
               "references": [
                 {
-                  "label": "ゲームフローの参考画像（元サイト）",
-                  "url": "https://p-town.dmm.com/upload/machines/5065/flow.jpg?t=1798738543"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_kanokari/81/"
                 }
               ]
             }
@@ -888,10 +971,11 @@
         }
       ],
       "sections": {
-        "設定示唆": "https://p-town.dmm.com/machines/5065#anc-point",
-        "天井・やめ時": "https://p-town.dmm.com/machines/5065#anc-zone",
-        "打ち方": "https://p-town.dmm.com/machines/5065#anc-stroke",
-        "演出・モード": "https://p-town.dmm.com/machines/5065#anc-capture_normal"
+        "設定示唆": "https://1geki.jp/slot/l_kanokari/0/",
+        "天井・やめ時": "https://1geki.jp/slot/l_kanokari/3/",
+        "打ち方": "https://1geki.jp/slot/l_kanokari/2/",
+        "演出・モード": "https://1geki.jp/slot/l_kanokari/53/",
+        "ゲーム性": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
       },
       "ceiling": {
         "modes": [
@@ -902,7 +986,7 @@
                 "label": "ボーナス間ゲーム数",
                 "unit": "G",
                 "limit": 800,
-                "extra": "",
+                "extra": "＋α",
                 "note": ""
               },
               {
@@ -922,7 +1006,7 @@
                 "label": "ボーナス間ゲーム数",
                 "unit": "G",
                 "limit": 1000,
-                "extra": "",
+                "extra": "＋α",
                 "note": ""
               }
             ],
@@ -935,14 +1019,14 @@
                 "label": "ボーナス間ゲーム数",
                 "unit": "G",
                 "limit": 600,
-                "extra": "",
+                "extra": "＋α",
                 "note": ""
               }
             ],
             "note": ""
           }
         ],
-        "source": "https://p-town.dmm.com/machines/5065#anc-category-ceiling"
+        "source": "https://1geki.jp/slot/l_kanokari/3/"
       }
     },
     {
@@ -958,7 +1042,7 @@
       "date": "2026-08-03",
       "type": "AT",
       "payout": "97.9〜113.3%",
-      "source": "https://p-town.dmm.com/machines/5053",
+      "source": "https://1geki.jp/slot/l_toaru_index2/",
       "checked": "2027-01-01",
       "cards": [
         {
@@ -977,9 +1061,8 @@
             "AT",
             "バトル"
           ],
-          "source": "https://p-town.dmm.com/upload/machines/5053/flow.jpg?t=1798738545",
-          "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5053",
+          "source": "https://1geki.jp/slot/l_toaru_index2/45/",
+          "sourceType": "section",
           "terms": [
             {
               "name": "幻想リプレイ",
@@ -987,8 +1070,8 @@
               "cue": "発生後の変換状態と通常の抽選を区別する。",
               "references": [
                 {
-                  "label": "ゲームフローの参考画像（元サイト）",
-                  "url": "https://p-town.dmm.com/upload/machines/5053/flow.jpg?t=1798738545"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_toaru_index2/45/"
                 }
               ]
             }
@@ -1010,7 +1093,7 @@
             "藤丸コイン・終了画面"
           ],
           "kind": "link",
-          "source": "https://p-town.dmm.com/machines/5053#anc-title-92567",
+          "source": "https://1geki.jp/slot/l_toaru_index2/0/#:~:text=%E8%97%A4%E4%B8%B8%E3%82%B3%E3%82%A4%E3%83%B3",
           "sourceType": "section",
           "terms": [
             {
@@ -1019,8 +1102,28 @@
               "cue": "コインと終了画面は別の示唆なので、実際の画像と表示場面を照合。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/5053#anc-title-92567"
+                  "label": "一撃：アイキャッチ一覧",
+                  "url": "https://1geki.jp/slot/l_toaru_index2/53/#:~:text=%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81"
+                },
+                {
+                  "label": "一撃：AT・CZ終了画面の画像一覧",
+                  "url": "https://1geki.jp/slot/l_toaru_index2/7/#:~:text=AT%E7%B5%82%E4%BA%86%E7%94%BB%E9%9D%A2"
+                },
+                {
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_toaru_index2/0/#:~:text=%E8%97%A4%E4%B8%B8%E3%82%B3%E3%82%A4%E3%83%B3"
+                }
+              ],
+              "images": [
+                {
+                  "label": "藤丸コイン・DANGER柄",
+                  "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_ekishou78.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_toaru_index2/0/"
+                },
+                {
+                  "label": "AT終了画面・当麻とインデックス",
+                  "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_ekishou133.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_toaru_index2/7/"
                 }
               ]
             }
@@ -1041,7 +1144,7 @@
             "表示ゲーム数・実ゲーム数"
           ],
           "kind": "link",
-          "source": "https://p-town.dmm.com/machines/5053#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "source": "https://1geki.jp/slot/l_toaru_index2/3/#:~:text=%E5%A4%A9%E4%BA%95",
           "sourceType": "section",
           "terms": [
             {
@@ -1050,8 +1153,15 @@
               "cue": "本機は右下と左上の数値を区別して確認する。",
               "references": [
                 {
-                  "label": "用語・条件の詳しい出典を見る",
-                  "url": "https://p-town.dmm.com/machines/5053#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_toaru_index2/3/#:~:text=%E5%A4%A9%E4%BA%95"
+                }
+              ],
+              "images": [
+                {
+                  "label": "左上＝実ゲーム数・右下＝液晶ゲーム数",
+                  "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_ekishou79.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_toaru_index2/3/"
                 }
               ]
             }
@@ -1067,7 +1177,7 @@
             "モード",
             "画像"
           ],
-          "source": "https://p-town.dmm.com/machines/5053#anc-title-92845",
+          "source": "https://1geki.jp/slot/l_toaru_index2/53/#:~:text=%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81",
           "kind": "link",
           "terms": [
             {
@@ -1076,19 +1186,28 @@
               "cue": "画像の種類だけでなく発生したタイミングも出典で照合する。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/5053#anc-title-92845"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_toaru_index2/53/#:~:text=%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81"
+                }
+              ],
+              "images": [
+                {
+                  "label": "アイキャッチ・打ち止め",
+                  "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_ekishou143.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_toaru_index2/53/"
                 }
               ]
             }
-          ]
+          ],
+          "sourceType": "section"
         }
       ],
       "sections": {
-        "設定示唆": "https://p-town.dmm.com/machines/5053#anc-point",
-        "天井・やめ時": "https://p-town.dmm.com/machines/5053#anc-zone",
-        "打ち方": "https://p-town.dmm.com/machines/5053#anc-stroke",
-        "演出・モード": "https://p-town.dmm.com/machines/5053#anc-capture_normal"
+        "設定示唆": "https://1geki.jp/slot/l_toaru_index2/0/",
+        "天井・やめ時": "https://1geki.jp/slot/l_toaru_index2/3/",
+        "打ち方": "https://1geki.jp/slot/l_toaru_index2/2/",
+        "演出・モード": "https://1geki.jp/slot/l_toaru_index2/53/",
+        "ゲーム性": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
       },
       "ceiling": {
         "modes": [
@@ -1134,7 +1253,7 @@
           }
         ],
         "note": "表示ゲーム数と実ゲーム数を混同しない。",
-        "source": "https://p-town.dmm.com/machines/5053#anc-category-ceiling"
+        "source": "https://1geki.jp/slot/l_toaru_index2/3/"
       }
     },
     {
@@ -1150,9 +1269,8 @@
       "date": "2026-03-02",
       "type": "ST",
       "payout": "97.5〜114.9%",
-      "source": "https://p-town.dmm.com/machines/4930",
-      "official": "https://www.sammy.co.jp/japanese/product/pachislot/sp_kab_ne/",
-      "checked": "2026-12-30",
+      "source": "https://1geki.jp/slot/l_kabaneri2/",
+      "checked": "2027-01-01",
       "cards": [
         {
           "cat": "設定示唆",
@@ -1199,17 +1317,17 @@
               "#a978e6"
             ]
           ],
-          "source": "https://p-town.dmm.com/machines/4930#anc-title-89025",
+          "source": "https://1geki.jp/slot/l_kabaneri2/7/#:~:text=%E3%82%B5%E3%83%9F%E3%83%BC%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
           "sourceType": "section",
           "terms": [
             {
               "name": "サミートロフィー",
               "meaning": "終了画面などに表示されるトロフィー型の示唆演出。色によって設定に関する意味が異なる。",
-              "cue": "ST終了後の画面にトロフィーが出現する。赤文字など別の演出とは区別。",
+              "cue": "駿城ボーナスでST非当選の終了時やST終了時、メイン液晶の左上付近に出現。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/4930#anc-title-89025"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/7/#:~:text=%E3%82%B5%E3%83%9F%E3%83%BC%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
                 }
               ]
             }
@@ -1218,7 +1336,7 @@
         {
           "cat": "設定示唆",
           "title": "黒煙りポイントの抽選",
-          "body": "周期前兆が外れた際の獲得率には設定差がある。CZ前兆の失敗でも獲得する場合があり、発生契機の識別に注意。",
+          "body": "周期前兆失敗時の内部加算率は設定1・2が50%、設定6が76%。CZ前兆失敗でも加算抽選がある。黒煙が出たこと自体で設定を確定できるわけではない。",
           "tags": [
             "黒煙",
             "黒煙り",
@@ -1229,21 +1347,47 @@
             "ポイント",
             "黒煙りポイント（穢れ）"
           ],
-          "source": "https://p-town.dmm.com/machines/4930#anc-title-94712",
+          "source": "https://1geki.jp/slot/l_kabaneri2/53/#:~:text=%E9%80%9A%E5%B8%B8%E6%99%82%E3%81%AE%E9%BB%92%E7%85%99%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E5%8A%A0%E7%AE%97%E5%BD%93%E9%81%B8%E7%8E%87",
           "sourceType": "section",
           "terms": [
             {
               "name": "黒煙りポイント（穢れ）",
               "meaning": "不利な抽選結果などを契機に内部で蓄積されるポイント。50ptに達した後の初当たりで解放され、景之ST以上の契機になる。",
-              "cue": "CZ失敗・駿城ボーナス終了・ST終了時などに告知。画面下から黒い煙が現れ、右下へ吸い込まれた後の光り方で蓄積の示唆を確認する。",
+              "cue": "黒い煙と橙色の火の粉が画面に広がるのが獲得エフェクト。蓄積の告知は画面右下から白い光が広がる例もある。CZ失敗・駿城ボーナス失敗・ST終了などの告知時点に注目し、煙と発光は別の示唆として確認。",
               "references": [
                 {
-                  "label": "黒煙りの見た目・獲得と蓄積の実画像",
-                  "url": "https://p-town.dmm.com/machines/4930#anc-title-89008"
+                  "label": "一撃：蓄積量（小・大）の比較画像",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/53/#:~:text=%E3%83%A9%E3%83%B3%E3%83%97%E7%99%BA%E5%85%89%E3%81%A7%E3%81%AE%E8%93%84%E7%A9%8D%E7%A4%BA%E5%94%86"
                 },
                 {
-                  "label": "黒煙りの蓄積示唆・演出例",
-                  "url": "https://p-town.dmm.com/machines/4930#anc-title-89433"
+                  "label": "一撃：獲得量（小・大）の比較画像",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/53/#:~:text=%E9%BB%92%E7%85%99%E3%82%8A%E3%82%A8%E3%83%95%E3%82%A7%E3%82%AF%E3%83%88%E3%81%A7%E3%81%AE%E7%8D%B2%E5%BE%97%E9%87%8F%E7%A4%BA%E5%94%86"
+                },
+                {
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/53/#:~:text=%E9%80%9A%E5%B8%B8%E6%99%82%E3%81%AE%E9%BB%92%E7%85%99%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E5%8A%A0%E7%AE%97%E5%BD%93%E9%81%B8%E7%8E%87"
+                }
+              ],
+              "images": [
+                {
+                  "label": "黒煙り獲得時の液晶",
+                  "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou87.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_kabaneri2/53/"
+                },
+                {
+                  "label": "獲得量・大",
+                  "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou107.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_kabaneri2/53/"
+                },
+                {
+                  "label": "蓄積示唆・小（右下の光）",
+                  "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou108.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_kabaneri2/53/"
+                },
+                {
+                  "label": "蓄積示唆・大（広い光）",
+                  "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou109.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_kabaneri2/53/"
                 }
               ]
             }
@@ -1267,9 +1411,8 @@
             "ST",
             "ボーナス"
           ],
-          "source": "https://p-town.dmm.com/upload/machines/4930/flow.jpg?t=1798738529",
-          "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/4930",
+          "source": "https://1geki.jp/slot/l_kabaneri2/41/",
+          "sourceType": "section",
           "terms": [
             {
               "name": "チャンス目・ST",
@@ -1277,8 +1420,8 @@
               "cue": "チャンス目からCZ・ボーナス・STへ進む流れを確認する。",
               "references": [
                 {
-                  "label": "ゲームフローの参考画像（元サイト）",
-                  "url": "https://p-town.dmm.com/upload/machines/4930/flow.jpg?t=1798738529"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/41/"
                 }
               ]
             }
@@ -1298,20 +1441,28 @@
             "設定",
             "ST終了画面"
           ],
-          "source": "https://p-town.dmm.com/machines/4930#anc-title-89029",
+          "source": "https://1geki.jp/slot/l_kabaneri2/0/#:~:text=ST%E7%B5%82%E4%BA%86%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AE%E7%A4%BA%E5%94%86",
           "terms": [
             {
               "name": "ST終了画面",
               "meaning": "STが終わる際に表示される画像。人物や場面によって設定の示唆がある。",
-              "cue": "出典には鉄下駄・甲鉄城メンバー・水着の画面例がある。",
+              "cue": "基本画面・全員集合・無名と菖蒲の水着画面を区別する。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/4930#anc-title-89029"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/0/#:~:text=ST%E7%B5%82%E4%BA%86%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AE%E7%A4%BA%E5%94%86"
+                }
+              ],
+              "images": [
+                {
+                  "label": "全員集合の終了画面",
+                  "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou98.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_kabaneri2/0/"
                 }
               ]
             }
-          ]
+          ],
+          "sourceType": "section"
         },
         {
           "cat": "設定示唆",
@@ -1327,7 +1478,7 @@
             "画像",
             "おみくじ（アイテムくじ）"
           ],
-          "source": "https://p-town.dmm.com/machines/4930#anc-title-89034",
+          "source": "https://1geki.jp/slot/l_kabaneri2/0/#:~:text=%E3%81%8A%E3%81%BF%E3%81%8F%E3%81%98%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B9",
           "kind": "link",
           "terms": [
             {
@@ -1336,12 +1487,25 @@
               "cue": "アイテムくじの表示された絵や結果を参考画像と見比べる。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/4930#anc-title-89034"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/0/#:~:text=%E3%81%8A%E3%81%BF%E3%81%8F%E3%81%98%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B9"
+                }
+              ],
+              "images": [
+                {
+                  "label": "アイテムくじの一覧",
+                  "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou105.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_kabaneri2/0/"
+                },
+                {
+                  "label": "おみくじ・小吉",
+                  "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou198.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_kabaneri2/0/"
                 }
               ]
             }
-          ]
+          ],
+          "sourceType": "section"
         },
         {
           "cat": "天井・やめ時",
@@ -1355,7 +1519,7 @@
             "狙い目",
             "周期・ゲーム数天井"
           ],
-          "source": "https://p-town.dmm.com/machines/4930#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "source": "https://1geki.jp/slot/l_kabaneri2/3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E6%95%B0%E5%A4%A9%E4%BA%95%E3%83%BB%E5%91%A8%E6%9C%9F%E5%A4%A9%E4%BA%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
           "sourceType": "section",
           "terms": [
             {
@@ -1364,8 +1528,8 @@
               "cue": "現在のゲーム数と周期、前回ST終了時の状態を区別して確認する。",
               "references": [
                 {
-                  "label": "用語・条件の詳しい出典を見る",
-                  "url": "https://p-town.dmm.com/machines/4930#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E6%95%B0%E5%A4%A9%E4%BA%95%E3%83%BB%E5%91%A8%E6%9C%9F%E5%A4%A9%E4%BA%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
                 }
               ]
             }
@@ -1373,10 +1537,11 @@
         }
       ],
       "sections": {
-        "設定示唆": "https://p-town.dmm.com/machines/4930#anc-point",
-        "天井・やめ時": "https://p-town.dmm.com/machines/4930#anc-zone",
-        "打ち方": "https://p-town.dmm.com/machines/4930#anc-stroke",
-        "演出・モード": "https://p-town.dmm.com/machines/4930#anc-capture_normal"
+        "設定示唆": "https://1geki.jp/slot/l_kabaneri2/0/",
+        "天井・やめ時": "https://1geki.jp/slot/l_kabaneri2/3/",
+        "打ち方": "https://1geki.jp/slot/l_kabaneri2/2/",
+        "演出・モード": "https://1geki.jp/slot/l_kabaneri2/55/",
+        "ゲーム性": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
       },
       "ceiling": {
         "modes": [
@@ -1421,7 +1586,7 @@
             "note": ""
           }
         ],
-        "source": "https://p-town.dmm.com/machines/4930#anc-category-ceiling"
+        "source": "https://1geki.jp/slot/l_kabaneri2/3/"
       }
     },
     {
@@ -1437,8 +1602,8 @@
       "date": "2026-01-05",
       "type": "AT",
       "payout": "97.6〜114.9%",
-      "source": "https://p-town.dmm.com/machines/4909",
-      "checked": "2026-12-31",
+      "source": "https://1geki.jp/slot/l_hokuto_tensei2/",
+      "checked": "2027-01-01",
       "cards": [
         {
           "cat": "ゲーム性",
@@ -1459,9 +1624,8 @@
             "闘神演舞",
             "神拳勝舞"
           ],
-          "source": "https://p-town.dmm.com/upload/machines/4909/flow.jpg?t=1798738536",
-          "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/4909",
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/41/",
+          "sourceType": "section",
           "terms": [
             {
               "name": "あべし・闘神演舞",
@@ -1469,8 +1633,8 @@
               "cue": "液晶のあべし数はデータカウンターの実ゲーム数と異なる。",
               "references": [
                 {
-                  "label": "ゲームフローの参考画像（元サイト）",
-                  "url": "https://p-town.dmm.com/upload/machines/4909/flow.jpg?t=1798738536"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_hokuto_tensei2/41/"
                 }
               ]
             }
@@ -1493,7 +1657,7 @@
             "筐体ランプ・宝玉"
           ],
           "kind": "link",
-          "source": "https://p-town.dmm.com/machines/4909#anc-title-87538",
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/53/#:~:text=100G%E3%81%94%E3%81%A8%E3%81%AE%E3%83%A9%E3%83%B3%E3%83%97%E7%A4%BA%E5%94%86%E3%81%BE%E3%81%A8%E3%82%81",
           "sourceType": "section",
           "terms": [
             {
@@ -1502,8 +1666,15 @@
               "cue": "発光した場所とタイミングを画像付き記事で照合する。",
               "references": [
                 {
-                  "label": "参照画像の掲載箇所を見る",
-                  "url": "https://p-town.dmm.com/machines/4909#anc-title-87538"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_hokuto_tensei2/53/#:~:text=100G%E3%81%94%E3%81%A8%E3%81%AE%E3%83%A9%E3%83%B3%E3%83%97%E7%A4%BA%E5%94%86%E3%81%BE%E3%81%A8%E3%82%81"
+                }
+              ],
+              "images": [
+                {
+                  "label": "筐体ランプ位置（A・B・C）",
+                  "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_ekishou87.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_hokuto_tensei2/53/"
                 }
               ]
             }
@@ -1512,7 +1683,7 @@
         {
           "cat": "設定示唆",
           "title": "終了画面・サミートロフィー",
-          "body": "終了画面やトロフィーの詳細は出典の設定判別項目で確認。色ごとの意味は機種別に確認する。",
+          "body": "AT終了画面そのものによる設定示唆はないが、終了時のサブ液晶にサミートロフィーが出現することがある。銅・銀・金・キリン・虹の順に設定2以上から6までの濃厚示唆。",
           "tags": [
             "AT終了",
             "終了画面",
@@ -1524,17 +1695,17 @@
             "サミートロフィー"
           ],
           "kind": "link",
-          "source": "https://p-town.dmm.com/machines/4909#anc-title-88147",
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/7/#:~:text=%E3%82%B5%E3%83%9F%E3%83%BC%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
           "sourceType": "section",
           "terms": [
             {
               "name": "サミートロフィー",
               "meaning": "トロフィー型の設定示唆表示。色によって意味が変わる場合がある。",
-              "cue": "終了時などの表示を機種別の出典で確認する。",
+              "cue": "AT終了時のサブ液晶上。終了画面の絵とは区別する。",
               "references": [
                 {
-                  "label": "用語・条件の詳しい出典を見る",
-                  "url": "https://p-town.dmm.com/machines/4909#anc-title-88147"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_hokuto_tensei2/7/#:~:text=%E3%82%B5%E3%83%9F%E3%83%BC%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
                 }
               ]
             }
@@ -1552,7 +1723,7 @@
             "狙い目",
             "あべし天井"
           ],
-          "source": "https://p-town.dmm.com/machines/4909#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/3/#:~:text=%E5%A4%A9%E4%BA%95%EF%BC%88%E6%9C%80%E5%A4%A7%E3%81%82%E3%81%B9%E3%81%97%E6%95%B0%E3%81%A8%E6%81%A9%E6%81%B5%EF%BC%89",
           "sourceType": "section",
           "terms": [
             {
@@ -1561,8 +1732,8 @@
               "cue": "液晶表示を確認し、設定変更後の条件と区別する。",
               "references": [
                 {
-                  "label": "用語・条件の詳しい出典を見る",
-                  "url": "https://p-town.dmm.com/machines/4909#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                  "label": "一撃：該当項目・詳細を見る",
+                  "url": "https://1geki.jp/slot/l_hokuto_tensei2/3/#:~:text=%E5%A4%A9%E4%BA%95%EF%BC%88%E6%9C%80%E5%A4%A7%E3%81%82%E3%81%B9%E3%81%97%E6%95%B0%E3%81%A8%E6%81%A9%E6%81%B5%EF%BC%89"
                 }
               ]
             }
@@ -1570,10 +1741,11 @@
         }
       ],
       "sections": {
-        "設定示唆": "https://p-town.dmm.com/machines/4909#anc-point",
-        "天井・やめ時": "https://p-town.dmm.com/machines/4909#anc-zone",
-        "打ち方": "https://p-town.dmm.com/machines/4909#anc-stroke",
-        "演出・モード": "https://p-town.dmm.com/machines/4909#anc-capture_normal"
+        "設定示唆": "https://1geki.jp/slot/l_hokuto_tensei2/0/",
+        "天井・やめ時": "https://1geki.jp/slot/l_hokuto_tensei2/3/",
+        "打ち方": "https://1geki.jp/slot/l_hokuto_tensei2/2/",
+        "演出・モード": "https://1geki.jp/slot/l_hokuto_tensei2/53/",
+        "ゲーム性": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
       },
       "ceiling": {
         "modes": [
@@ -1605,7 +1777,7 @@
           }
         ],
         "note": "データカウンターのG数ではなく液晶のあべし数。朝イチの加算にも注意。",
-        "source": "https://p-town.dmm.com/machines/4909#anc-category-ceiling"
+        "source": "https://1geki.jp/slot/l_hokuto_tensei2/3/"
       }
     }
   ]
