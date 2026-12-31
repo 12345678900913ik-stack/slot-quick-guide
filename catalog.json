@@ -146,7 +146,7 @@
             "AT",
             "バトル"
           ],
-          "source": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+          "source": "https://1geki.jp/slot/l_bluereflection/41/",
           "sourceType": "section",
           "terms": [
             {
@@ -155,8 +155,20 @@
               "cue": "機種の流れを図で確認できる。",
               "references": [
                 {
-                  "label": "一撃：該当項目・詳細を見る",
-                  "url": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+                  "label": "一撃：通常時のゲーム性と演出",
+                  "url": "https://1geki.jp/slot/l_bluereflection/41/"
+                },
+                {
+                  "label": "一撃：クラック警戒モード",
+                  "url": "https://1geki.jp/slot/l_bluereflection/61/"
+                },
+                {
+                  "label": "一撃：ブルーリフレクションAT",
+                  "url": "https://1geki.jp/slot/l_bluereflection/81/"
+                },
+                {
+                  "label": "一撃：インファイトバトル",
+                  "url": "https://1geki.jp/slot/l_bluereflection/83/"
                 }
               ]
             }
@@ -241,7 +253,7 @@
         "天井・やめ時": "https://1geki.jp/slot/l_bluereflection/3/",
         "打ち方": "https://1geki.jp/slot/l_bluereflection/2/",
         "演出・モード": "https://1geki.jp/slot/l_bluereflection/49/",
-        "ゲーム性": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+        "ゲーム性": "https://1geki.jp/slot/l_bluereflection/41/"
       },
       "ceiling": {
         "modes": [
@@ -290,7 +302,7 @@
       },
       "playGuide": {
         "summary": "通常時 → 変身チャレンジ／CZ → AT → 帝3個 → 上位CZ → 上位AT",
-        "source": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "source": "https://1geki.jp/slot/l_bluereflection/41/",
         "normal": {
           "badge": "フリー打ちOK（左から）",
           "aim": "通常時は左リールから任意の位置を停止。中・右も適当打ちで取りこぼしなし。",
@@ -317,7 +329,21 @@
             "aim": "基本は左からフリー打ち。",
             "next": "変身チャレンジまたはクラック警戒モード",
             "otherwise": "通常時へ",
-            "source": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E5%9F%BA%E6%9C%AC%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0%E6%80%A7"
+            "source": "https://1geki.jp/slot/l_bluereflection/41/",
+            "references": [
+              {
+                "label": "一撃：通常時のゲーム性",
+                "url": "https://1geki.jp/slot/l_bluereflection/41/"
+              },
+              {
+                "label": "一撃：ココロトープ・規定G数",
+                "url": "https://1geki.jp/slot/l_bluereflection/45/"
+              },
+              {
+                "label": "一撃：フリスペ！メーター",
+                "url": "https://1geki.jp/slot/l_bluereflection/49/"
+              }
+            ]
           },
           {
             "label": "変身チャレンジ",
@@ -326,7 +352,13 @@
             "aim": "左からフリー打ち。指示が出たら従う。",
             "next": "1回成功でCZ、2回成功でAT",
             "otherwise": "通常時に戻る場合あり",
-            "source": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E5%A4%89%E8%BA%AB%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+            "source": "https://1geki.jp/slot/l_bluereflection/47/",
+            "references": [
+              {
+                "label": "一撃：変身チャレンジ",
+                "url": "https://1geki.jp/slot/l_bluereflection/47/"
+              }
+            ]
           },
           {
             "label": "CZ クラック警戒モード",
@@ -335,7 +367,13 @@
             "aim": "押し順や図柄の指示を優先。",
             "next": "AT ブルーリフレクション",
             "otherwise": "リフレクションチャージ",
-            "source": "https://1geki.jp/slot/l_bluereflection/61/"
+            "source": "https://1geki.jp/slot/l_bluereflection/61/",
+            "references": [
+              {
+                "label": "一撃：クラック警戒モード",
+                "url": "https://1geki.jp/slot/l_bluereflection/61/"
+              }
+            ]
           },
           {
             "label": "リフレクションチャージ",
@@ -344,7 +382,13 @@
             "aim": "ナビを優先。リール枠白フラッシュ時は中・右のどちらかから停止。",
             "next": "終了後通常時・メール開封",
             "otherwise": "前兆の有無を確認",
-            "source": "https://1geki.jp/slot/l_bluereflection/63/"
+            "source": "https://1geki.jp/slot/l_bluereflection/63/",
+            "references": [
+              {
+                "label": "一撃：リフレクションチャージ",
+                "url": "https://1geki.jp/slot/l_bluereflection/63/"
+              }
+            ]
           },
           {
             "label": "AT ブルーリフレクション",
@@ -353,7 +397,17 @@
             "aim": "ナビ優先。白フラッシュは中・右から。その他は左から適当打ち。",
             "next": "帝3個で上位CZ",
             "otherwise": "残りG数終了などでAT終了",
-            "source": "https://1geki.jp/slot/l_bluereflection/81/"
+            "source": "https://1geki.jp/slot/l_bluereflection/81/",
+            "references": [
+              {
+                "label": "一撃：ブルーリフレクションAT",
+                "url": "https://1geki.jp/slot/l_bluereflection/81/"
+              },
+              {
+                "label": "一撃：インファイトバトル",
+                "url": "https://1geki.jp/slot/l_bluereflection/83/"
+              }
+            ]
           },
           {
             "label": "上位CZ ラスボス撃破",
@@ -362,7 +416,13 @@
             "aim": "カットイン中は表示図柄を狙う。ナビ優先。",
             "next": "ブルーリフレクション帝",
             "otherwise": "失敗時は液晶の移行先を確認",
-            "source": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%83%A9%E3%82%B9%E3%83%9C%E3%82%B9%E6%92%83%E7%A0%B4%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+            "source": "https://1geki.jp/slot/l_bluereflection/87/",
+            "references": [
+              {
+                "label": "一撃：ラスボス撃破チャレンジ",
+                "url": "https://1geki.jp/slot/l_bluereflection/87/"
+              }
+            ]
           },
           {
             "label": "AT終了・上位AT",
@@ -371,7 +431,17 @@
             "aim": "ナビと白フラッシュに従う。終了後は通常時の打ち方。",
             "next": "引き戻し区間などへ",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_bluereflection/6/"
+            "source": "https://1geki.jp/slot/l_bluereflection/6/",
+            "references": [
+              {
+                "label": "一撃：終了画面・示唆",
+                "url": "https://1geki.jp/slot/l_bluereflection/6/"
+              },
+              {
+                "label": "一撃：ブルーリフレクション帝",
+                "url": "https://1geki.jp/slot/l_bluereflection/89/"
+              }
+            ]
           }
         ],
         "rare": [
@@ -393,6 +463,13 @@
             "source": "https://1geki.jp/slot/l_bluereflection/2/",
             "meaning": "中リールに青7またはBARのサンド目。"
           }
+        ],
+        "flowImages": [
+          {
+            "label": "元のゲームフロー図",
+            "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_flow.png?f=webp",
+            "source": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          }
         ]
       },
       "glossary": [
@@ -403,8 +480,8 @@
           "cue": "液晶の前兆ステージ名・昇格演出。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：ココロトープ・規定G数",
+              "url": "https://1geki.jp/slot/l_bluereflection/45/"
             }
           ]
         },
@@ -415,8 +492,8 @@
           "cue": "液晶のチャレンジ・ジャッジ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E5%A4%89%E8%BA%AB%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+              "label": "一撃：変身チャレンジ",
+              "url": "https://1geki.jp/slot/l_bluereflection/47/"
             }
           ]
         },
@@ -427,7 +504,7 @@
           "cue": "CZ名、液晶の成否。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：クラック警戒モード",
               "url": "https://1geki.jp/slot/l_bluereflection/61/"
             }
           ]
@@ -439,7 +516,7 @@
           "cue": "白く光るリール枠と、終了後のメッセージ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：リフレクションチャージ",
               "url": "https://1geki.jp/slot/l_bluereflection/63/"
             }
           ]
@@ -455,7 +532,7 @@
           "cue": "リール右側、メニュー内の履歴を確認。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：フリスペ！メーター",
               "url": "https://1geki.jp/slot/l_bluereflection/49/"
             }
           ]
@@ -467,8 +544,8 @@
           "cue": "バトルの敵・シールドや勝敗を確認。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_bluereflection/81/"
+              "label": "一撃：インファイトバトル",
+              "url": "https://1geki.jp/slot/l_bluereflection/83/"
             }
           ]
         },
@@ -482,8 +559,12 @@
           "cue": "AT中の帝獲得数。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：ブルーリフレクションAT",
               "url": "https://1geki.jp/slot/l_bluereflection/81/"
+            },
+            {
+              "label": "一撃：ラスボス撃破チャレンジ",
+              "url": "https://1geki.jp/slot/l_bluereflection/87/"
             }
           ]
         },
@@ -496,8 +577,8 @@
           "cue": "撃破ジャッジ、指定図柄のカットイン。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：ラスボス撃破チャレンジ",
+              "url": "https://1geki.jp/slot/l_bluereflection/87/"
             }
           ]
         },
@@ -510,7 +591,7 @@
           "cue": "終了画面の左下、文字と絵。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：終了画面・示唆",
               "url": "https://1geki.jp/slot/l_bluereflection/6/"
             }
           ]
@@ -524,8 +605,12 @@
           "cue": "リールの外枠。白発光時の具体的な押し順は打ち方で確認。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：打ち方・停止形",
               "url": "https://1geki.jp/slot/l_bluereflection/2/"
+            },
+            {
+              "label": "一撃：リフレクションチャージ",
+              "url": "https://1geki.jp/slot/l_bluereflection/63/"
             }
           ]
         }
@@ -627,12 +712,12 @@
                 {
                   "label": "ロリロリBIG突入時",
                   "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou28.png?f=webp",
-                  "source": "https://1geki.jp/slot/l_twinangel2/"
+                  "source": "https://1geki.jp/slot/l_twinangel2/69/"
                 },
                 {
                   "label": "ロリロリBIG中の背景例",
                   "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou29.png?f=webp",
-                  "source": "https://1geki.jp/slot/l_twinangel2/"
+                  "source": "https://1geki.jp/slot/l_twinangel2/69/"
                 }
               ]
             }
@@ -654,7 +739,7 @@
             "ボーナス",
             "ART抽選・消化"
           ],
-          "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+          "source": "https://1geki.jp/slot/l_twinangel2/41/",
           "sourceType": "section",
           "terms": [
             {
@@ -663,8 +748,20 @@
               "cue": "通常時・ボーナス・ARTへの移行を図で確認。",
               "references": [
                 {
-                  "label": "一撃：該当項目・詳細を見る",
-                  "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+                  "label": "一撃：通常時のゲーム性と演出",
+                  "url": "https://1geki.jp/slot/l_twinangel2/41/"
+                },
+                {
+                  "label": "一撃：エンジェルチャンス・チャレンジ",
+                  "url": "https://1geki.jp/slot/l_twinangel2/81/"
+                },
+                {
+                  "label": "一撃：エンジェルタイム（ツイン2）",
+                  "url": "https://1geki.jp/slot/l_twinangel2/83/"
+                },
+                {
+                  "label": "一撃：エンジェルタイム（BREAK）",
+                  "url": "https://1geki.jp/slot/l_twinangel2/85/"
                 }
               ]
             }
@@ -751,7 +848,7 @@
         "天井・やめ時": "https://1geki.jp/slot/l_twinangel2/3/",
         "打ち方": "https://1geki.jp/slot/l_twinangel2/2/",
         "演出・モード": "https://1geki.jp/slot/l_twinangel2/0/",
-        "ゲーム性": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+        "ゲーム性": "https://1geki.jp/slot/l_twinangel2/41/"
       },
       "ceiling": {
         "none": true,
@@ -760,7 +857,7 @@
       },
       "playGuide": {
         "summary": "通常時 → リアルボーナス → ART準備 → エンジェルタイム → ボーナス・ARTのループ",
-        "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "source": "https://1geki.jp/slot/l_twinangel2/41/",
         "normal": {
           "badge": "目押し必要（白7）",
           "aim": "左リールに白7を狙い、カバン停止時は中・右も白7を目印にカバンを狙う。それ以外は残り適当打ち。",
@@ -787,7 +884,17 @@
             "aim": "左白7、カバン停止時は中右もカバン狙い。",
             "next": "BB・SBB・MB",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_twinangel2/41/",
+            "references": [
+              {
+                "label": "一撃：通常時のゲーム性",
+                "url": "https://1geki.jp/slot/l_twinangel2/41/"
+              },
+              {
+                "label": "一撃：打ち方・停止形",
+                "url": "https://1geki.jp/slot/l_twinangel2/2/"
+              }
+            ]
           },
           {
             "label": "BB／SBB",
@@ -796,7 +903,21 @@
             "aim": "原則適当打ち。レア役演出なら通常時の小役狙い。白7指示時は狙う。",
             "next": "エンジェルチャンス",
             "otherwise": "ボーナス消化後の画面へ",
-            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%83%93%E3%83%83%E3%82%B0%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9"
+            "source": "https://1geki.jp/slot/l_twinangel2/61/",
+            "references": [
+              {
+                "label": "一撃：SBB",
+                "url": "https://1geki.jp/slot/l_twinangel2/61/"
+              },
+              {
+                "label": "一撃：同色BB",
+                "url": "https://1geki.jp/slot/l_twinangel2/63/"
+              },
+              {
+                "label": "一撃：異色BB",
+                "url": "https://1geki.jp/slot/l_twinangel2/65/"
+              }
+            ]
           },
           {
             "label": "MB",
@@ -805,7 +926,17 @@
             "aim": "消化中に一度だけ左2連カバンを狙う。詳細は打ち方を確認。",
             "next": "エンジェルチャンス",
             "otherwise": "ボーナス終了",
-            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=MB%E4%B8%AD%E3%81%AE%E6%89%93%E3%81%A1%E6%96%B9"
+            "source": "https://1geki.jp/slot/l_twinangel2/67/",
+            "references": [
+              {
+                "label": "一撃：MB",
+                "url": "https://1geki.jp/slot/l_twinangel2/67/"
+              },
+              {
+                "label": "一撃：打ち方・停止形",
+                "url": "https://1geki.jp/slot/l_twinangel2/2/"
+              }
+            ]
           },
           {
             "label": "エンジェルチャンス",
@@ -814,7 +945,13 @@
             "aim": "順押しで左白7、中・右は適当打ち。変則押しにしない。",
             "next": "エンジェルチャレンジ",
             "otherwise": "通常時へ戻る場合あり",
-            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B9%E4%B8%AD"
+            "source": "https://1geki.jp/slot/l_twinangel2/81/",
+            "references": [
+              {
+                "label": "一撃：エンジェルチャンス・チャレンジ",
+                "url": "https://1geki.jp/slot/l_twinangel2/81/"
+              }
+            ]
           },
           {
             "label": "エンジェルチャレンジ",
@@ -823,7 +960,13 @@
             "aim": "ナビ優先。ないときは通常の小役狙い。",
             "next": "エンジェルタイム",
             "otherwise": "転落リプレイなら通常時",
-            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+            "source": "https://1geki.jp/slot/l_twinangel2/81/",
+            "references": [
+              {
+                "label": "一撃：エンジェルチャンス・チャレンジ",
+                "url": "https://1geki.jp/slot/l_twinangel2/81/"
+              }
+            ]
           },
           {
             "label": "ART エンジェルタイム",
@@ -832,7 +975,17 @@
             "aim": "ナビに従う。ナビなしは通常時の小役狙い。",
             "next": "ボーナス／ART継続",
             "otherwise": "ストックやRT状態に応じ通常時",
-            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0"
+            "source": "https://1geki.jp/slot/l_twinangel2/83/",
+            "references": [
+              {
+                "label": "一撃：エンジェルタイム（ツイン2）",
+                "url": "https://1geki.jp/slot/l_twinangel2/83/"
+              },
+              {
+                "label": "一撃：エンジェルタイム（BREAK）",
+                "url": "https://1geki.jp/slot/l_twinangel2/85/"
+              }
+            ]
           },
           {
             "label": "終了時",
@@ -841,7 +994,17 @@
             "aim": "ナビが残っていれば従う。通常時は白7狙い。",
             "next": "ボーナス・ART継続の表示があれば次区間",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_twinangel2/0/"
+            "source": "https://1geki.jp/slot/l_twinangel2/0/",
+            "references": [
+              {
+                "label": "一撃：設定差・終了画面",
+                "url": "https://1geki.jp/slot/l_twinangel2/0/"
+              },
+              {
+                "label": "一撃：サミートロフィー",
+                "url": "https://1geki.jp/slot/l_twinangel2/8/"
+              }
+            ]
           }
         ],
         "rare": [
@@ -875,6 +1038,13 @@
             "source": "https://1geki.jp/slot/l_twinangel2/2/",
             "meaning": "ボーナス成立を示す停止形の一例。"
           }
+        ],
+        "flowImages": [
+          {
+            "label": "元のゲームフロー図",
+            "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_flow.png?f=webp",
+            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          }
         ]
       },
       "glossary": [
@@ -885,8 +1055,8 @@
           "cue": "黒服演出やリール停止形。順押し白7狙い。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B9"
+              "label": "一撃：エンジェルチャンス・チャレンジ",
+              "url": "https://1geki.jp/slot/l_twinangel2/81/"
             }
           ]
         },
@@ -897,8 +1067,8 @@
           "cue": "押し順ナビとリプレイ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+              "label": "一撃：エンジェルチャンス・チャレンジ",
+              "url": "https://1geki.jp/slot/l_twinangel2/81/"
             }
           ]
         },
@@ -909,8 +1079,12 @@
           "cue": "液晶の残りG数、モード別演出、ナビ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：エンジェルタイム（ツイン2）",
+              "url": "https://1geki.jp/slot/l_twinangel2/83/"
+            },
+            {
+              "label": "一撃：エンジェルタイム（BREAK）",
+              "url": "https://1geki.jp/slot/l_twinangel2/85/"
             }
           ]
         },
@@ -921,7 +1095,7 @@
           "cue": "突入タイトル画面や消化中の背景。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：ロリロリBIG",
               "url": "https://1geki.jp/slot/l_twinangel2/69/"
             }
           ]
@@ -935,8 +1109,8 @@
           "cue": "入賞図柄を確認。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%83%93%E3%83%83%E3%82%B0%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9%EF%BC%BB%E5%90%8C%E8%89%B2BB%EF%BC%BD"
+              "label": "一撃：同色BB",
+              "url": "https://1geki.jp/slot/l_twinangel2/63/"
             }
           ]
         },
@@ -949,8 +1123,8 @@
           "cue": "入賞図柄とボーナス告知。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%83%93%E3%83%83%E3%82%B0%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9%EF%BC%BB%E7%95%B0%E8%89%B2BB%EF%BC%BD"
+              "label": "一撃：異色BB",
+              "url": "https://1geki.jp/slot/l_twinangel2/65/"
             }
           ]
         },
@@ -964,7 +1138,11 @@
           "cue": "押し順ナビ・移行演出を確認。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：エンジェルチャンス・チャレンジ",
+              "url": "https://1geki.jp/slot/l_twinangel2/81/"
+            },
+            {
+              "label": "一撃：打ち方・停止形",
               "url": "https://1geki.jp/slot/l_twinangel2/2/"
             }
           ]
@@ -976,8 +1154,8 @@
           "cue": "バトル勝敗や液晶表示。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：エンジェルタイム（ツイン2）",
+              "url": "https://1geki.jp/slot/l_twinangel2/83/"
             }
           ]
         },
@@ -990,8 +1168,16 @@
           "cue": "メニューとART中の液晶。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：ツイン2モードの演出",
+              "url": "https://1geki.jp/slot/l_twinangel2/47/"
+            },
+            {
+              "label": "一撃：BREAKモードの演出",
+              "url": "https://1geki.jp/slot/l_twinangel2/49/"
+            },
+            {
+              "label": "一撃：エンジェルタイム（BREAK）",
+              "url": "https://1geki.jp/slot/l_twinangel2/85/"
             }
           ]
         },
@@ -1004,8 +1190,12 @@
           "cue": "左リールの図柄位置を打ち方の画像と照合。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：打ち方・停止形",
               "url": "https://1geki.jp/slot/l_twinangel2/2/"
+            },
+            {
+              "label": "一撃：MB",
+              "url": "https://1geki.jp/slot/l_twinangel2/67/"
             }
           ]
         }
@@ -1239,7 +1429,7 @@
         "天井・やめ時": "https://1geki.jp/slot/l_zegapain3/3/",
         "打ち方": "https://1geki.jp/slot/l_zegapain3/2/",
         "演出・モード": "https://1geki.jp/slot/l_zegapain3/49/",
-        "ゲーム性": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+        "ゲーム性": "https://1geki.jp/slot/l_zegapain3/41/"
       },
       "ceiling": {
         "modes": [
@@ -1316,7 +1506,7 @@
       },
       "playGuide": {
         "summary": "通常時 → シズノ覚醒CZ → ボーナス → ゼーガシステム → ボーナス／ゼーガバースト",
-        "source": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "source": "https://1geki.jp/slot/l_zegapain3/41/",
         "normal": {
           "badge": "左のみ目押し（黒BAR）",
           "aim": "左黒BARを狙い、中・右は適当打ち。緑7狙いという別手順もある。",
@@ -1338,7 +1528,17 @@
             "aim": "左黒BAR、中右適当打ち。狙えカットインは指定図柄。",
             "next": "シズノ覚醒ゾーン／エピソード直撃",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_zegapain3/49/"
+            "source": "https://1geki.jp/slot/l_zegapain3/41/",
+            "references": [
+              {
+                "label": "一撃：通常時の抽選・ステージ",
+                "url": "https://1geki.jp/slot/l_zegapain3/41/"
+              },
+              {
+                "label": "一撃：サブ液晶示唆",
+                "url": "https://1geki.jp/slot/l_zegapain3/49/"
+              }
+            ]
           },
           {
             "label": "CZ シズノ覚醒ゾーン",
@@ -1347,7 +1547,13 @@
             "aim": "ナビ／図柄指示を優先。通常は左黒BAR。",
             "next": "リザレクションボーナスなど",
             "otherwise": "通常時・スルー回数確認",
-            "source": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B7%E3%82%BA%E3%83%8E%E8%A6%9A%E9%86%92%E3%82%BE%E3%83%BC%E3%83%B3"
+            "source": "https://1geki.jp/slot/l_zegapain3/51/",
+            "references": [
+              {
+                "label": "一撃：シズノ覚醒ゾーン",
+                "url": "https://1geki.jp/slot/l_zegapain3/51/"
+              }
+            ]
           },
           {
             "label": "ボーナス",
@@ -1356,7 +1562,13 @@
             "aim": "ナビに従い、指定図柄を狙う。ナビなし通常時の小役狙い。",
             "next": "ゼーガシステム",
             "otherwise": "終了後の表示へ",
-            "source": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_zegapain3/61/",
+            "references": [
+              {
+                "label": "一撃：リザレクションボーナス",
+                "url": "https://1geki.jp/slot/l_zegapain3/61/"
+              }
+            ]
           },
           {
             "label": "ゼーガシステム",
@@ -1365,7 +1577,13 @@
             "aim": "ナビ・狙え指示を優先。ナビなし黒BAR。",
             "next": "ボーナス再当選、報酬でゼーガバースト",
             "otherwise": "転落後通常時",
-            "source": "https://1geki.jp/slot/l_zegapain3/81/"
+            "source": "https://1geki.jp/slot/l_zegapain3/81/",
+            "references": [
+              {
+                "label": "一撃：ゼーガシステム",
+                "url": "https://1geki.jp/slot/l_zegapain3/81/"
+              }
+            ]
           },
           {
             "label": "ゼーガバースト／上位",
@@ -1374,7 +1592,21 @@
             "aim": "表示ナビ・指定図柄。ナビなし通常手順。",
             "next": "ボーナスや特化ゾーン",
             "otherwise": "終了後ゼーガシステム等へ",
-            "source": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_zegapain3/83/",
+            "references": [
+              {
+                "label": "一撃：ゼーガバースト",
+                "url": "https://1geki.jp/slot/l_zegapain3/83/"
+              },
+              {
+                "label": "一撃：セブンインパクト",
+                "url": "https://1geki.jp/slot/l_zegapain3/85/"
+              },
+              {
+                "label": "一撃：ゼーガバースト是我",
+                "url": "https://1geki.jp/slot/l_zegapain3/91/"
+              }
+            ]
           },
           {
             "label": "終了・転落後",
@@ -1383,7 +1615,17 @@
             "aim": "通常時の黒BAR狙い。",
             "next": "CZ等の前兆",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_zegapain3/3/"
+            "source": "https://1geki.jp/slot/l_zegapain3/3/",
+            "references": [
+              {
+                "label": "一撃：天井・やめどき",
+                "url": "https://1geki.jp/slot/l_zegapain3/3/"
+              },
+              {
+                "label": "一撃：サブ液晶示唆",
+                "url": "https://1geki.jp/slot/l_zegapain3/49/"
+              }
+            ]
           }
         ],
         "rare": [
@@ -1411,6 +1653,18 @@
             "source": "https://1geki.jp/slot/l_zegapain3/2/",
             "meaning": "右ENTANGLE図柄停止・小役外れの例。"
           }
+        ],
+        "flowImages": [
+          {
+            "label": "通常時のゲームフロー図",
+            "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_flow1.png?f=webp",
+            "source": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "AT中のゲームフロー図",
+            "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_flow2.png?f=webp",
+            "source": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          }
         ]
       },
       "glossary": [
@@ -1423,8 +1677,8 @@
           "cue": "CZの報酬レベル、成否ジャッジ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：シズノ覚醒ゾーン",
+              "url": "https://1geki.jp/slot/l_zegapain3/51/"
             }
           ]
         },
@@ -1435,8 +1689,8 @@
           "cue": "ボーナスタイトル、終了後の移行先。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：リザレクションボーナス",
+              "url": "https://1geki.jp/slot/l_zegapain3/61/"
             }
           ]
         },
@@ -1450,8 +1704,12 @@
           "cue": "サブ液晶の色・人物、継続の判定。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：ゼーガシステム",
               "url": "https://1geki.jp/slot/l_zegapain3/81/"
+            },
+            {
+              "label": "一撃：ゼーガシステムレベル",
+              "url": "https://1geki.jp/slot/l_zegapain3/45/"
             }
           ]
         },
@@ -1464,8 +1722,12 @@
           "cue": "AT画面、残りG数、バトルゲージ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：ゼーガバースト",
+              "url": "https://1geki.jp/slot/l_zegapain3/83/"
+            },
+            {
+              "label": "一撃：ゼーガバースト是我",
+              "url": "https://1geki.jp/slot/l_zegapain3/91/"
             }
           ]
         },
@@ -1478,8 +1740,8 @@
           "cue": "突入タイトルと液晶告知。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：セブンインパクト",
+              "url": "https://1geki.jp/slot/l_zegapain3/85/"
             }
           ]
         },
@@ -1490,8 +1752,8 @@
           "cue": "ハル決戦のバトル結果。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：ハル決戦",
+              "url": "https://1geki.jp/slot/l_zegapain3/89/"
             }
           ]
         },
@@ -1502,7 +1764,7 @@
           "cue": "ゲーム数末尾50のサブ液晶。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：サブ液晶示唆",
               "url": "https://1geki.jp/slot/l_zegapain3/49/"
             }
           ]
@@ -1517,7 +1779,7 @@
           "cue": "リールの停止形を画像と照合。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：打ち方・停止形",
               "url": "https://1geki.jp/slot/l_zegapain3/2/"
             }
           ]
@@ -1622,7 +1884,7 @@
             "AT",
             "盟勇クエスト"
           ],
-          "source": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+          "source": "https://1geki.jp/slot/l_mh_sun/41/",
           "sourceType": "section",
           "terms": [
             {
@@ -1631,8 +1893,8 @@
               "cue": "通常時からCZ、ATへの流れを図で確認する。",
               "references": [
                 {
-                  "label": "一撃：該当項目・詳細を見る",
-                  "url": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+                  "label": "一撃：通常時のゲーム性と演出",
+                  "url": "https://1geki.jp/slot/l_mh_sun/41/"
                 }
               ]
             }
@@ -1667,6 +1929,10 @@
                 {
                   "label": "一撃：該当項目・詳細を見る",
                   "url": "https://1geki.jp/slot/l_mh_sun/6/#:~:text=AT%E7%B5%82%E4%BA%86%E7%94%BB%E9%9D%A2"
+                },
+                {
+                  "label": "一撃：アイキャッチ・通常時の演出",
+                  "url": "https://1geki.jp/slot/l_mh_sun/57/"
                 }
               ],
               "images": [
@@ -1784,7 +2050,7 @@
         "天井・やめ時": "https://1geki.jp/slot/l_mh_sun/3/",
         "打ち方": "https://1geki.jp/slot/l_mh_sun/2/",
         "演出・モード": "https://1geki.jp/slot/l_mh_sun/6/",
-        "ゲーム性": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+        "ゲーム性": "https://1geki.jp/slot/l_mh_sun/41/"
       },
       "ceiling": {
         "modes": [
@@ -1821,7 +2087,7 @@
       },
       "playGuide": {
         "summary": "通常時 → ブレイクゾーン／アイルー福引 → AT → 盟勇クエスト討伐 → 上乗せ／上位CZ",
-        "source": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "source": "https://1geki.jp/slot/l_mh_sun/41/",
         "normal": {
           "badge": "左のみ目押し（黒BAR）",
           "aim": "左黒BARを狙い、中・右はどの停止形でも適当打ち。",
@@ -1843,7 +2109,17 @@
             "aim": "左黒BAR、中・右適当打ち。",
             "next": "ブレイクゾーン・アイルー福引",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E5%9F%BA%E6%9C%AC%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0%E6%80%A7"
+            "source": "https://1geki.jp/slot/l_mh_sun/41/",
+            "references": [
+              {
+                "label": "一撃：通常時のゲーム性",
+                "url": "https://1geki.jp/slot/l_mh_sun/41/"
+              },
+              {
+                "label": "一撃：リプレイポイント",
+                "url": "https://1geki.jp/slot/l_mh_sun/45/"
+              }
+            ]
           },
           {
             "label": "CZ ブレイクゾーン",
@@ -1852,7 +2128,17 @@
             "aim": "左黒BAR。ナビなら指示優先。",
             "next": "クエスト→AT当選",
             "otherwise": "通常時、CZスルーを確認",
-            "source": "https://1geki.jp/slot/l_mh_sun/47/"
+            "source": "https://1geki.jp/slot/l_mh_sun/47/",
+            "references": [
+              {
+                "label": "一撃：ブレイクゾーン",
+                "url": "https://1geki.jp/slot/l_mh_sun/47/"
+              },
+              {
+                "label": "一撃：クエスト前兆",
+                "url": "https://1geki.jp/slot/l_mh_sun/49/"
+              }
+            ]
           },
           {
             "label": "CZ アイルー福引",
@@ -1861,7 +2147,13 @@
             "aim": "通常の小役狙い。ナビ優先。",
             "next": "サンブレイクラッシュ",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%A2%E3%82%A4%E3%83%AB%E3%83%BC%E7%A6%8F%E5%BC%95"
+            "source": "https://1geki.jp/slot/l_mh_sun/51/",
+            "references": [
+              {
+                "label": "一撃：アイルー福引",
+                "url": "https://1geki.jp/slot/l_mh_sun/51/"
+              }
+            ]
           },
           {
             "label": "AT サンブレイクラッシュ",
@@ -1870,7 +2162,13 @@
             "aim": "ナビ優先。狙え指示は指定図柄、ナビなし左黒BAR。",
             "next": "盟勇クエストやボーナス",
             "otherwise": "残りG数終了でAT終了",
-            "source": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_mh_sun/81/",
+            "references": [
+              {
+                "label": "一撃：サンブレイクラッシュ",
+                "url": "https://1geki.jp/slot/l_mh_sun/81/"
+              }
+            ]
           },
           {
             "label": "盟勇クエスト",
@@ -1879,7 +2177,13 @@
             "aim": "ナビ・狙え指示優先。",
             "next": "討伐成功で報酬と狩猟継続",
             "otherwise": "マス消化でATへ戻る",
-            "source": "https://1geki.jp/slot/l_mh_sun/83/"
+            "source": "https://1geki.jp/slot/l_mh_sun/83/",
+            "references": [
+              {
+                "label": "一撃：盟勇クエスト",
+                "url": "https://1geki.jp/slot/l_mh_sun/83/"
+              }
+            ]
           },
           {
             "label": "AT終了・上位CZ",
@@ -1888,7 +2192,21 @@
             "aim": "ナビ・図柄指示を優先。通常移行後は黒BAR。",
             "next": "上位AT",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_mh_sun/6/"
+            "source": "https://1geki.jp/slot/l_mh_sun/6/",
+            "references": [
+              {
+                "label": "一撃：終了画面",
+                "url": "https://1geki.jp/slot/l_mh_sun/6/"
+              },
+              {
+                "label": "一撃：勇気の証明・滅浄の裁き",
+                "url": "https://1geki.jp/slot/l_mh_sun/91/"
+              },
+              {
+                "label": "一撃：上位AT",
+                "url": "https://1geki.jp/slot/l_mh_sun/93/"
+              }
+            ]
           }
         ],
         "rare": [
@@ -1928,6 +2246,13 @@
             "source": "https://1geki.jp/slot/l_mh_sun/2/",
             "meaning": "キュリア図柄が一直線。"
           }
+        ],
+        "flowImages": [
+          {
+            "label": "元のゲームフロー図",
+            "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_flow.png?f=webp",
+            "source": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          }
         ]
       },
       "glossary": [
@@ -1938,8 +2263,8 @@
           "cue": "福引結果の液晶。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%A2%E3%82%A4%E3%83%AB%E3%83%BC%E7%A6%8F%E5%BC%95"
+              "label": "一撃：アイルー福引",
+              "url": "https://1geki.jp/slot/l_mh_sun/51/"
             }
           ]
         },
@@ -1954,8 +2279,12 @@
           "cue": "液晶に表示されたアイコンの種類。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：ブレイクゾーン",
               "url": "https://1geki.jp/slot/l_mh_sun/47/"
+            },
+            {
+              "label": "一撃：クエスト前兆",
+              "url": "https://1geki.jp/slot/l_mh_sun/49/"
             }
           ]
         },
@@ -1966,7 +2295,7 @@
           "cue": "アイコンやCZ中の演出。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：ブレイクゾーン",
               "url": "https://1geki.jp/slot/l_mh_sun/47/"
             }
           ]
@@ -1978,8 +2307,8 @@
           "cue": "残りG数、クエスト発展。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：サンブレイクラッシュ",
+              "url": "https://1geki.jp/slot/l_mh_sun/81/"
             }
           ]
         },
@@ -1993,8 +2322,12 @@
           "cue": "参戦キャラ、モンスターマス、討伐ジャッジ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：盟勇クエスト",
               "url": "https://1geki.jp/slot/l_mh_sun/83/"
+            },
+            {
+              "label": "一撃：盟勇キャラ・モンスター",
+              "url": "https://1geki.jp/slot/l_mh_sun/84/"
             }
           ]
         },
@@ -2008,7 +2341,7 @@
           "cue": "リールのキュリア図柄を停止形画像と照合。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：打ち方・停止形",
               "url": "https://1geki.jp/slot/l_mh_sun/2/"
             }
           ]
@@ -2022,8 +2355,8 @@
           "cue": "討伐報酬・ゾーン突入告知。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_mh_sun/83/"
+              "label": "一撃：剥ぎ取りラッシュ",
+              "url": "https://1geki.jp/slot/l_mh_sun/85/"
             }
           ]
         },
@@ -2034,7 +2367,7 @@
           "cue": "AT終了画面のトロフィー。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：終了画面",
               "url": "https://1geki.jp/slot/l_mh_sun/6/"
             }
           ]
@@ -2048,8 +2381,8 @@
           "cue": "終了後のタイトル表示。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：勇気の証明・滅浄の裁き",
+              "url": "https://1geki.jp/slot/l_mh_sun/91/"
             }
           ]
         },
@@ -2062,8 +2395,8 @@
           "cue": "専用タイトル・通常ATとの差。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：上位AT",
+              "url": "https://1geki.jp/slot/l_mh_sun/93/"
             }
           ]
         }
@@ -2286,7 +2619,7 @@
         "天井・やめ時": "https://1geki.jp/slot/l_kanokari/3/",
         "打ち方": "https://1geki.jp/slot/l_kanokari/2/",
         "演出・モード": "https://1geki.jp/slot/l_kanokari/53/",
-        "ゲーム性": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+        "ゲーム性": "https://1geki.jp/slot/l_kanokari/41/"
       },
       "ceiling": {
         "modes": [
@@ -2341,7 +2674,7 @@
       },
       "playGuide": {
         "summary": "通常時 → レンカノ／妄想DT CZ → ボーナス → 1Gレンチャンス → 引き戻し → ボーナス",
-        "source": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "source": "https://1geki.jp/slot/l_kanokari/41/",
         "normal": {
           "badge": "フリー打ちOK（左から）",
           "aim": "原則左リールから適当打ちでよい。右・中の位置を狙う必要はない。",
@@ -2363,7 +2696,17 @@
             "aim": "左からフリー打ち。",
             "next": "レンカノチャレンジ・妄想DTチャレンジ",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_kanokari/41/",
+            "references": [
+              {
+                "label": "一撃：通常時のゲーム性",
+                "url": "https://1geki.jp/slot/l_kanokari/41/"
+              },
+              {
+                "label": "一撃：規定G数抽選",
+                "url": "https://1geki.jp/slot/l_kanokari/43/"
+              }
+            ]
           },
           {
             "label": "CZ レンカノ／妄想DT",
@@ -2372,7 +2715,17 @@
             "aim": "左から適当打ち。指示が出たら従う。",
             "next": "ボーナス",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_kanokari/49/",
+            "references": [
+              {
+                "label": "一撃：レンカノチャレンジ",
+                "url": "https://1geki.jp/slot/l_kanokari/49/"
+              },
+              {
+                "label": "一撃：妄想DTチャレンジ",
+                "url": "https://1geki.jp/slot/l_kanokari/51/"
+              }
+            ]
           },
           {
             "label": "ボーナス",
@@ -2381,7 +2734,17 @@
             "aim": "ナビ優先。指定図柄を狙う。ナビなし通常時の左押し。",
             "next": "1Gレンチャンス等",
             "otherwise": "ボーナス終了後の表示へ",
-            "source": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_kanokari/61/",
+            "references": [
+              {
+                "label": "一撃：REG",
+                "url": "https://1geki.jp/slot/l_kanokari/61/"
+              },
+              {
+                "label": "一撃：かのかりボーナス",
+                "url": "https://1geki.jp/slot/l_kanokari/63/"
+              }
+            ]
           },
           {
             "label": "1Gレンチャンス",
@@ -2390,7 +2753,13 @@
             "aim": "ナビ・指定図柄優先。",
             "next": "ボーナス連続",
             "otherwise": "引き戻し区間",
-            "source": "https://1geki.jp/slot/l_kanokari/81/"
+            "source": "https://1geki.jp/slot/l_kanokari/81/",
+            "references": [
+              {
+                "label": "一撃：1Gレンチャンス",
+                "url": "https://1geki.jp/slot/l_kanokari/81/"
+              }
+            ]
           },
           {
             "label": "ななかりドリーム",
@@ -2399,7 +2768,13 @@
             "aim": "指定図柄を狙う。",
             "next": "上乗せ・ボーナス",
             "otherwise": "終了後の移行先",
-            "source": "https://1geki.jp/slot/l_kanokari/2/"
+            "source": "https://1geki.jp/slot/l_kanokari/65/",
+            "references": [
+              {
+                "label": "一撃：ななかりドリーム",
+                "url": "https://1geki.jp/slot/l_kanokari/65/"
+              }
+            ]
           },
           {
             "label": "引き戻し／ユメカノ",
@@ -2408,7 +2783,13 @@
             "aim": "通常は左からフリー。ナビ優先。",
             "next": "ボーナス",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_kanokari/53/"
+            "source": "https://1geki.jp/slot/l_kanokari/53/",
+            "references": [
+              {
+                "label": "一撃：引き戻し・ユメカノモード",
+                "url": "https://1geki.jp/slot/l_kanokari/53/"
+              }
+            ]
           }
         ],
         "rare": [
@@ -2448,6 +2829,13 @@
             "source": "https://1geki.jp/slot/l_kanokari/2/",
             "meaning": "1枚役取得時の停止例。"
           }
+        ],
+        "flowImages": [
+          {
+            "label": "元のゲームフロー図",
+            "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_flow.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          }
         ]
       },
       "glossary": [
@@ -2460,8 +2848,8 @@
           "cue": "液晶のチャレンジ名・成否。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：レンカノチャレンジ",
+              "url": "https://1geki.jp/slot/l_kanokari/49/"
             }
           ]
         },
@@ -2475,8 +2863,8 @@
           "cue": "液晶のCZタイトルとジャッジ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：妄想DTチャレンジ",
+              "url": "https://1geki.jp/slot/l_kanokari/51/"
             }
           ]
         },
@@ -2490,8 +2878,8 @@
           "cue": "小役変換中の液晶やリール。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：小役変換",
+              "url": "https://1geki.jp/slot/l_kanokari/47/"
             }
           ]
         },
@@ -2504,7 +2892,7 @@
           "cue": "1G連の告知、ボーナスの再当選。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：1Gレンチャンス",
               "url": "https://1geki.jp/slot/l_kanokari/81/"
             }
           ]
@@ -2518,8 +2906,8 @@
           "cue": "カットイン、7図柄・上乗せ表示。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kanokari/2/"
+              "label": "一撃：ななかりドリーム",
+              "url": "https://1geki.jp/slot/l_kanokari/65/"
             }
           ]
         },
@@ -2532,7 +2920,7 @@
           "cue": "液晶上部やゲーム数の紫色発光。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：引き戻し・ユメカノモード",
               "url": "https://1geki.jp/slot/l_kanokari/53/"
             }
           ]
@@ -2544,8 +2932,12 @@
           "cue": "ボーナス終了後の遷移先を確認。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：1Gレンチャンス",
+              "url": "https://1geki.jp/slot/l_kanokari/81/"
+            },
+            {
+              "label": "一撃：引き戻し・ユメカノモード",
+              "url": "https://1geki.jp/slot/l_kanokari/53/"
             }
           ]
         },
@@ -2558,7 +2950,11 @@
           "cue": "前回ボーナス名・履歴。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：REG",
+              "url": "https://1geki.jp/slot/l_kanokari/61/"
+            },
+            {
+              "label": "一撃：天井・やめどき",
               "url": "https://1geki.jp/slot/l_kanokari/3/"
             }
           ]
@@ -2572,7 +2968,11 @@
           "cue": "ボーナスのタイトル・履歴。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：かのかりボーナス",
+              "url": "https://1geki.jp/slot/l_kanokari/63/"
+            },
+            {
+              "label": "一撃：天井・やめどき",
               "url": "https://1geki.jp/slot/l_kanokari/3/"
             }
           ]
@@ -2832,7 +3232,7 @@
         "天井・やめ時": "https://1geki.jp/slot/l_toaru_index2/3/",
         "打ち方": "https://1geki.jp/slot/l_toaru_index2/2/",
         "演出・モード": "https://1geki.jp/slot/l_toaru_index2/53/",
-        "ゲーム性": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+        "ゲーム性": "https://1geki.jp/slot/l_toaru_index2/41/"
       },
       "ceiling": {
         "modes": [
@@ -2882,7 +3282,7 @@
       },
       "playGuide": {
         "summary": "通常時 → 超電磁砲／一方通行CZ → AT → バトルCZ → チャージゲーム／特化ゾーン",
-        "source": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "source": "https://1geki.jp/slot/l_toaru_index2/41/",
         "normal": {
           "badge": "目押し必要（青BAR）",
           "aim": "左青BARを狙い、スイカが停止したら中リールも青BAR目印でスイカ狙い。右は適当打ち。その他は中右適当打ち。",
@@ -2909,7 +3309,17 @@
             "aim": "左青BAR、スイカ停止時は中にも青BARを目印に狙う。",
             "next": "超電磁砲／一方通行CZ、加算ゾーン",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_toaru_index2/3/"
+            "source": "https://1geki.jp/slot/l_toaru_index2/41/",
+            "references": [
+              {
+                "label": "一撃：通常時のゲーム性",
+                "url": "https://1geki.jp/slot/l_toaru_index2/41/"
+              },
+              {
+                "label": "一撃：天井・カウンター",
+                "url": "https://1geki.jp/slot/l_toaru_index2/3/"
+              }
+            ]
           },
           {
             "label": "加算ゾーン・幻想変換",
@@ -2918,7 +3328,17 @@
             "aim": "ナビがなければ通常手順。",
             "next": "CZ規定G数到達など",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_toaru_index2/45/"
+            "source": "https://1geki.jp/slot/l_toaru_index2/47/",
+            "references": [
+              {
+                "label": "一撃：プラスアクション",
+                "url": "https://1geki.jp/slot/l_toaru_index2/47/"
+              },
+              {
+                "label": "一撃：幻想変換状態",
+                "url": "https://1geki.jp/slot/l_toaru_index2/45/"
+              }
+            ]
           },
           {
             "label": "CZ 超電磁砲／一方通行",
@@ -2927,7 +3347,17 @@
             "aim": "押し順と指定図柄を優先。",
             "next": "幻想殺しラッシュ",
             "otherwise": "終了画面・PUSHで1枚絵確認後通常時",
-            "source": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_toaru_index2/49/",
+            "references": [
+              {
+                "label": "一撃：超電磁砲チャンス",
+                "url": "https://1geki.jp/slot/l_toaru_index2/49/"
+              },
+              {
+                "label": "一撃：一方通行チャンス",
+                "url": "https://1geki.jp/slot/l_toaru_index2/51/"
+              }
+            ]
           },
           {
             "label": "AT 幻想殺しラッシュ",
@@ -2936,7 +3366,13 @@
             "aim": "ナビ優先。ナビなし通常時の小役狙い。",
             "next": "神の力／神の右席バトルなど",
             "otherwise": "AT終了",
-            "source": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_toaru_index2/81/",
+            "references": [
+              {
+                "label": "一撃：幻想殺しラッシュ",
+                "url": "https://1geki.jp/slot/l_toaru_index2/81/"
+              }
+            ]
           },
           {
             "label": "バトル・チャージゲーム",
@@ -2945,7 +3381,21 @@
             "aim": "ナビ・指定図柄を優先。",
             "next": "とある運命の上乗遊技→特化ゾーン",
             "otherwise": "ATへ戻る",
-            "source": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_toaru_index2/83/",
+            "references": [
+              {
+                "label": "一撃：神の力・神の右席バトル",
+                "url": "https://1geki.jp/slot/l_toaru_index2/83/"
+              },
+              {
+                "label": "一撃：チャージゲーム",
+                "url": "https://1geki.jp/slot/l_toaru_index2/85/"
+              },
+              {
+                "label": "一撃：特化ゾーン",
+                "url": "https://1geki.jp/slot/l_toaru_index2/87/"
+              }
+            ]
           },
           {
             "label": "AT・CZ終了",
@@ -2954,7 +3404,21 @@
             "aim": "ナビが出たら従い、通常移行後は青BAR狙い。",
             "next": "フィアンマバトルなど（該当時）",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_toaru_index2/7/"
+            "source": "https://1geki.jp/slot/l_toaru_index2/7/",
+            "references": [
+              {
+                "label": "一撃：AT・CZ終了画面",
+                "url": "https://1geki.jp/slot/l_toaru_index2/7/"
+              },
+              {
+                "label": "一撃：フィアンマバトル",
+                "url": "https://1geki.jp/slot/l_toaru_index2/93/"
+              },
+              {
+                "label": "一撃：設定差・藤丸コイン",
+                "url": "https://1geki.jp/slot/l_toaru_index2/0/"
+              }
+            ]
           }
         ],
         "rare": [
@@ -2988,6 +3452,13 @@
             "source": "https://1geki.jp/slot/l_toaru_index2/2/",
             "meaning": "リプレイ・ベル・スイカなどのテンパイ外れ。"
           }
+        ],
+        "flowImages": [
+          {
+            "label": "元のゲームフロー図",
+            "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_flow.png?f=webp",
+            "source": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          }
         ]
       },
       "glossary": [
@@ -3000,7 +3471,7 @@
           "cue": "幻想リプレイの停止と変換中の表示。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：幻想変換状態",
               "url": "https://1geki.jp/slot/l_toaru_index2/45/"
             }
           ]
@@ -3015,8 +3486,8 @@
           "cue": "右下の液晶G数の増加。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_toaru_index2/3/"
+              "label": "一撃：プラスアクション",
+              "url": "https://1geki.jp/slot/l_toaru_index2/47/"
             }
           ]
         },
@@ -3031,8 +3502,8 @@
           "cue": "CZタイトル、成否演出。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：超電磁砲チャンス",
+              "url": "https://1geki.jp/slot/l_toaru_index2/49/"
             }
           ]
         },
@@ -3045,8 +3516,8 @@
           "cue": "CZタイトルやジャッジ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：一方通行チャンス",
+              "url": "https://1geki.jp/slot/l_toaru_index2/51/"
             }
           ]
         },
@@ -3060,8 +3531,8 @@
           "cue": "残りG数、バトル発展。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：幻想殺しラッシュ",
+              "url": "https://1geki.jp/slot/l_toaru_index2/81/"
             }
           ]
         },
@@ -3077,8 +3548,8 @@
           "cue": "バトルタイトルと勝敗。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：神の力・神の右席バトル",
+              "url": "https://1geki.jp/slot/l_toaru_index2/83/"
             }
           ]
         },
@@ -3091,8 +3562,8 @@
           "cue": "報酬ランク、獲得したゾーン。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：チャージゲーム",
+              "url": "https://1geki.jp/slot/l_toaru_index2/85/"
             }
           ]
         },
@@ -3105,8 +3576,8 @@
           "cue": "ゾーン突入名と上乗せ表示。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：特化ゾーン",
+              "url": "https://1geki.jp/slot/l_toaru_index2/87/"
             }
           ]
         },
@@ -3119,8 +3590,8 @@
           "cue": "AT終了後の専用バトル表示。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：フィアンマバトル",
+              "url": "https://1geki.jp/slot/l_toaru_index2/93/"
             }
           ]
         },
@@ -3134,7 +3605,7 @@
           "cue": "終了画面のコイン。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：設定差・藤丸コイン",
               "url": "https://1geki.jp/slot/l_toaru_index2/0/"
             }
           ]
@@ -3307,6 +3778,14 @@
                 {
                   "label": "一撃：該当項目・詳細を見る",
                   "url": "https://1geki.jp/slot/l_kabaneri2/41/"
+                },
+                {
+                  "label": "一撃：ST",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/81/"
+                },
+                {
+                  "label": "一撃：カバネリアタック",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/83/"
                 }
               ]
             }
@@ -3495,7 +3974,7 @@
         "天井・やめ時": "https://1geki.jp/slot/l_kabaneri2/3/",
         "打ち方": "https://1geki.jp/slot/l_kabaneri2/2/",
         "演出・モード": "https://1geki.jp/slot/l_kabaneri2/55/",
-        "ゲーム性": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+        "ゲーム性": "https://1geki.jp/slot/l_kabaneri2/41/"
       },
       "ceiling": {
         "modes": [
@@ -3544,7 +4023,7 @@
       },
       "playGuide": {
         "summary": "通常時 → 3種のCZ／海門前兆 → 駿城・エピソードボーナス → ST → ボーナス連鎖",
-        "source": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "source": "https://1geki.jp/slot/l_kabaneri2/41/",
         "normal": {
           "badge": "フリー打ちOK（左から）",
           "aim": "通常時もST中・ボーナス中も、ナビがないなら左から適当打ちでOK。",
@@ -3566,7 +4045,17 @@
             "aim": "左からフリー打ち。ナビ優先。",
             "next": "無名・生駒・銅藍CZ／海門前兆",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_kabaneri2/41/"
+            "source": "https://1geki.jp/slot/l_kabaneri2/41/",
+            "references": [
+              {
+                "label": "一撃：通常時のゲーム性",
+                "url": "https://1geki.jp/slot/l_kabaneri2/41/"
+              },
+              {
+                "label": "一撃：初当たり・周期抽選",
+                "url": "https://1geki.jp/slot/l_kabaneri2/43/"
+              }
+            ]
           },
           {
             "label": "CZ 無名・生駒・銅藍",
@@ -3575,7 +4064,21 @@
             "aim": "左からフリー打ち。ナビ・カットインは従う。",
             "next": "ボーナス",
             "otherwise": "通常時。黒煙り獲得を確認",
-            "source": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_kabaneri2/47/",
+            "references": [
+              {
+                "label": "一撃：無名CZ",
+                "url": "https://1geki.jp/slot/l_kabaneri2/47/"
+              },
+              {
+                "label": "一撃：生駒CZ",
+                "url": "https://1geki.jp/slot/l_kabaneri2/49/"
+              },
+              {
+                "label": "一撃：銅藍CZ",
+                "url": "https://1geki.jp/slot/l_kabaneri2/51/"
+              }
+            ]
           },
           {
             "label": "駿城ボーナス",
@@ -3584,7 +4087,13 @@
             "aim": "ナビ優先。指示なければ左からフリー打ち。",
             "next": "ST",
             "otherwise": "通常時・雪月風花などの移行先",
-            "source": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E9%A7%BF%E5%9F%8E%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9"
+            "source": "https://1geki.jp/slot/l_kabaneri2/63/",
+            "references": [
+              {
+                "label": "一撃：駿城ボーナス（初当たり）",
+                "url": "https://1geki.jp/slot/l_kabaneri2/63/"
+              }
+            ]
           },
           {
             "label": "エピソードボーナス",
@@ -3593,7 +4102,13 @@
             "aim": "ナビ・指定図柄を優先。",
             "next": "ST／海門回想など",
             "otherwise": "表示された移行先へ",
-            "source": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9"
+            "source": "https://1geki.jp/slot/l_kabaneri2/61/",
+            "references": [
+              {
+                "label": "一撃：エピソードボーナス（初当たり）",
+                "url": "https://1geki.jp/slot/l_kabaneri2/61/"
+              }
+            ]
           },
           {
             "label": "ST",
@@ -3602,7 +4117,17 @@
             "aim": "ナビ優先。ない場合は左からフリー打ち。",
             "next": "カバネリアタック→カバネリボーナス→ST",
             "otherwise": "終了画面、黒煙り、トロフィーを確認",
-            "source": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_kabaneri2/81/",
+            "references": [
+              {
+                "label": "一撃：ST",
+                "url": "https://1geki.jp/slot/l_kabaneri2/81/"
+              },
+              {
+                "label": "一撃：カバネリアタック",
+                "url": "https://1geki.jp/slot/l_kabaneri2/83/"
+              }
+            ]
           },
           {
             "label": "カバネリボーナス",
@@ -3611,7 +4136,13 @@
             "aim": "逆押し等のナビには必ず従う。指定図柄を狙う。",
             "next": "次のST",
             "otherwise": "当否の告知へ",
-            "source": "https://1geki.jp/slot/l_kabaneri2/85/"
+            "source": "https://1geki.jp/slot/l_kabaneri2/85/",
+            "references": [
+              {
+                "label": "一撃：カバネリボーナス",
+                "url": "https://1geki.jp/slot/l_kabaneri2/85/"
+              }
+            ]
           },
           {
             "label": "終了／景之ST・海門回想",
@@ -3620,7 +4151,33 @@
             "aim": "ナビ優先。通常移行後は左からフリー。",
             "next": "景之STや引き戻し等の表示があれば次区間",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_kabaneri2/53/"
+            "source": "https://1geki.jp/slot/l_kabaneri2/0/",
+            "references": [
+              {
+                "label": "一撃：設定差・ST終了画面",
+                "url": "https://1geki.jp/slot/l_kabaneri2/0/"
+              },
+              {
+                "label": "一撃：サミートロフィー",
+                "url": "https://1geki.jp/slot/l_kabaneri2/7/"
+              },
+              {
+                "label": "一撃：黒煙ポイント",
+                "url": "https://1geki.jp/slot/l_kabaneri2/53/"
+              },
+              {
+                "label": "一撃：海門回想",
+                "url": "https://1geki.jp/slot/l_kabaneri2/89/"
+              },
+              {
+                "label": "一撃：景之ST・真景之ST",
+                "url": "https://1geki.jp/slot/l_kabaneri2/93/"
+              },
+              {
+                "label": "一撃：裏景之ST",
+                "url": "https://1geki.jp/slot/l_kabaneri2/95/"
+              }
+            ]
           }
         ],
         "rare": [
@@ -3648,6 +4205,13 @@
             "source": "https://1geki.jp/slot/l_kabaneri2/2/",
             "meaning": "左の無名と右の生駒図柄の複合。"
           }
+        ],
+        "flowImages": [
+          {
+            "label": "元のゲームフロー図",
+            "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_flow.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          }
         ]
       },
       "glossary": [
@@ -3658,8 +4222,8 @@
           "cue": "CZタイトル、撃破数・コンボ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E7%84%A1%E5%90%8DCZ"
+              "label": "一撃：無名CZ",
+              "url": "https://1geki.jp/slot/l_kabaneri2/47/"
             }
           ]
         },
@@ -3670,8 +4234,8 @@
           "cue": "CZタイトル、ジャッジ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E7%94%9F%E9%A7%92CZ"
+              "label": "一撃：生駒CZ",
+              "url": "https://1geki.jp/slot/l_kabaneri2/49/"
             }
           ]
         },
@@ -3684,8 +4248,8 @@
           "cue": "CZタイトル・チャンス目。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E9%8A%85%E8%97%8D"
+              "label": "一撃：銅藍CZ",
+              "url": "https://1geki.jp/slot/l_kabaneri2/51/"
             }
           ]
         },
@@ -3698,8 +4262,12 @@
           "cue": "液晶の海門前兆ステージ、カウンター。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kabaneri2/41/"
+              "label": "一撃：初当たり・周期抽選",
+              "url": "https://1geki.jp/slot/l_kabaneri2/43/"
+            },
+            {
+              "label": "一撃：通常時の演出法則",
+              "url": "https://1geki.jp/slot/l_kabaneri2/55/"
             }
           ]
         },
@@ -3712,8 +4280,8 @@
           "cue": "液晶のボーナス名称と成否ジャッジ。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E9%A7%BF%E5%9F%8E%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9"
+              "label": "一撃：駿城ボーナス（初当たり）",
+              "url": "https://1geki.jp/slot/l_kabaneri2/63/"
             }
           ]
         },
@@ -3726,8 +4294,8 @@
           "cue": "エピソード名と終了後の移行先。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9"
+              "label": "一撃：エピソードボーナス（初当たり）",
+              "url": "https://1geki.jp/slot/l_kabaneri2/61/"
             }
           ]
         },
@@ -3738,8 +4306,8 @@
           "cue": "突入名称・獲得枚数。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：カバネリアタック",
+              "url": "https://1geki.jp/slot/l_kabaneri2/83/"
             }
           ]
         },
@@ -3750,7 +4318,7 @@
           "cue": "残り枚数、逆押しカットイン。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：カバネリボーナス",
               "url": "https://1geki.jp/slot/l_kabaneri2/85/"
             }
           ]
@@ -3765,7 +4333,7 @@
           "cue": "黒血漿メーターと獲得告知。黒煙りの演出とは区別。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：カバネリボーナス",
               "url": "https://1geki.jp/slot/l_kabaneri2/85/"
             }
           ]
@@ -3777,8 +4345,8 @@
           "cue": "海門回想のタイトルと液晶の移行先。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：海門回想",
+              "url": "https://1geki.jp/slot/l_kabaneri2/89/"
             }
           ]
         },
@@ -3792,8 +4360,12 @@
           "cue": "突入時タイトル画面。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：景之ST・真景之ST",
+              "url": "https://1geki.jp/slot/l_kabaneri2/93/"
+            },
+            {
+              "label": "一撃：裏景之ST",
+              "url": "https://1geki.jp/slot/l_kabaneri2/95/"
             }
           ]
         },
@@ -3806,8 +4378,8 @@
           "cue": "ST中の高確ランプの点灯。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：ST",
+              "url": "https://1geki.jp/slot/l_kabaneri2/81/"
             }
           ]
         },
@@ -3824,7 +4396,7 @@
           "cue": "画面の黒い煙、火の粉、右下発光を実機例と照合。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：黒煙ポイント",
               "url": "https://1geki.jp/slot/l_kabaneri2/53/"
             }
           ]
@@ -4062,7 +4634,7 @@
         "天井・やめ時": "https://1geki.jp/slot/l_hokuto_tensei2/3/",
         "打ち方": "https://1geki.jp/slot/l_hokuto_tensei2/2/",
         "演出・モード": "https://1geki.jp/slot/l_hokuto_tensei2/53/",
-        "ゲーム性": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+        "ゲーム性": "https://1geki.jp/slot/l_hokuto_tensei2/41/"
       },
       "ceiling": {
         "modes": [
@@ -4098,7 +4670,7 @@
       },
       "playGuide": {
         "summary": "通常時 → 天破の刻であべし加算 → 闘神演舞 → 神拳勝舞 → 継続／天撃・裏闘神演舞",
-        "source": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "source": "https://1geki.jp/slot/l_hokuto_tensei2/41/",
         "normal": {
           "badge": "目押し必要（神拳BAR／青BAR）",
           "aim": "左神拳BARまたは青BARを狙う。スイカ停止時は中・右も赤7を目印にスイカ狙い。他は中右適当打ち。",
@@ -4125,7 +4697,21 @@
             "aim": "左神拳BAR／青BAR。スイカ停止時は中右赤7目印で狙う。",
             "next": "天破の刻・闘神演舞",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_hokuto_tensei2/41/"
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/41/",
+            "references": [
+              {
+                "label": "一撃：通常時のゲーム性",
+                "url": "https://1geki.jp/slot/l_hokuto_tensei2/41/"
+              },
+              {
+                "label": "一撃：規定あべし",
+                "url": "https://1geki.jp/slot/l_hokuto_tensei2/45/"
+              },
+              {
+                "label": "一撃：筐体ランプ・演出",
+                "url": "https://1geki.jp/slot/l_hokuto_tensei2/53/"
+              }
+            ]
           },
           {
             "label": "天破の刻",
@@ -4134,7 +4720,17 @@
             "aim": "通常時の小役狙い。指示が出たら従う。",
             "next": "規定あべし到達でAT前兆など",
             "otherwise": "通常時・伝承モード",
-            "source": "https://1geki.jp/slot/l_hokuto_tensei2/49/"
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/49/",
+            "references": [
+              {
+                "label": "一撃：天破の刻",
+                "url": "https://1geki.jp/slot/l_hokuto_tensei2/49/"
+              },
+              {
+                "label": "一撃：伝承モード",
+                "url": "https://1geki.jp/slot/l_hokuto_tensei2/43/"
+              }
+            ]
           },
           {
             "label": "AT 闘神演舞",
@@ -4143,7 +4739,13 @@
             "aim": "ナビ優先。ナビなし通常時の小役狙い。",
             "next": "神拳勝舞・上乗せ特化ゾーン",
             "otherwise": "継続バトルへ",
-            "source": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/81/",
+            "references": [
+              {
+                "label": "一撃：闘神演舞",
+                "url": "https://1geki.jp/slot/l_hokuto_tensei2/81/"
+              }
+            ]
           },
           {
             "label": "神拳勝舞",
@@ -4152,7 +4754,13 @@
             "aim": "ナビ・図柄狙い指示を優先。",
             "next": "次セット闘神演舞",
             "otherwise": "AT終了・天撃移行の表示に注目",
-            "source": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E7%A5%9E%E6%8B%B3%E5%8B%9D%E8%88%9E"
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/83/",
+            "references": [
+              {
+                "label": "一撃：神拳勝舞",
+                "url": "https://1geki.jp/slot/l_hokuto_tensei2/83/"
+              }
+            ]
           },
           {
             "label": "天撃・裏闘神演舞",
@@ -4161,7 +4769,17 @@
             "aim": "ナビ・指定図柄を優先。",
             "next": "裏闘神演舞",
             "otherwise": "表示された終了後の状態",
-            "source": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E5%A4%A9%E6%92%83"
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/91/",
+            "references": [
+              {
+                "label": "一撃：天撃",
+                "url": "https://1geki.jp/slot/l_hokuto_tensei2/91/"
+              },
+              {
+                "label": "一撃：裏闘神演舞",
+                "url": "https://1geki.jp/slot/l_hokuto_tensei2/93/"
+              }
+            ]
           },
           {
             "label": "AT終了",
@@ -4170,7 +4788,17 @@
             "aim": "通常移行後は通常時の目押し手順。",
             "next": "引き継ぎ／次の当たり表示",
             "otherwise": "通常時",
-            "source": "https://1geki.jp/slot/l_hokuto_tensei2/7/"
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/7/",
+            "references": [
+              {
+                "label": "一撃：サミートロフィー",
+                "url": "https://1geki.jp/slot/l_hokuto_tensei2/7/"
+              },
+              {
+                "label": "一撃：天井・やめどき",
+                "url": "https://1geki.jp/slot/l_hokuto_tensei2/3/"
+              }
+            ]
           }
         ],
         "rare": [
@@ -4204,6 +4832,13 @@
             "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/",
             "meaning": "勝舞図柄（神拳BAR代用）が斜め・下段に揃う。"
           }
+        ],
+        "flowImages": [
+          {
+            "label": "元のゲームフロー図",
+            "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_flow.png?f=webp",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          }
         ]
       },
       "glossary": [
@@ -4218,8 +4853,12 @@
           "cue": "液晶のあべし表示。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：通常時のゲーム性",
               "url": "https://1geki.jp/slot/l_hokuto_tensei2/41/"
+            },
+            {
+              "label": "一撃：規定あべし",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/45/"
             }
           ]
         },
@@ -4232,7 +4871,7 @@
           "cue": "液晶の獲得あべし・終了後の状態。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：天破の刻",
               "url": "https://1geki.jp/slot/l_hokuto_tensei2/49/"
             }
           ]
@@ -4244,8 +4883,8 @@
           "cue": "天破終了後の状態・演出。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_hokuto_tensei2/41/"
+              "label": "一撃：伝承モード",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/43/"
             }
           ]
         },
@@ -4256,8 +4895,8 @@
           "cue": "残りG数・勝舞魂。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：闘神演舞",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/81/"
             }
           ]
         },
@@ -4268,8 +4907,8 @@
           "cue": "魂の個数・勝舞図柄の停止を区別。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：闘神演舞",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/81/"
             }
           ]
         },
@@ -4280,8 +4919,8 @@
           "cue": "残り魂・相手・勝敗。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E7%A5%9E%E6%8B%B3%E5%8B%9D%E8%88%9E"
+              "label": "一撃：神拳勝舞",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/83/"
             }
           ]
         },
@@ -4294,8 +4933,12 @@
           "cue": "ゾーン名・獲得した勝舞魂。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：拳王強襲",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/85/"
+            },
+            {
+              "label": "一撃：特闘・EXバトル",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/89/"
             }
           ]
         },
@@ -4308,8 +4951,8 @@
           "cue": "演出や状態示唆。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：闘神演舞",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/81/"
             }
           ]
         },
@@ -4320,8 +4963,8 @@
           "cue": "天撃のタイトルと成否。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E5%A4%A9%E6%92%83"
+              "label": "一撃：天撃",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/91/"
             }
           ]
         },
@@ -4332,8 +4975,8 @@
           "cue": "突入タイトル・液晶表示。",
           "references": [
             {
-              "label": "一撃：関連する解説",
-              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+              "label": "一撃：裏闘神演舞",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/93/"
             }
           ]
         },
@@ -4346,12 +4989,1145 @@
           "cue": "発光した位置と色を画像と照合。",
           "references": [
             {
-              "label": "一撃：関連する解説",
+              "label": "一撃：筐体ランプ・演出",
               "url": "https://1geki.jp/slot/l_hokuto_tensei2/53/"
             }
           ]
         }
       ]
+    },
+    {
+      "id": "lycoreco",
+      "name": "スマスロ リコリス・リコイル",
+      "aliases": [
+        "リコリコ",
+        "リコリス",
+        "リコイル",
+        "リコリコ スロット",
+        "リコリスリコイル"
+      ],
+      "maker": "銀座（GINZA）",
+      "date": "2026-09-07",
+      "type": "AT・ST",
+      "payout": "97.9〜114.6%",
+      "source": "https://1geki.jp/slot/l_lycoreco/",
+      "checked": "2027-01-01",
+      "sections": {
+        "設定示唆": "https://1geki.jp/slot/l_lycoreco/0/",
+        "天井・やめ時": "https://1geki.jp/slot/l_lycoreco/3/",
+        "打ち方": "https://1geki.jp/slot/l_lycoreco/2/",
+        "演出・モード": "https://1geki.jp/slot/l_lycoreco/51/",
+        "ゲーム性": "https://1geki.jp/slot/l_lycoreco/41/"
+      },
+      "ceiling": {
+        "source": "https://1geki.jp/slot/l_lycoreco/3/",
+        "modes": [
+          {
+            "label": "通常ラッシュ後",
+            "rules": [
+              {
+                "label": "AT間ゲーム数",
+                "unit": "G",
+                "limit": 850,
+                "extra": "",
+                "note": "公表最大値"
+              },
+              {
+                "label": "CZ間ゲーム数",
+                "unit": "G",
+                "limit": 600,
+                "extra": "",
+                "note": "ラッシュまたはCZ終了後から"
+              }
+            ],
+            "note": "短縮抽選あり"
+          },
+          {
+            "label": "ラッシュ駆け抜け後",
+            "rules": [
+              {
+                "label": "AT間ゲーム数",
+                "unit": "G",
+                "limit": 600,
+                "extra": "",
+                "note": "ラッシュ濃厚のCZ"
+              },
+              {
+                "label": "CZ間ゲーム数",
+                "unit": "G",
+                "limit": 250,
+                "extra": "",
+                "note": "CZ天井"
+              }
+            ],
+            "note": "初回ラッシュ20で終了した場合"
+          },
+          {
+            "label": "設定変更後",
+            "rules": [
+              {
+                "label": "AT間ゲーム数",
+                "unit": "G",
+                "limit": 600,
+                "extra": "",
+                "note": "公表最大"
+              },
+              {
+                "label": "CZ間ゲーム数",
+                "unit": "G",
+                "limit": 250,
+                "extra": "",
+                "note": "公表最大"
+              }
+            ],
+            "note": "設定変更が確認できる場合"
+          },
+          {
+            "label": "上位CZ失敗後",
+            "rules": [
+              {
+                "label": "AT間ゲーム数",
+                "unit": "G",
+                "limit": 250,
+                "extra": "",
+                "note": "ラッシュ濃厚のCZ"
+              }
+            ],
+            "note": "該当状態のみ"
+          },
+          {
+            "label": "CZ終了後（AT間の条件別）",
+            "rules": [
+              {
+                "label": "CZ間ゲーム数",
+                "unit": "G",
+                "limit": 600,
+                "extra": "",
+                "note": "AT間とは別に確認"
+              }
+            ],
+            "note": "AT間天井は前回ラッシュ状態により異なる"
+          }
+        ],
+        "note": "AT間とCZ間のカウンターを区別。上位終了後や個別条件は一撃で確認。"
+      },
+      "cards": [
+        {
+          "cat": "設定示唆",
+          "title": "ラッシュ終了画面の設定示唆",
+          "body": "ロボ太は設定4以上、ハワイは設定6濃厚とされる。私服画面はラッシュ対応キャラと異なるキャラなら設定4以上濃厚。通常の同キャラ私服は別扱い。",
+          "tags": [
+            "ラッシュ終了",
+            "AT終了",
+            "終了画面",
+            "ロボ太",
+            "ハワイ",
+            "千束",
+            "たきな",
+            "私服",
+            "設定示唆"
+          ],
+          "source": "https://1geki.jp/slot/l_lycoreco/6/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "ラッシュ終了画面",
+              "meaning": "終了時に出る画像で設定を示唆する。",
+              "cue": "ラッシュ対応キャラ、服装、登場人物を照合。",
+              "references": [
+                {
+                  "label": "一撃：終了画面の全パターン",
+                  "url": "https://1geki.jp/slot/l_lycoreco/6/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "たきな制服",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou120.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/6/"
+                },
+                {
+                  "label": "千束私服",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou123.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/6/"
+                },
+                {
+                  "label": "ロボ太",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou126.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/6/"
+                },
+                {
+                  "label": "ハワイ",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou127.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/6/"
+                }
+              ],
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "cat": "設定示唆",
+          "title": "サミートロフィー",
+          "body": "銅=設定2以上、銀=3以上、金=4以上、キリン柄=5以上、虹=6の濃厚示唆。出現なしだけで低設定と断定しない。",
+          "tags": [
+            "トロフィー",
+            "銅",
+            "銀",
+            "金",
+            "キリン",
+            "虹",
+            "設定"
+          ],
+          "source": "https://1geki.jp/slot/l_lycoreco/9/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "サミートロフィー",
+              "meaning": "色により設定の下限を示唆する演出。",
+              "cue": "出現位置と色を出典で確認。",
+              "references": [
+                {
+                  "label": "一撃：トロフィー出現率と条件",
+                  "url": "https://1geki.jp/slot/l_lycoreco/9/"
+                }
+              ],
+              "images": [],
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "cat": "演出・モード",
+          "title": "CZ終了のアイキャッチ",
+          "body": "クルミBは天井短縮期待度が高く、千束BはCZ復活濃厚とされる。CZ終了画面とラッシュ終了画面は別の意味。",
+          "tags": [
+            "CZ終了",
+            "アイキャッチ",
+            "クルミ",
+            "千束",
+            "たきな",
+            "天井短縮",
+            "復活"
+          ],
+          "source": "https://1geki.jp/slot/l_lycoreco/51/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "アイキャッチ",
+              "meaning": "CZ終了後の絵柄により天井短縮や復活期待度を示唆。",
+              "cue": "CZ失敗後に表示された絵を照合。",
+              "references": [
+                {
+                  "label": "一撃：CZ終了画面一覧",
+                  "url": "https://1geki.jp/slot/l_lycoreco/51/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "クルミB",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou135.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/51/"
+                },
+                {
+                  "label": "千束B",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou137.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/51/"
+                }
+              ],
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "cat": "演出・モード",
+          "title": "変換・変換高確率",
+          "body": "リール逆回転と彼岸花図柄の停止が変換演出。変換後は前兆ステージや当否告知へ。変換高確率中は発生率が上がる。",
+          "tags": [
+            "変換",
+            "変換高確",
+            "彼岸花",
+            "リール逆回転",
+            "公園",
+            "帯",
+            "UI"
+          ],
+          "source": "https://1geki.jp/slot/l_lycoreco/43/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "変換",
+              "meaning": "リールが逆回転し彼岸花図柄が揃う演出。",
+              "cue": "リールと帯の表示、前兆ステージを確認。",
+              "references": [
+                {
+                  "label": "一撃：変換抽選・高確率",
+                  "url": "https://1geki.jp/slot/l_lycoreco/43/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "通常時の変換",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou15.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/43/"
+                },
+                {
+                  "label": "変換高確率",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou17.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/43/"
+                },
+                {
+                  "label": "液晶UIの比較",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou115.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/43/"
+                }
+              ],
+              "aliases": [
+                "変換高確率",
+                "変換高確"
+              ]
+            }
+          ]
+        },
+        {
+          "cat": "設定示唆",
+          "title": "共通ベルと変換高確の設定差",
+          "body": "通常時の共通ベル（右下がり）は設定1で1/95.8、設定6で1/79.1。弱リコリス目の変換高確移行率は設定1・2が38.3%、設定6が44.9%。少数の観測だけで設定確定はできない。",
+          "tags": [
+            "共通ベル",
+            "右下がり",
+            "弱リコリス目",
+            "変換高確",
+            "設定差"
+          ],
+          "source": "https://1geki.jp/slot/l_lycoreco/0/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "共通ベル",
+              "meaning": "押し順ナビなどと区別して確認する右下がりベルの停止形。",
+              "cue": "通常時の停止形を見比べる。",
+              "references": [
+                {
+                  "label": "一撃：設定差・共通ベル",
+                  "url": "https://1geki.jp/slot/l_lycoreco/0/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "共通ベル（右下がり）",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata16.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/0/"
+                }
+              ],
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "cat": "天井・やめ時",
+          "title": "AT間とCZ間の天井条件",
+          "body": "通常ラッシュ後は最大850G（AT間）、600G（CZ間）。駆け抜け・リセット後は600G/250G、上位CZ失敗後のAT間は最大250G。条件とカウンターを区別。",
+          "tags": [
+            "天井",
+            "リセット",
+            "朝一",
+            "駆け抜け",
+            "上位CZ失敗",
+            "AT間",
+            "CZ間"
+          ],
+          "source": "https://1geki.jp/slot/l_lycoreco/3/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "AT間天井・CZ間天井",
+              "meaning": "AT当たりとCZの上限は別。前回のラッシュ終了状態などに応じて短縮される。",
+              "cue": "現在G数と前回終了状態の両方を見て条件を照合。",
+              "references": [
+                {
+                  "label": "一撃：条件別の天井・やめどき",
+                  "url": "https://1geki.jp/slot/l_lycoreco/3/"
+                }
+              ],
+              "images": [],
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "cat": "ゲーム性",
+          "title": "オポジットバトルとファーストリコリス",
+          "body": "通常時CZの2種類。オポジットバトル8Gはブラックアウトで成功。ファーストリコリス8Gはフリーズが成功の目印。",
+          "tags": [
+            "CZ",
+            "オポジットバトル",
+            "幼少期CZ",
+            "ファーストリコリス",
+            "ブラックアウト",
+            "フリーズ"
+          ],
+          "source": "https://1geki.jp/slot/l_lycoreco/47/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "オポジットバトル",
+              "meaning": "通常時の主なCZ。8Gでブラックアウトを目指す。",
+              "cue": "リールロック進行・液晶暗転。",
+              "references": [
+                {
+                  "label": "一撃：オポジットバトル",
+                  "url": "https://1geki.jp/slot/l_lycoreco/47/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "オポジットバトル突入時",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou23.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/47/"
+                },
+                {
+                  "label": "ブラックアウト",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou27.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/47/"
+                }
+              ],
+              "aliases": []
+            },
+            {
+              "name": "ファーストリコリス",
+              "meaning": "幼少期の高成功期待度CZ。8Gでフリーズが成功の目印。",
+              "cue": "突入画面のノイズや幼少期の絵。",
+              "references": [
+                {
+                  "label": "一撃：ファーストリコリス",
+                  "url": "https://1geki.jp/slot/l_lycoreco/49/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "ファーストリコリス突入画面",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou28.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/49/"
+                }
+              ],
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "cat": "ゲーム性",
+          "title": "リコリスラッシュ20・50と才能",
+          "body": "初回20G＋α中にボーナス当選するとウォールナットハックでラッシュ50へ。前半50G＋α・後半ST10G＋αでポイント1000ptを目指す。",
+          "tags": [
+            "ラッシュ",
+            "20G",
+            "50G",
+            "ST",
+            "ウォールナットハック",
+            "才能",
+            "1000pt",
+            "ポイント"
+          ],
+          "source": "https://1geki.jp/slot/l_lycoreco/81/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "リコリスラッシュ",
+              "meaning": "ボーナス高確率区間。初回20と初回成功後の50で仕組みが異なる。",
+              "cue": "左下の才能アイコン、残りG数、ポイント表示。",
+              "references": [
+                {
+                  "label": "一撃：リコリスラッシュの詳しい進行",
+                  "url": "https://1geki.jp/slot/l_lycoreco/81/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "千束ラッシュ",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou04.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/81/"
+                },
+                {
+                  "label": "ラッシュのフロー",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou30.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/81/"
+                },
+                {
+                  "label": "ウォールナットハック",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou31.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/81/"
+                }
+              ],
+              "aliases": []
+            },
+            {
+              "name": "才能",
+              "meaning": "対応役と才能レベルで抽選に関係する機種内要素。",
+              "cue": "液晶左下アイコン。",
+              "references": [
+                {
+                  "label": "一撃：才能・ラッシュの流れ",
+                  "url": "https://1geki.jp/slot/l_lycoreco/81/"
+                }
+              ],
+              "images": [],
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "cat": "ゲーム性",
+          "title": "上位CZ・上位ラッシュ・特化ゾーン",
+          "body": "1000ptでリコイル オブ リコリス（上位CZ）を獲得。成功時はエピローグ等を経てラッシュW。W中のポイントMAXはセットストック獲得。",
+          "tags": [
+            "上位CZ",
+            "リコイル オブ リコリス",
+            "リコリスラッシュW",
+            "レジェンダリーリコリス"
+          ],
+          "source": "https://1geki.jp/slot/l_lycoreco/85/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "リコイル オブ リコリス",
+              "meaning": "上位ラッシュ突入をかける10GのCZ。",
+              "cue": "ゾーン名と成否。",
+              "references": [
+                {
+                  "label": "一撃：上位CZ",
+                  "url": "https://1geki.jp/slot/l_lycoreco/85/"
+                },
+                {
+                  "label": "一撃：上位ラッシュW",
+                  "url": "https://1geki.jp/slot/l_lycoreco/87/"
+                },
+                {
+                  "label": "一撃：レジェンダリーリコリス",
+                  "url": "https://1geki.jp/slot/l_lycoreco/89/"
+                }
+              ],
+              "images": [],
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "通常時の打ち方・狙う図柄",
+          "body": "左黒BAR狙い。スイカが停止したら中・右も黒BARを目安にスイカ狙い。他は残り適当打ち。通常時の変則押しはペナルティの可能性がある。",
+          "tags": [
+            "打ち方",
+            "目押し",
+            "フリー打ち",
+            "黒BAR",
+            "スイカ",
+            "押し順"
+          ],
+          "source": "https://1geki.jp/slot/l_lycoreco/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "通常時の打ち方",
+              "meaning": "目押しが必要（黒BAR）。スイカを取りこぼさないようにする。",
+              "cue": "左黒BARと、スイカ停止時の中右BAR位置。",
+              "references": [
+                {
+                  "label": "一撃：通常時・AT中の打ち方",
+                  "url": "https://1geki.jp/slot/l_lycoreco/2/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "左黒BARを狙う",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata01.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/2/"
+                },
+                {
+                  "label": "スイカ停止時は中・右もBAR",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata08.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/2/"
+                }
+              ],
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "レア役・リール停止形の早見",
+          "body": "チェリー、スイカ、弱・強リコリス目、中段チェリーの例。停止形は狙う位置などで異なる。",
+          "tags": [
+            "レア役",
+            "停止形",
+            "チェリー",
+            "スイカ",
+            "弱リコリス目",
+            "強リコリス目",
+            "中段チェリー"
+          ],
+          "source": "https://1geki.jp/slot/l_lycoreco/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "レア役の停止形",
+              "meaning": "リールの図柄・ラインで区別する。",
+              "cue": "各停止形の参考画像を照合。",
+              "references": [
+                {
+                  "label": "一撃：レア役一覧",
+                  "url": "https://1geki.jp/slot/l_lycoreco/2/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "チェリー",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata11.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/2/",
+                  "meaning": "左チェリー、右中段はBAR・7・ブランク以外。"
+                },
+                {
+                  "label": "スイカ",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata09.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/2/",
+                  "meaning": "右下がりのスイカ揃い。"
+                },
+                {
+                  "label": "弱リコリス目",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata03.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/2/",
+                  "meaning": "中段にリプレイ・リプレイ・変換図柄。"
+                },
+                {
+                  "label": "強リコリス目",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata12.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/2/",
+                  "meaning": "中段以外にリプレイ・リプレイ・変換図柄。"
+                },
+                {
+                  "label": "中段チェリー",
+                  "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata07.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_lycoreco/2/",
+                  "meaning": "左中段チェリー。中右はBARが揃う停止形もある。"
+                }
+              ],
+              "aliases": []
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "name": "オポジットバトル",
+          "meaning": "基本の8G CZ。ブラックアウトが成功の目印。",
+          "cue": "リールロックと暗転。",
+          "references": [
+            {
+              "label": "一撃：オポジットバトル",
+              "url": "https://1geki.jp/slot/l_lycoreco/47/"
+            }
+          ],
+          "images": [
+            {
+              "label": "オポジットバトル突入時",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou23.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/47/"
+            },
+            {
+              "label": "ブラックアウト",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou27.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/47/"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "name": "ファーストリコリス",
+          "meaning": "幼少期のCZ。フリーズ発生が成功の目印。",
+          "cue": "ノイズ、幼少期の液晶。",
+          "references": [
+            {
+              "label": "一撃：幼少期CZ",
+              "url": "https://1geki.jp/slot/l_lycoreco/49/"
+            }
+          ],
+          "images": [
+            {
+              "label": "ファーストリコリス突入画面",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou28.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/49/"
+            }
+          ],
+          "aliases": [
+            "幼少期CZ"
+          ]
+        },
+        {
+          "name": "変換",
+          "meaning": "逆回転して彼岸花図柄が停止する演出。",
+          "cue": "リールと変換告知、前兆。",
+          "references": [
+            {
+              "label": "一撃：変換抽選",
+              "url": "https://1geki.jp/slot/l_lycoreco/43/"
+            }
+          ],
+          "images": [
+            {
+              "label": "通常時の変換",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou15.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/43/"
+            }
+          ],
+          "aliases": [
+            "彼岸花図柄"
+          ]
+        },
+        {
+          "name": "変換高確率",
+          "meaning": "変換が発生しやすい状態。",
+          "cue": "液晶の帯・UI。",
+          "references": [
+            {
+              "label": "一撃：変換高確率",
+              "url": "https://1geki.jp/slot/l_lycoreco/43/"
+            }
+          ],
+          "images": [
+            {
+              "label": "変換高確率",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou17.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/43/"
+            },
+            {
+              "label": "液晶UIの比較",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou115.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/43/"
+            }
+          ],
+          "aliases": [
+            "変換高確"
+          ]
+        },
+        {
+          "name": "スタンプカード",
+          "meaning": "規定G数前兆の失敗時などに出現。スタンプMAXでCZ抽選に関係。",
+          "cue": "前兆終了時のカード表示。",
+          "references": [
+            {
+              "label": "一撃：ゾーン・スタンプ",
+              "url": "https://1geki.jp/slot/l_lycoreco/45/"
+            }
+          ],
+          "images": [],
+          "aliases": [
+            "スタンプMAX",
+            "スタンプ"
+          ]
+        },
+        {
+          "name": "プロローグ",
+          "meaning": "初当たりからラッシュへ移る前の初回ボーナス。約100枚獲得し、レア役で才能抽選。",
+          "cue": "初当たり後のEPタイトル。",
+          "references": [
+            {
+              "label": "一撃：プロローグ",
+              "url": "https://1geki.jp/slot/l_lycoreco/61/"
+            }
+          ],
+          "images": [],
+          "aliases": []
+        },
+        {
+          "name": "アフターエピソード",
+          "meaning": "直撃時などに発生する初当たりエピソード。",
+          "cue": "連続演出の成功後にEPへ移行するか確認。",
+          "references": [
+            {
+              "label": "一撃：アフターエピソード",
+              "url": "https://1geki.jp/slot/l_lycoreco/61/"
+            }
+          ],
+          "images": [],
+          "aliases": []
+        },
+        {
+          "name": "才能",
+          "meaning": "ラッシュ中の対応役・才能レベルに関係する要素。",
+          "cue": "液晶左下の才能アイコン。",
+          "references": [
+            {
+              "label": "一撃：才能",
+              "url": "https://1geki.jp/slot/l_lycoreco/81/"
+            }
+          ],
+          "images": [
+            {
+              "label": "千束ラッシュ",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou04.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/81/"
+            }
+          ],
+          "aliases": [
+            "才能レベル",
+            "才能アイコン"
+          ]
+        },
+        {
+          "name": "ウォールナットハック",
+          "meaning": "初回20G＋αラッシュ中のボーナス当選後、ラッシュ50への切り替えに関係する演出。",
+          "cue": "専用のウォールナットハック告知。",
+          "references": [
+            {
+              "label": "一撃：ラッシュフロー",
+              "url": "https://1geki.jp/slot/l_lycoreco/81/"
+            }
+          ],
+          "images": [
+            {
+              "label": "ウォールナットハック",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou31.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/81/"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "name": "リコリスラッシュ20",
+          "meaning": "初回の20G＋αボーナス高確区間。",
+          "cue": "残りG数、初回ボーナス成否。",
+          "references": [
+            {
+              "label": "一撃：ラッシュ20",
+              "url": "https://1geki.jp/slot/l_lycoreco/81/"
+            }
+          ],
+          "images": [],
+          "aliases": []
+        },
+        {
+          "name": "リコリスラッシュ50",
+          "meaning": "初回ボーナス当選後の50G＋α・ST10G＋α構成。",
+          "cue": "前半／後半の表示と1000ptメーター。",
+          "references": [
+            {
+              "label": "一撃：ラッシュ50",
+              "url": "https://1geki.jp/slot/l_lycoreco/81/"
+            }
+          ],
+          "images": [
+            {
+              "label": "ラッシュのフロー",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou30.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/81/"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "name": "リコイル オブ リコリス",
+          "meaning": "上位ラッシュに進むための10Gの上位CZ。",
+          "cue": "画面のCZ名と成否。",
+          "references": [
+            {
+              "label": "一撃：上位CZ",
+              "url": "https://1geki.jp/slot/l_lycoreco/85/"
+            }
+          ],
+          "images": [],
+          "aliases": []
+        },
+        {
+          "name": "リコリスラッシュW",
+          "meaning": "チェリー・スイカの才能レベル2が点灯する上位ラッシュ。MAXポイントでセットストック。",
+          "cue": "才能、ポイント、Wの表示。",
+          "references": [
+            {
+              "label": "一撃：上位ラッシュ",
+              "url": "https://1geki.jp/slot/l_lycoreco/87/"
+            }
+          ],
+          "images": [],
+          "aliases": []
+        },
+        {
+          "name": "レジェンダリーリコリス",
+          "meaning": "毎G枚数上乗せを抽選する特化ゾーン。",
+          "cue": "特化ゾーンのタイトルと上乗せ。",
+          "references": [
+            {
+              "label": "一撃：レジェンダリーリコリス",
+              "url": "https://1geki.jp/slot/l_lycoreco/89/"
+            }
+          ],
+          "images": [],
+          "aliases": []
+        },
+        {
+          "name": "リコイルアタック",
+          "meaning": "ボーナス中の枚数上乗せ演出。",
+          "cue": "PUSHでの獲得枚数の告知。",
+          "references": [
+            {
+              "label": "一撃：ラッシュ中のボーナス",
+              "url": "https://1geki.jp/slot/l_lycoreco/83/"
+            }
+          ],
+          "images": [],
+          "aliases": []
+        },
+        {
+          "name": "駆け抜け",
+          "meaning": "初回ラッシュ20でボーナスを獲得できず終了する状態。",
+          "cue": "前回のラッシュ種類とボーナス履歴。",
+          "references": [
+            {
+              "label": "一撃：駆け抜け後の天井",
+              "url": "https://1geki.jp/slot/l_lycoreco/3/"
+            }
+          ],
+          "images": [],
+          "aliases": []
+        }
+      ],
+      "playGuide": {
+        "summary": "通常時 → オポジット／幼少期CZ → プロローグ → ラッシュ20 → ラッシュ50・ST → 上位CZ → ラッシュW",
+        "source": "https://1geki.jp/slot/l_lycoreco/41/",
+        "normal": {
+          "badge": "目押し必要（黒BAR）",
+          "aim": "左黒BAR、スイカ停止なら中・右も黒BAR目安。その他は中右適当打ち。ナビ・図柄指示を優先。",
+          "warning": "通常時の変則押しは避ける。スイカ取りこぼしに注意。ボーナス・AT中はナビや狙え指示を優先。",
+          "source": "https://1geki.jp/slot/l_lycoreco/2/",
+          "images": [
+            {
+              "label": "左黒BARを狙う",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata01.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/2/"
+            },
+            {
+              "label": "スイカ停止時は中・右もBAR",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata08.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/2/"
+            }
+          ]
+        },
+        "rare": [
+          {
+            "label": "チェリー",
+            "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata11.png?f=webp",
+            "source": "https://1geki.jp/slot/l_lycoreco/2/",
+            "meaning": "左チェリー、右中段はBAR・7・ブランク以外。"
+          },
+          {
+            "label": "スイカ",
+            "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata09.png?f=webp",
+            "source": "https://1geki.jp/slot/l_lycoreco/2/",
+            "meaning": "右下がりのスイカ揃い。"
+          },
+          {
+            "label": "弱リコリス目",
+            "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata03.png?f=webp",
+            "source": "https://1geki.jp/slot/l_lycoreco/2/",
+            "meaning": "中段にリプレイ・リプレイ・変換図柄。"
+          },
+          {
+            "label": "強リコリス目",
+            "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata12.png?f=webp",
+            "source": "https://1geki.jp/slot/l_lycoreco/2/",
+            "meaning": "中段以外にリプレイ・リプレイ・変換図柄。"
+          },
+          {
+            "label": "中段チェリー",
+            "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_uchikata07.png?f=webp",
+            "source": "https://1geki.jp/slot/l_lycoreco/2/",
+            "meaning": "左中段チェリー。中右はBARが揃う停止形もある。"
+          }
+        ],
+        "stages": [
+          {
+            "label": "通常時",
+            "goal": "規定G数、変換、スタンプMAX等からCZ・ラッシュ初当たりへ。",
+            "watch": "液晶G数、変換高確の帯、リコリス・公園ステージ、スタンプカード。",
+            "aim": "左黒BAR、スイカ停止なら中・右も黒BAR目安。その他は中右適当打ち。ナビ・図柄指示を優先。",
+            "next": "オポジットバトル／ファーストリコリス、または直撃",
+            "otherwise": "通常時に戻る",
+            "source": "https://1geki.jp/slot/l_lycoreco/41/",
+            "references": [
+              {
+                "label": "一撃：通常時のゲーム性",
+                "url": "https://1geki.jp/slot/l_lycoreco/41/"
+              },
+              {
+                "label": "一撃：変換抽選",
+                "url": "https://1geki.jp/slot/l_lycoreco/43/"
+              },
+              {
+                "label": "一撃：ゾーン・スタンプ",
+                "url": "https://1geki.jp/slot/l_lycoreco/45/"
+              }
+            ]
+          },
+          {
+            "label": "オポジットバトル／ファーストリコリス",
+            "goal": "8GのCZでラッシュ当選を目指す。",
+            "watch": "通常CZはリールロック→暗転、幼少期CZはリール停止等のフリーズ。",
+            "aim": "左黒BAR、スイカ停止なら中・右も黒BAR目安。その他は中右適当打ち。ナビ・図柄指示を優先。",
+            "next": "プロローグ・ラッシュ",
+            "otherwise": "CZ終了画面・アイキャッチ、通常時",
+            "source": "https://1geki.jp/slot/l_lycoreco/47/",
+            "references": [
+              {
+                "label": "一撃：オポジットバトル",
+                "url": "https://1geki.jp/slot/l_lycoreco/47/"
+              },
+              {
+                "label": "一撃：ファーストリコリス",
+                "url": "https://1geki.jp/slot/l_lycoreco/49/"
+              },
+              {
+                "label": "一撃：CZ終了アイキャッチ",
+                "url": "https://1geki.jp/slot/l_lycoreco/51/"
+              }
+            ]
+          },
+          {
+            "label": "プロローグ／アフターエピソード",
+            "goal": "初当たりボーナスの消化、才能の獲得。直撃時はアフターエピソードを経由。",
+            "watch": "EP名、才能獲得告知、直撃時のシームレスな移行。",
+            "aim": "左黒BAR、スイカ停止なら中・右も黒BAR目安。その他は中右適当打ち。ナビ・図柄指示を優先。",
+            "next": "リコリスラッシュ20",
+            "otherwise": "消化後ラッシュへ",
+            "source": "https://1geki.jp/slot/l_lycoreco/61/",
+            "references": [
+              {
+                "label": "一撃：プロローグ・直撃",
+                "url": "https://1geki.jp/slot/l_lycoreco/61/"
+              }
+            ]
+          },
+          {
+            "label": "リコリスラッシュ20",
+            "goal": "初回20G＋α中に最初のボーナスを獲得する。",
+            "watch": "残りG数、液晶左下の才能、変換・当否演出。",
+            "aim": "左黒BAR、スイカ停止なら中・右も黒BAR目安。その他は中右適当打ち。ナビ・図柄指示を優先。",
+            "next": "ウォールナットハック→ラッシュ50",
+            "otherwise": "駆け抜け時は終了画面・短縮条件",
+            "source": "https://1geki.jp/slot/l_lycoreco/81/",
+            "references": [
+              {
+                "label": "一撃：ラッシュ20とウォールナットハック",
+                "url": "https://1geki.jp/slot/l_lycoreco/81/"
+              },
+              {
+                "label": "一撃：駆け抜け後の天井",
+                "url": "https://1geki.jp/slot/l_lycoreco/3/"
+              }
+            ]
+          },
+          {
+            "label": "リコリスラッシュ50／ST",
+            "goal": "前半50G＋αと後半ST10G＋αでボーナスをつなぎ、1000pt獲得を目指す。",
+            "watch": "残りG数、才能の対応役、ポイントメーター。",
+            "aim": "左黒BAR、スイカ停止なら中・右も黒BAR目安。その他は中右適当打ち。ナビ・図柄指示を優先。",
+            "next": "ボーナス・1000pt到達で上位CZ",
+            "otherwise": "ラッシュ終了",
+            "source": "https://1geki.jp/slot/l_lycoreco/81/",
+            "references": [
+              {
+                "label": "一撃：ラッシュ50・ST",
+                "url": "https://1geki.jp/slot/l_lycoreco/81/"
+              },
+              {
+                "label": "一撃：ラッシュ中のボーナス",
+                "url": "https://1geki.jp/slot/l_lycoreco/83/"
+              }
+            ]
+          },
+          {
+            "label": "ラッシュ中ボーナス",
+            "goal": "枚数・ポイント等を獲得して次のラッシュへ。",
+            "watch": "ボーナス種別、ポイント、カットイン、ギフトなど。",
+            "aim": "左黒BAR、スイカ停止なら中・右も黒BAR目安。その他は中右適当打ち。ナビ・図柄指示を優先。",
+            "next": "ラッシュ再開・MAXなら上位CZ獲得",
+            "otherwise": "液晶の次区間を確認",
+            "source": "https://1geki.jp/slot/l_lycoreco/83/",
+            "references": [
+              {
+                "label": "一撃：ラッシュ中ボーナス",
+                "url": "https://1geki.jp/slot/l_lycoreco/83/"
+              }
+            ]
+          },
+          {
+            "label": "リコイル オブ リコリス",
+            "goal": "10Gの上位CZでラッシュW突入を目指す。",
+            "watch": "毎Gの演出・成否、違和感告知。",
+            "aim": "左黒BAR、スイカ停止なら中・右も黒BAR目安。その他は中右適当打ち。ナビ・図柄指示を優先。",
+            "next": "エピローグ等から上位ラッシュW",
+            "otherwise": "上位CZ失敗後はAT間短縮条件",
+            "source": "https://1geki.jp/slot/l_lycoreco/85/",
+            "references": [
+              {
+                "label": "一撃：上位CZ",
+                "url": "https://1geki.jp/slot/l_lycoreco/85/"
+              },
+              {
+                "label": "一撃：失敗後の天井",
+                "url": "https://1geki.jp/slot/l_lycoreco/3/"
+              }
+            ]
+          },
+          {
+            "label": "リコリスラッシュW／レジェンダリー",
+            "goal": "上位ラッシュでボーナスとセットストック、特化ゾーンでは枚数上乗せ抽選。",
+            "watch": "才能レベル、ポイント、ボーナス・ゾーン名。",
+            "aim": "左黒BAR、スイカ停止なら中・右も黒BAR目安。その他は中右適当打ち。ナビ・図柄指示を優先。",
+            "next": "ポイントMAXで上位ラッシュのセットストック",
+            "otherwise": "終了画面・引き戻し状態確認",
+            "source": "https://1geki.jp/slot/l_lycoreco/87/",
+            "references": [
+              {
+                "label": "一撃：上位ラッシュW",
+                "url": "https://1geki.jp/slot/l_lycoreco/87/"
+              },
+              {
+                "label": "一撃：レジェンダリーリコリス",
+                "url": "https://1geki.jp/slot/l_lycoreco/89/"
+              }
+            ]
+          },
+          {
+            "label": "ラッシュ終了",
+            "goal": "終了画面、サミートロフィー、天井状態を別々に確認。",
+            "watch": "対応キャラと私服、ドレスコード・ロボ太・ハワイ、トロフィー。",
+            "aim": "左黒BAR、スイカ停止なら中・右も黒BAR目安。その他は中右適当打ち。ナビ・図柄指示を優先。",
+            "next": "引き戻し・次の当否",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_lycoreco/6/",
+            "references": [
+              {
+                "label": "一撃：終了画面",
+                "url": "https://1geki.jp/slot/l_lycoreco/6/"
+              },
+              {
+                "label": "一撃：サミートロフィー",
+                "url": "https://1geki.jp/slot/l_lycoreco/9/"
+              },
+              {
+                "label": "一撃：終了後の条件",
+                "url": "https://1geki.jp/slot/l_lycoreco/3/"
+              }
+            ]
+          }
+        ],
+        "flowImages": [
+          {
+            "label": "元のゲームフロー図",
+            "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_flow.png?f=webp",
+            "source": "https://1geki.jp/slot/l_lycoreco/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          }
+        ]
+      }
     }
   ]
 }
