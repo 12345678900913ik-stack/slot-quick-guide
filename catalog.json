@@ -30,7 +30,9 @@
             "設定示唆",
             "画像",
             "メーター"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5131#anc-title-96391",
+          "sourceType": "section"
         },
         {
           "cat": "天井・やめ時",
@@ -42,7 +44,9 @@
             "スルー",
             "朝イチ",
             "リセット"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5131#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "sourceType": "section"
         },
         {
           "cat": "打ち方",
@@ -55,7 +59,9 @@
             "打ち方",
             "リール",
             "画像"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5131#anc-title-96343",
+          "sourceType": "section"
         },
         {
           "cat": "ゲーム性",
@@ -71,9 +77,63 @@
             "CZ",
             "AT",
             "バトル"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/upload/machines/5131/flow.jpg?t=1798738538",
+          "sourceType": "image",
+          "articleSource": "https://p-town.dmm.com/machines/5131"
         }
-      ]
+      ],
+      "sections": {
+        "設定示唆": "https://p-town.dmm.com/machines/5131#anc-point",
+        "天井・やめ時": "https://p-town.dmm.com/machines/5131#anc-zone",
+        "打ち方": "https://p-town.dmm.com/machines/5131#anc-stroke",
+        "演出・モード": "https://p-town.dmm.com/machines/5131#anc-capture_normal"
+      },
+      "ceiling": {
+        "modes": [
+          {
+            "label": "通常時",
+            "rules": [
+              {
+                "label": "CZ間の液晶ゲーム数",
+                "unit": "G",
+                "limit": 300,
+                "extra": "＋α",
+                "note": ""
+              },
+              {
+                "label": "連続CZスルー",
+                "unit": "回",
+                "limit": 6,
+                "extra": "",
+                "note": "7回目のCZがAT濃厚"
+              }
+            ],
+            "note": ""
+          },
+          {
+            "label": "設定変更後",
+            "rules": [
+              {
+                "label": "CZ間の液晶ゲーム数",
+                "unit": "G",
+                "limit": 200,
+                "extra": "＋α",
+                "note": ""
+              },
+              {
+                "label": "連続CZスルー",
+                "unit": "回",
+                "limit": 4,
+                "extra": "",
+                "note": "5回目のCZがAT濃厚"
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "source": "https://p-town.dmm.com/machines/5131#anc-category-ceiling"
+      }
     },
     {
       "id": "twin2",
@@ -100,7 +160,8 @@
             "ハマり",
             "ゲーム数"
           ],
-          "source": "https://p-town.dmm.com/specials/5645"
+          "source": "https://p-town.dmm.com/machines/5101#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "sourceType": "section"
         },
         {
           "cat": "設定示唆",
@@ -112,7 +173,9 @@
             "出目",
             "設定差",
             "ART"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5101#anc-title-96093",
+          "sourceType": "section"
         },
         {
           "cat": "設定示唆",
@@ -123,7 +186,9 @@
             "ロリロリ",
             "ビッグ",
             "ボーナス"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5101#anc-title-96091",
+          "sourceType": "section"
         },
         {
           "cat": "ゲーム性",
@@ -139,9 +204,23 @@
             "通常時",
             "ボーナス",
             "ART抽選・消化"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/upload/machines/5101/flow.jpg?t=1798738531",
+          "sourceType": "image",
+          "articleSource": "https://p-town.dmm.com/machines/5101"
         }
-      ]
+      ],
+      "sections": {
+        "設定示唆": "https://p-town.dmm.com/machines/5101#anc-point",
+        "天井・やめ時": "https://p-town.dmm.com/machines/5101#anc-zone",
+        "打ち方": "https://p-town.dmm.com/machines/5101#anc-stroke",
+        "演出・モード": "https://p-town.dmm.com/machines/5101#anc-capture_normal"
+      },
+      "ceiling": {
+        "none": true,
+        "note": "ゲーム数天井は搭載されていません。",
+        "source": "https://p-town.dmm.com/machines/5101#anc-category-ceiling"
+      }
     },
     {
       "id": "zega",
@@ -169,7 +248,9 @@
             "2連続",
             "示唆",
             "画像"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5109#anc-title-96085",
+          "sourceType": "section"
         },
         {
           "cat": "設定示唆",
@@ -182,7 +263,9 @@
             "森羅万象",
             "幻体",
             "画面"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5109#anc-title-95862",
+          "sourceType": "section"
         },
         {
           "cat": "天井・やめ時",
@@ -195,7 +278,9 @@
             "朝イチ",
             "スルー",
             "ゲーム数"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5109#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "sourceType": "section"
         },
         {
           "cat": "ゲーム性",
@@ -212,9 +297,91 @@
             "CZ",
             "ボーナス",
             "ゼーガシステム"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/upload/machines/5109/flow.jpg?t=1798738533",
+          "sourceType": "image",
+          "articleSource": "https://p-town.dmm.com/machines/5109"
         }
-      ]
+      ],
+      "sections": {
+        "設定示唆": "https://p-town.dmm.com/machines/5109#anc-point",
+        "天井・やめ時": "https://p-town.dmm.com/machines/5109#anc-zone",
+        "打ち方": "https://p-town.dmm.com/machines/5109#anc-stroke",
+        "演出・モード": "https://p-town.dmm.com/machines/5109#anc-capture_normal"
+      },
+      "ceiling": {
+        "modes": [
+          {
+            "label": "通常時",
+            "rules": [
+              {
+                "label": "通常時ゲーム数",
+                "unit": "G",
+                "limit": 831,
+                "extra": "＋α",
+                "note": ""
+              },
+              {
+                "label": "CZ間ゲーム数",
+                "unit": "G",
+                "limit": 400,
+                "extra": "＋α",
+                "note": "200・300・400Gから抽選"
+              },
+              {
+                "label": "CZスルー回数",
+                "unit": "回",
+                "limit": 7,
+                "extra": "",
+                "note": "ボーナス当選でリセットされない場合あり"
+              }
+            ],
+            "note": ""
+          },
+          {
+            "label": "設定変更後",
+            "rules": [
+              {
+                "label": "通常時ゲーム数",
+                "unit": "G",
+                "limit": 599,
+                "extra": "＋α",
+                "note": ""
+              },
+              {
+                "label": "CZ間ゲーム数",
+                "unit": "G",
+                "limit": 200,
+                "extra": "＋α",
+                "note": ""
+              },
+              {
+                "label": "CZスルー回数",
+                "unit": "回",
+                "limit": 5,
+                "extra": "",
+                "note": ""
+              }
+            ],
+            "note": ""
+          },
+          {
+            "label": "ハル決戦敗北後・ゼーガシステム抜け後",
+            "rules": [
+              {
+                "label": "ボーナス間ゲーム数",
+                "unit": "G",
+                "limit": 200,
+                "extra": "＋α",
+                "note": ""
+              }
+            ],
+            "note": "該当状態が確認できた場合のみ。"
+          }
+        ],
+        "note": "液晶のCZ間ゲーム数と通常時ゲーム数は別。",
+        "source": "https://p-town.dmm.com/machines/5109#anc-category-ceiling"
+      }
     },
     {
       "id": "monster-sun",
@@ -243,7 +410,9 @@
             "3G",
             "設定6",
             "画像"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5095#anc-title-94865",
+          "sourceType": "section"
         },
         {
           "cat": "設定示唆",
@@ -254,7 +423,9 @@
             "ブレイクゾーン",
             "確率",
             "設定差"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5095#anc-title-94693",
+          "sourceType": "section"
         },
         {
           "cat": "ゲーム性",
@@ -271,7 +442,10 @@
             "CZ",
             "AT",
             "盟勇クエスト"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/upload/machines/5095/flow.jpg?t=1798738540",
+          "sourceType": "image",
+          "articleSource": "https://p-town.dmm.com/machines/5095"
         },
         {
           "cat": "演出・モード",
@@ -285,9 +459,64 @@
             "画像",
             "画面"
           ],
-          "kind": "link"
+          "kind": "link",
+          "source": "https://p-town.dmm.com/machines/5095#anc-title-94173",
+          "sourceType": "section"
+        },
+        {
+          "cat": "天井・やめ時",
+          "title": "天井条件",
+          "body": "通常時：999G＋α（AT間ゲーム数）、333G＋α（CZ間ゲーム数）、6回（連続CZスルー）。条件は出典参照。",
+          "tags": [
+            "天井",
+            "ゲーム数",
+            "朝イチ",
+            "リセット",
+            "狙い目"
+          ],
+          "source": "https://p-town.dmm.com/machines/5095#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "sourceType": "section"
         }
-      ]
+      ],
+      "sections": {
+        "設定示唆": "https://p-town.dmm.com/machines/5095#anc-point",
+        "天井・やめ時": "https://p-town.dmm.com/machines/5095#anc-zone",
+        "打ち方": "https://p-town.dmm.com/machines/5095#anc-stroke",
+        "演出・モード": "https://p-town.dmm.com/machines/5095#anc-capture_normal"
+      },
+      "ceiling": {
+        "modes": [
+          {
+            "label": "通常時",
+            "rules": [
+              {
+                "label": "AT間ゲーム数",
+                "unit": "G",
+                "limit": 999,
+                "extra": "＋α",
+                "note": ""
+              },
+              {
+                "label": "CZ間ゲーム数",
+                "unit": "G",
+                "limit": 333,
+                "extra": "＋α",
+                "note": ""
+              },
+              {
+                "label": "連続CZスルー",
+                "unit": "回",
+                "limit": 6,
+                "extra": "",
+                "note": ""
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "note": "設定変更に関する追加条件は元記事のリセット仕様を参照。",
+        "source": "https://p-town.dmm.com/machines/5095#anc-category-ceiling"
+      }
     },
     {
       "id": "kanokari",
@@ -315,7 +544,9 @@
             "リセット",
             "朝イチ",
             "スルー"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5065#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "sourceType": "section"
         },
         {
           "cat": "設定示唆",
@@ -326,7 +557,9 @@
             "ユメカノ",
             "モード",
             "設定差"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5065#anc-title-94101",
+          "sourceType": "section"
         },
         {
           "cat": "打ち方",
@@ -339,7 +572,9 @@
             "小役",
             "初心者",
             "画像"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/5065#anc-title-93487",
+          "sourceType": "section"
         },
         {
           "cat": "ゲーム性",
@@ -356,9 +591,69 @@
             "CZ",
             "ボーナス",
             "1Gレンチャンス"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/upload/machines/5065/flow.jpg?t=1798738543",
+          "sourceType": "image",
+          "articleSource": "https://p-town.dmm.com/machines/5065"
         }
-      ]
+      ],
+      "sections": {
+        "設定示唆": "https://p-town.dmm.com/machines/5065#anc-point",
+        "天井・やめ時": "https://p-town.dmm.com/machines/5065#anc-zone",
+        "打ち方": "https://p-town.dmm.com/machines/5065#anc-stroke",
+        "演出・モード": "https://p-town.dmm.com/machines/5065#anc-capture_normal"
+      },
+      "ceiling": {
+        "modes": [
+          {
+            "label": "前回REG",
+            "rules": [
+              {
+                "label": "ボーナス間ゲーム数",
+                "unit": "G",
+                "limit": 800,
+                "extra": "",
+                "note": ""
+              },
+              {
+                "label": "REG連続回数",
+                "unit": "回",
+                "limit": 6,
+                "extra": "",
+                "note": "3〜6回の振り分け"
+              }
+            ],
+            "note": ""
+          },
+          {
+            "label": "前回BIG",
+            "rules": [
+              {
+                "label": "ボーナス間ゲーム数",
+                "unit": "G",
+                "limit": 1000,
+                "extra": "",
+                "note": ""
+              }
+            ],
+            "note": ""
+          },
+          {
+            "label": "設定変更後",
+            "rules": [
+              {
+                "label": "ボーナス間ゲーム数",
+                "unit": "G",
+                "limit": 600,
+                "extra": "",
+                "note": ""
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "source": "https://p-town.dmm.com/machines/5065#anc-category-ceiling"
+      }
     },
     {
       "id": "index2",
@@ -391,7 +686,10 @@
             "CZ",
             "AT",
             "バトル"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/upload/machines/5053/flow.jpg?t=1798738545",
+          "sourceType": "image",
+          "articleSource": "https://p-town.dmm.com/machines/5053"
         },
         {
           "cat": "演出・モード",
@@ -407,7 +705,9 @@
             "画面",
             "色"
           ],
-          "kind": "link"
+          "kind": "link",
+          "source": "https://p-town.dmm.com/machines/5053#anc-title-92567",
+          "sourceType": "section"
         },
         {
           "cat": "天井・やめ時",
@@ -422,9 +722,76 @@
             "やめ時",
             "狙い目"
           ],
+          "kind": "link",
+          "source": "https://p-town.dmm.com/machines/5053#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "sourceType": "section"
+        },
+        {
+          "cat": "演出・モード",
+          "title": "アイキャッチの示唆",
+          "body": "アイキャッチの種類別に意味が異なるため、出典の画像一覧で見比べる。",
+          "tags": [
+            "アイキャッチ",
+            "画面",
+            "モード",
+            "画像"
+          ],
+          "source": "https://p-town.dmm.com/machines/5053#anc-title-92845",
           "kind": "link"
         }
-      ]
+      ],
+      "sections": {
+        "設定示唆": "https://p-town.dmm.com/machines/5053#anc-point",
+        "天井・やめ時": "https://p-town.dmm.com/machines/5053#anc-zone",
+        "打ち方": "https://p-town.dmm.com/machines/5053#anc-stroke",
+        "演出・モード": "https://p-town.dmm.com/machines/5053#anc-capture_normal"
+      },
+      "ceiling": {
+        "modes": [
+          {
+            "label": "通常時",
+            "rules": [
+              {
+                "label": "表示ゲーム数（右下）",
+                "unit": "G",
+                "limit": 800,
+                "extra": "＋α",
+                "note": ""
+              },
+              {
+                "label": "実ゲーム数（左上）",
+                "unit": "G",
+                "limit": 1200,
+                "extra": "",
+                "note": ""
+              }
+            ],
+            "note": ""
+          },
+          {
+            "label": "設定変更後",
+            "rules": [
+              {
+                "label": "表示ゲーム数（右下）",
+                "unit": "G",
+                "limit": 200,
+                "extra": "＋α",
+                "note": ""
+              },
+              {
+                "label": "実ゲーム数（左上）",
+                "unit": "G",
+                "limit": 777,
+                "extra": "",
+                "note": ""
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "note": "表示ゲーム数と実ゲーム数を混同しない。",
+        "source": "https://p-town.dmm.com/machines/5053#anc-category-ceiling"
+      }
     },
     {
       "id": "kabaneri",
@@ -486,7 +853,9 @@
               "6",
               "#a978e6"
             ]
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/4930#anc-title-89025",
+          "sourceType": "section"
         },
         {
           "cat": "設定示唆",
@@ -500,7 +869,9 @@
             "CZ失敗",
             "駿城",
             "ポイント"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/machines/4930#anc-title-94712",
+          "sourceType": "section"
         },
         {
           "cat": "ゲーム性",
@@ -518,9 +889,108 @@
             "CZ・初当たり",
             "ST",
             "ボーナス"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/upload/machines/4930/flow.jpg?t=1798738529",
+          "sourceType": "image",
+          "articleSource": "https://p-town.dmm.com/machines/4930"
+        },
+        {
+          "cat": "設定示唆",
+          "title": "ST終了画面",
+          "body": "水着画面は設定6濃厚とされる。甲鉄城メンバーは高設定示唆。実際の画面は出典で確認。",
+          "tags": [
+            "ST終了",
+            "AT終了",
+            "水着",
+            "画面",
+            "甲鉄城メンバー",
+            "鉄下駄",
+            "設定"
+          ],
+          "source": "https://p-town.dmm.com/machines/4930#anc-title-89029"
+        },
+        {
+          "cat": "設定示唆",
+          "title": "おみくじの設定示唆",
+          "body": "おみくじの内容によって示唆が異なる。画像付き一覧へ直接移動できる。",
+          "tags": [
+            "おみくじ",
+            "くじ",
+            "小吉",
+            "中吉",
+            "大吉",
+            "アイテム",
+            "画像"
+          ],
+          "source": "https://p-town.dmm.com/machines/4930#anc-title-89034",
+          "kind": "link"
+        },
+        {
+          "cat": "天井・やめ時",
+          "title": "天井条件",
+          "body": "通常時：996G（通常時ゲーム数）、6周期目（現在の周期）。設定変更後・ST駆け抜け後・景之ST後：596G（通常時ゲーム数）、4周期目（現在の周期）。条件は出典参照。",
+          "tags": [
+            "天井",
+            "ゲーム数",
+            "朝イチ",
+            "リセット",
+            "狙い目"
+          ],
+          "source": "https://p-town.dmm.com/machines/4930#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "sourceType": "section"
         }
-      ]
+      ],
+      "sections": {
+        "設定示唆": "https://p-town.dmm.com/machines/4930#anc-point",
+        "天井・やめ時": "https://p-town.dmm.com/machines/4930#anc-zone",
+        "打ち方": "https://p-town.dmm.com/machines/4930#anc-stroke",
+        "演出・モード": "https://p-town.dmm.com/machines/4930#anc-capture_normal"
+      },
+      "ceiling": {
+        "modes": [
+          {
+            "label": "通常時",
+            "rules": [
+              {
+                "label": "通常時ゲーム数",
+                "unit": "G",
+                "limit": 996,
+                "extra": "",
+                "note": ""
+              },
+              {
+                "label": "現在の周期",
+                "unit": "周期目",
+                "limit": 6,
+                "extra": "",
+                "note": ""
+              }
+            ],
+            "note": ""
+          },
+          {
+            "label": "設定変更後・ST駆け抜け後・景之ST後",
+            "rules": [
+              {
+                "label": "通常時ゲーム数",
+                "unit": "G",
+                "limit": 596,
+                "extra": "",
+                "note": ""
+              },
+              {
+                "label": "現在の周期",
+                "unit": "周期目",
+                "limit": 4,
+                "extra": "",
+                "note": ""
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "source": "https://p-town.dmm.com/machines/4930#anc-category-ceiling"
+      }
     },
     {
       "id": "hokuto2",
@@ -555,7 +1025,10 @@
             "AT当選",
             "闘神演舞",
             "神拳勝舞"
-          ]
+          ],
+          "source": "https://p-town.dmm.com/upload/machines/4909/flow.jpg?t=1798738536",
+          "sourceType": "image",
+          "articleSource": "https://p-town.dmm.com/machines/4909"
         },
         {
           "cat": "演出・モード",
@@ -572,7 +1045,9 @@
             "前兆",
             "画面"
           ],
-          "kind": "link"
+          "kind": "link",
+          "source": "https://p-town.dmm.com/machines/4909#anc-title-87538",
+          "sourceType": "section"
         },
         {
           "cat": "設定示唆",
@@ -587,9 +1062,63 @@
             "示唆",
             "画像"
           ],
-          "kind": "link"
+          "kind": "link",
+          "source": "https://p-town.dmm.com/machines/4909#anc-title-88147",
+          "sourceType": "section"
+        },
+        {
+          "cat": "天井・やめ時",
+          "title": "天井条件",
+          "body": "通常時：1536あべし＋α（液晶のあべし数）。設定変更後：1280あべし＋α（液晶のあべし数）。条件は出典参照。",
+          "tags": [
+            "天井",
+            "ゲーム数",
+            "朝イチ",
+            "リセット",
+            "狙い目"
+          ],
+          "source": "https://p-town.dmm.com/machines/4909#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
+          "sourceType": "section"
         }
-      ]
+      ],
+      "sections": {
+        "設定示唆": "https://p-town.dmm.com/machines/4909#anc-point",
+        "天井・やめ時": "https://p-town.dmm.com/machines/4909#anc-zone",
+        "打ち方": "https://p-town.dmm.com/machines/4909#anc-stroke",
+        "演出・モード": "https://p-town.dmm.com/machines/4909#anc-capture_normal"
+      },
+      "ceiling": {
+        "modes": [
+          {
+            "label": "通常時",
+            "rules": [
+              {
+                "label": "液晶のあべし数",
+                "unit": "あべし",
+                "limit": 1536,
+                "extra": "＋α",
+                "note": ""
+              }
+            ],
+            "note": ""
+          },
+          {
+            "label": "設定変更後",
+            "rules": [
+              {
+                "label": "液晶のあべし数",
+                "unit": "あべし",
+                "limit": 1280,
+                "extra": "＋α",
+                "note": ""
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "note": "データカウンターのG数ではなく液晶のあべし数。朝イチの加算にも注意。",
+        "source": "https://p-town.dmm.com/machines/4909#anc-category-ceiling"
+      }
     }
   ]
 }
