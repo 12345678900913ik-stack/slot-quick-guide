@@ -1348,6 +1348,19 @@
               ]
             }
           ]
+        },
+        {
+          "cat": "演出・モード",
+          "title": "ART中の色ナビと楽曲変化（BREAK）",
+          "body": "色ナビはボーナス内部成立の示唆。BREAKでは楽曲変化がARTストックの示唆になる場合があり、マイスロの有無で曲が異なる。",
+          "tags": [
+            "エンジェルタイム",
+            "色ナビ",
+            "楽曲",
+            "マイスロ"
+          ],
+          "source": "https://1geki.jp/slot/l_twinangel2/85/",
+          "sourceType": "article"
         }
       ],
       "sections": {
@@ -1820,6 +1833,45 @@
               "source": "https://1geki.jp/slot/l_twinangel2/69/"
             }
           ]
+        },
+        {
+          "phase": "AT・ST",
+          "name": "ART中の色ナビ",
+          "timing": "エンジェルタイム中、リプレイの一部",
+          "appearance": "青・黒・キリン柄のナビ",
+          "level": "期待度アップ",
+          "target": "ボーナス内部成立",
+          "meaning": "青50%、黒95%、キリン柄はボーナス濃厚の示唆。設定差の示唆ではない。",
+          "probability": "青50%／黒95%（ボーナス成立済みの期待度）",
+          "source": "https://1geki.jp/slot/l_twinangel2/85/#:~:text=ART%E4%B8%AD%E3%81%AE%E8%89%B2%E3%83%8A%E3%83%93",
+          "tags": [
+            "ART",
+            "色ナビ",
+            "青",
+            "黒",
+            "キリン"
+          ],
+          "images": []
+        },
+        {
+          "phase": "AT・ST",
+          "name": "BREAKモードの楽曲変化",
+          "timing": "BREAKエンジェルタイム中",
+          "appearance": "BGMが別の楽曲へ変わる",
+          "level": "告知・濃厚示唆",
+          "target": "ARTストックまたはBB以上",
+          "meaning": "マイスロ未ログインなら未完成Angel、ログイン中ならA群がストック1個以上、B群が3個以上の濃厚示唆。レア役・押し順ベルでColor of Tearsに変わる場合はBB以上の濃厚示唆。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_twinangel2/85/#:~:text=ART%E4%B8%AD%E3%81%AE%E6%A5%BD%E6%9B%B2%E5%A4%89%E5%8C%96",
+          "tags": [
+            "BREAK",
+            "ART",
+            "BGM",
+            "楽曲変化",
+            "マイスロ",
+            "ストック"
+          ],
+          "images": []
         }
       ],
       "controls": [
@@ -2373,6 +2425,42 @@
               ]
             }
           ]
+        },
+        {
+          "cat": "設定示唆",
+          "title": "AT終了コインの色",
+          "body": "青は偶数、黄色・黒は高設定の示唆（黄は弱、黒は強）。設定確定ではない。",
+          "tags": [
+            "AT",
+            "終了",
+            "コイン",
+            "青",
+            "黄色",
+            "黒",
+            "設定"
+          ],
+          "source": "https://1geki.jp/slot/l_zegapain3/0/#:~:text=AT%E7%B5%82%E4%BA%86%E6%99%82%E3%81%AE%E3%82%B3%E3%82%A4%E3%83%B3",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "AT終了コイン",
+              "meaning": "ATが終わった際に表示される設定示唆用のコイン。",
+              "cue": "青・黄・黒の3色を見分ける。",
+              "references": [
+                {
+                  "label": "一撃：AT終了時のコイン",
+                  "url": "https://1geki.jp/slot/l_zegapain3/0/#:~:text=AT%E7%B5%82%E4%BA%86%E6%99%82%E3%81%AE%E3%82%B3%E3%82%A4%E3%83%B3"
+                }
+              ],
+              "images": [
+                {
+                  "label": "青・黄・黒のコイン表示例",
+                  "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou212.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_zegapain3/0/"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -2734,6 +2822,27 @@
               "url": "https://1geki.jp/slot/l_zegapain3/2/"
             }
           ]
+        },
+        {
+          "name": "AT終了コイン",
+          "meaning": "ATが終わった際に表示される設定示唆用のコイン。",
+          "cue": "青・黄・黒の3色を見分ける。",
+          "references": [
+            {
+              "label": "一撃：AT終了時のコイン",
+              "url": "https://1geki.jp/slot/l_zegapain3/0/#:~:text=AT%E7%B5%82%E4%BA%86%E6%99%82%E3%81%AE%E3%82%B3%E3%82%A4%E3%83%B3"
+            }
+          ],
+          "images": [
+            {
+              "label": "青・黄・黒のコイン表示例",
+              "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou212.png?f=webp",
+              "source": "https://1geki.jp/slot/l_zegapain3/0/"
+            }
+          ],
+          "aliases": [
+            "終了時のコイン"
+          ]
         }
       ],
       "signals": [
@@ -2838,6 +2947,54 @@
               "label": "サブ液晶のキャラ表示例",
               "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou04.png?f=webp",
               "source": "https://1geki.jp/slot/l_zegapain3/49/"
+            }
+          ]
+        },
+        {
+          "phase": "終了時",
+          "name": "AT終了コインの色",
+          "timing": "AT終了時",
+          "appearance": "画面に出る青・黄・黒のコイン",
+          "level": "設定・状態示唆",
+          "target": "設定",
+          "meaning": "青は偶数、黄は高設定の弱い示唆、黒は高設定の強い示唆。いずれも設定確定ではない。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_zegapain3/0/#:~:text=AT%E7%B5%82%E4%BA%86%E6%99%82%E3%81%AE%E3%82%B3%E3%82%A4%E3%83%B3",
+          "tags": [
+            "コイン",
+            "青",
+            "黄色",
+            "黒色",
+            "AT終了"
+          ],
+          "images": [
+            {
+              "label": "青・黄・黒のコイン表示例",
+              "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou212.png?f=webp",
+              "source": "https://1geki.jp/slot/l_zegapain3/0/"
+            }
+          ]
+        },
+        {
+          "phase": "終了時",
+          "name": "リザレクションボーナス終了画面",
+          "timing": "リザレクションボーナス終了時",
+          "appearance": "全10パターン。6〜9には赤い帯が付く。",
+          "level": "設定・状態示唆",
+          "target": "設定・システム状態・次回ハル決戦",
+          "meaning": "赤帯は高設定ほど多かったという実戦データ。確定・公表出現率ではない。画面10は次回ハル決戦の告知。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_zegapain3/0/#:~:text=%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9%E7%B5%82%E4%BA%86%E7%94%BB%E9%9D%A2",
+          "tags": [
+            "赤帯",
+            "終了画面",
+            "ハル決戦"
+          ],
+          "images": [
+            {
+              "label": "終了画面10",
+              "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou209.png?f=webp",
+              "source": "https://1geki.jp/slot/l_zegapain3/0/"
             }
           ]
         }
@@ -3166,6 +3323,103 @@
           "source": "https://1geki.jp/slot/l_zegapain3/0/#:~:text=%E3%83%AC%E3%82%A2%E5%BD%B9%E6%88%90%E7%AB%8B%E6%99%82%E3%81%AE%E7%8A%B6%E6%85%8B%E7%A7%BB%E8%A1%8C%E7%8E%87",
           "article": "https://1geki.jp/slot/l_zegapain3/0/",
           "heading": "レア役成立時の状態移行率"
+        },
+        {
+          "name": "設定変更時のシステムレベル（1〜4）",
+          "group": "内部状態・抽選",
+          "columns": [
+            "レベル1",
+            "レベル2",
+            "レベル3",
+            "レベル4"
+          ],
+          "condition": "リセット時の内部レベル抽選。連荘後の再抽選とは異なる。内部レベルは直接見えない。",
+          "rows": [
+            [
+              "30.5%",
+              "27.3%",
+              "20.3%",
+              "12.5%"
+            ],
+            [
+              "30.5%",
+              "27.3%",
+              "20.3%",
+              "12.5%"
+            ],
+            [
+              "28.9%",
+              "27.3%",
+              "20.3%",
+              "13.3%"
+            ],
+            [
+              "28.9%",
+              "27.3%",
+              "20.3%",
+              "13.3%"
+            ],
+            [
+              "23.4%",
+              "27.3%",
+              "20.3%",
+              "14.1%"
+            ],
+            [
+              "23.4%",
+              "27.3%",
+              "20.3%",
+              "14.1%"
+            ]
+          ],
+          "source": "https://1geki.jp/slot/l_zegapain3/45/#:~:text=%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E6%99%82%E3%81%AE%E5%86%8D%E6%8A%BD%E9%81%B8",
+          "article": "https://1geki.jp/slot/l_zegapain3/45/",
+          "heading": "リセット時の再抽選"
+        },
+        {
+          "name": "設定変更時のシステムレベル（5〜7）",
+          "group": "内部状態・抽選",
+          "columns": [
+            "レベル5",
+            "レベル6",
+            "レベル7"
+          ],
+          "condition": "リセット時の内部レベル抽選。連荘後の再抽選とは異なる。内部レベルは直接見えない。",
+          "rows": [
+            [
+              "6.3%",
+              "2.3%",
+              "0.8%"
+            ],
+            [
+              "6.3%",
+              "2.3%",
+              "0.8%"
+            ],
+            [
+              "7.0%",
+              "2.3%",
+              "0.8%"
+            ],
+            [
+              "7.0%",
+              "2.3%",
+              "0.8%"
+            ],
+            [
+              "11.7%",
+              "2.3%",
+              "0.8%"
+            ],
+            [
+              "11.7%",
+              "2.3%",
+              "0.8%"
+            ]
+          ],
+          "source": "https://1geki.jp/slot/l_zegapain3/45/#:~:text=%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E6%99%82%E3%81%AE%E5%86%8D%E6%8A%BD%E9%81%B8",
+          "article": "https://1geki.jp/slot/l_zegapain3/45/",
+          "heading": "リセット時の再抽選"
         }
       ],
       "settingNote": "設定別数値が掲載されている項目を収録。未確認・未公表の項目は推測しません。"
