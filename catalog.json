@@ -161,6 +161,79 @@
               ]
             }
           ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "通常時の打ち方・狙う図柄",
+          "body": "通常時は左リールから任意の位置を停止。中・右も適当打ちで取りこぼしなし。 AT・リフレクションチャージの白フラッシュ時は中または右から。押し順ナビと図柄指示を優先。",
+          "tags": [
+            "打ち方",
+            "目押し",
+            "フリー打ち",
+            "適当打ち",
+            "狙う",
+            "BAR",
+            "白7",
+            "リール",
+            "押し順",
+            "初打ち"
+          ],
+          "source": "https://1geki.jp/slot/l_bluereflection/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "通常時の打ち方",
+              "meaning": "フリー打ちOK（左から）",
+              "cue": "通常時は左リールから任意の位置を停止。中・右も適当打ちで取りこぼしなし。",
+              "references": [
+                {
+                  "label": "一撃：基本の打ち方・レア役停止形",
+                  "url": "https://1geki.jp/slot/l_bluereflection/2/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "左からフリー打ち",
+                  "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_uchikata01.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_bluereflection/2/"
+                },
+                {
+                  "label": "AT中の白フラッシュ",
+                  "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou02.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_bluereflection/2/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "レア役・リール停止形の早見",
+          "body": "停止形は押す位置や押し順によって見え方が変わるため、一撃の例と照合。機種詳細の「打ち方・レア役」から画像と説明を比較できます。",
+          "tags": [
+            "レア役",
+            "停止形",
+            "リール",
+            "リーチ目",
+            "スイカ",
+            "チャンス目",
+            "BREAK!目"
+          ],
+          "source": "https://1geki.jp/slot/l_bluereflection/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "レア役の停止形",
+              "meaning": "通常のベル・リプレイ以外にも、機種ごとに特徴的な停止形があります。",
+              "cue": "左・中・右リールの図柄、ライン、テンパイ外れを見比べる。",
+              "references": [
+                {
+                  "label": "一撃：停止形の全パターンを確認",
+                  "url": "https://1geki.jp/slot/l_bluereflection/2/"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -214,6 +287,113 @@
           }
         ],
         "source": "https://1geki.jp/slot/l_bluereflection/3/"
+      },
+      "playGuide": {
+        "summary": "通常時 → 変身チャレンジ／CZ → AT → 帝3個 → 上位CZ → 上位AT",
+        "source": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "normal": {
+          "badge": "フリー打ちOK（左から）",
+          "aim": "通常時は左リールから任意の位置を停止。中・右も適当打ちで取りこぼしなし。",
+          "warning": "AT・リフレクションチャージの白フラッシュ時は中または右から。押し順ナビと図柄指示を優先。",
+          "source": "https://1geki.jp/slot/l_bluereflection/2/",
+          "images": [
+            {
+              "label": "左からフリー打ち",
+              "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_uchikata01.png?f=webp",
+              "source": "https://1geki.jp/slot/l_bluereflection/2/"
+            },
+            {
+              "label": "AT中の白フラッシュ",
+              "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou02.png?f=webp",
+              "source": "https://1geki.jp/slot/l_bluereflection/2/"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "label": "通常時",
+            "goal": "規定G数やレア役からCZ・変身チャレンジへ。",
+            "watch": "液晶G数、ココロトープ前兆、リール右のフリスペ！メーター",
+            "aim": "基本は左からフリー打ち。",
+            "next": "変身チャレンジまたはクラック警戒モード",
+            "otherwise": "通常時へ",
+            "source": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E5%9F%BA%E6%9C%AC%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0%E6%80%A7"
+          },
+          {
+            "label": "変身チャレンジ",
+            "goal": "レア役契機のチャレンジを突破する。",
+            "watch": "液晶の成功回数・ジャッジ",
+            "aim": "左からフリー打ち。指示が出たら従う。",
+            "next": "1回成功でCZ、2回成功でAT",
+            "otherwise": "通常時に戻る場合あり",
+            "source": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E5%A4%89%E8%BA%AB%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+          },
+          {
+            "label": "CZ クラック警戒モード",
+            "goal": "小役でAT当選を目指す。",
+            "watch": "液晶のCZ演出・最終ジャッジ",
+            "aim": "押し順や図柄の指示を優先。",
+            "next": "AT ブルーリフレクション",
+            "otherwise": "リフレクションチャージ",
+            "source": "https://1geki.jp/slot/l_bluereflection/61/"
+          },
+          {
+            "label": "リフレクションチャージ",
+            "goal": "CZ敗北後の獲得区間。",
+            "watch": "白フラッシュと終了後のフリスペ！メッセージ",
+            "aim": "ナビを優先。リール枠白フラッシュ時は中・右のどちらかから停止。",
+            "next": "終了後通常時・メール開封",
+            "otherwise": "前兆の有無を確認",
+            "source": "https://1geki.jp/slot/l_bluereflection/63/"
+          },
+          {
+            "label": "AT ブルーリフレクション",
+            "goal": "バトルでシールドを破壊し、上乗せや帝を獲得する。",
+            "watch": "残りG数、敵シールド、帝の獲得数",
+            "aim": "ナビ優先。白フラッシュは中・右から。その他は左から適当打ち。",
+            "next": "帝3個で上位CZ",
+            "otherwise": "残りG数終了などでAT終了",
+            "source": "https://1geki.jp/slot/l_bluereflection/81/"
+          },
+          {
+            "label": "上位CZ ラスボス撃破",
+            "goal": "2回の成功で上位ATへ。",
+            "watch": "撃破成否・カットイン",
+            "aim": "カットイン中は表示図柄を狙う。ナビ優先。",
+            "next": "ブルーリフレクション帝",
+            "otherwise": "失敗時は液晶の移行先を確認",
+            "source": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%83%A9%E3%82%B9%E3%83%9C%E3%82%B9%E6%92%83%E7%A0%B4%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+          },
+          {
+            "label": "AT終了・上位AT",
+            "goal": "上位ATではバトルと上乗せ。終了時には設定示唆を確認。",
+            "watch": "終了画面の衣装・ハルルナスタンプ、下パネルの引き戻し示唆",
+            "aim": "ナビと白フラッシュに従う。終了後は通常時の打ち方。",
+            "next": "引き戻し区間などへ",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_bluereflection/6/"
+          }
+        ],
+        "rare": [
+          {
+            "label": "スイカ",
+            "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_uchikata02.png?f=webp",
+            "source": "https://1geki.jp/slot/l_bluereflection/2/",
+            "meaning": "斜めにスイカが3つ停止する例。"
+          },
+          {
+            "label": "チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_uchikata04.png?f=webp",
+            "source": "https://1geki.jp/slot/l_bluereflection/2/",
+            "meaning": "小役のテンパイ外れやリプレイのダブル揃い。"
+          },
+          {
+            "label": "BREAK!目",
+            "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_uchikata11.png?f=webp",
+            "source": "https://1geki.jp/slot/l_bluereflection/2/",
+            "meaning": "中リールに青7またはBARのサンド目。"
+          }
+        ]
       }
     },
     {
@@ -354,6 +534,81 @@
               ]
             }
           ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "通常時の打ち方・狙う図柄",
+          "body": "左リールに白7を狙い、カバン停止時は中・右も白7を目印にカバンを狙う。それ以外は残り適当打ち。 エンジェルチャンス中は順押し白7。BB中とMB中の手順が異なる。",
+          "tags": [
+            "打ち方",
+            "目押し",
+            "フリー打ち",
+            "適当打ち",
+            "狙う",
+            "BAR",
+            "白7",
+            "リール",
+            "押し順",
+            "初打ち"
+          ],
+          "source": "https://1geki.jp/slot/l_twinangel2/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "通常時の打ち方",
+              "meaning": "目押し必要（白7）",
+              "cue": "左リールに白7を狙い、カバン停止時は中・右も白7を目印にカバンを狙う。それ以外は残り適当打ち。",
+              "references": [
+                {
+                  "label": "一撃：基本の打ち方・レア役停止形",
+                  "url": "https://1geki.jp/slot/l_twinangel2/2/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "左白7を狙う",
+                  "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata01.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_twinangel2/2/"
+                },
+                {
+                  "label": "カバン停止時",
+                  "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata06.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_twinangel2/2/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "レア役・リール停止形の早見",
+          "body": "停止形は押す位置や押し順によって見え方が変わるため、一撃の例と照合。機種詳細の「打ち方・レア役」から画像と説明を比較できます。",
+          "tags": [
+            "レア役",
+            "停止形",
+            "リール",
+            "リーチ目",
+            "弱チャンス目",
+            "チェリー",
+            "カバン",
+            "チャンス目",
+            "リーチ目"
+          ],
+          "source": "https://1geki.jp/slot/l_twinangel2/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "レア役の停止形",
+              "meaning": "通常のベル・リプレイ以外にも、機種ごとに特徴的な停止形があります。",
+              "cue": "左・中・右リールの図柄、ライン、テンパイ外れを見比べる。",
+              "references": [
+                {
+                  "label": "一撃：停止形の全パターンを確認",
+                  "url": "https://1geki.jp/slot/l_twinangel2/2/"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -367,6 +622,125 @@
         "none": true,
         "note": "ゲーム数天井は搭載されていません。",
         "source": "https://1geki.jp/slot/l_twinangel2/3/"
+      },
+      "playGuide": {
+        "summary": "通常時 → リアルボーナス → ART準備 → エンジェルタイム → ボーナス・ARTのループ",
+        "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "normal": {
+          "badge": "目押し必要（白7）",
+          "aim": "左リールに白7を狙い、カバン停止時は中・右も白7を目印にカバンを狙う。それ以外は残り適当打ち。",
+          "warning": "エンジェルチャンス中は順押し白7。BB中とMB中の手順が異なる。",
+          "source": "https://1geki.jp/slot/l_twinangel2/2/",
+          "images": [
+            {
+              "label": "左白7を狙う",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata01.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/2/"
+            },
+            {
+              "label": "カバン停止時",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata06.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/2/"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "label": "通常時",
+            "goal": "成立役からリアルボーナスを目指す。",
+            "watch": "リール停止形（チェリー・カバン・リーチ目）、液晶演出",
+            "aim": "左白7、カバン停止時は中右もカバン狙い。",
+            "next": "BB・SBB・MB",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "BB／SBB",
+            "goal": "ARTストックを獲得する。",
+            "watch": "予告音、レア役ナビ、白7カットイン",
+            "aim": "原則適当打ち。レア役演出なら通常時の小役狙い。白7指示時は狙う。",
+            "next": "エンジェルチャンス",
+            "otherwise": "ボーナス消化後の画面へ",
+            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%83%93%E3%83%83%E3%82%B0%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9"
+          },
+          {
+            "label": "MB",
+            "goal": "ボーナスを消化する。",
+            "watch": "左リールの2連カバン、成功時ボイス",
+            "aim": "消化中に一度だけ左2連カバンを狙う。詳細は打ち方を確認。",
+            "next": "エンジェルチャンス",
+            "otherwise": "ボーナス終了",
+            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=MB%E4%B8%AD%E3%81%AE%E6%89%93%E3%81%A1%E6%96%B9"
+          },
+          {
+            "label": "エンジェルチャンス",
+            "goal": "ART準備状態への移行・ストック抽選。",
+            "watch": "黒服演出と中段リプレイ・ベル・ベル",
+            "aim": "順押しで左白7、中・右は適当打ち。変則押しにしない。",
+            "next": "エンジェルチャレンジ",
+            "otherwise": "通常時へ戻る場合あり",
+            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B9%E4%B8%AD"
+          },
+          {
+            "label": "エンジェルチャレンジ",
+            "goal": "押し順成功でARTに入る。",
+            "watch": "押し順ナビ・リプレイの停止形",
+            "aim": "ナビ優先。ないときは通常の小役狙い。",
+            "next": "エンジェルタイム",
+            "otherwise": "転落リプレイなら通常時",
+            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+          },
+          {
+            "label": "ART エンジェルタイム",
+            "goal": "33Gセットでボーナス・ART継続を目指す。",
+            "watch": "階層（ツイン2）、テンションメーター（BREAK）、ジャッジバトル",
+            "aim": "ナビに従う。ナビなしは通常時の小役狙い。",
+            "next": "ボーナス／ART継続",
+            "otherwise": "ストックやRT状態に応じ通常時",
+            "source": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0"
+          },
+          {
+            "label": "終了時",
+            "goal": "ART状態と次の画面を確認する。",
+            "watch": "終了画面、ナビ、サミートロフィー等の出現",
+            "aim": "ナビが残っていれば従う。通常時は白7狙い。",
+            "next": "ボーナス・ART継続の表示があれば次区間",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_twinangel2/0/"
+          }
+        ],
+        "rare": [
+          {
+            "label": "弱チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata03.png?f=webp",
+            "source": "https://1geki.jp/slot/l_twinangel2/2/",
+            "meaning": "中段リプレイ・ベル・ベル。"
+          },
+          {
+            "label": "チェリー",
+            "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata05.png?f=webp",
+            "source": "https://1geki.jp/slot/l_twinangel2/2/",
+            "meaning": "左リールにチェリー。"
+          },
+          {
+            "label": "カバン",
+            "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata09.png?f=webp",
+            "source": "https://1geki.jp/slot/l_twinangel2/2/",
+            "meaning": "斜めのカバン揃いなど。"
+          },
+          {
+            "label": "チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata10.png?f=webp",
+            "source": "https://1geki.jp/slot/l_twinangel2/2/",
+            "meaning": "カバンのテンパイ外れ。"
+          },
+          {
+            "label": "リーチ目",
+            "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_reach01.png?f=webp",
+            "source": "https://1geki.jp/slot/l_twinangel2/2/",
+            "meaning": "ボーナス成立を示す停止形の一例。"
+          }
+        ]
       }
     },
     {
@@ -521,6 +895,75 @@
               ]
             }
           ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "通常時の打ち方・狙う図柄",
+          "body": "左黒BARを狙い、中・右は適当打ち。緑7狙いという別手順もある。 通常時の変則押しは避ける。天井ゲーム数の減算が行われない場合あり。",
+          "tags": [
+            "打ち方",
+            "目押し",
+            "フリー打ち",
+            "適当打ち",
+            "狙う",
+            "BAR",
+            "白7",
+            "リール",
+            "押し順",
+            "初打ち"
+          ],
+          "source": "https://1geki.jp/slot/l_zegapain3/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "通常時の打ち方",
+              "meaning": "左のみ目押し（黒BAR）",
+              "cue": "左黒BARを狙い、中・右は適当打ち。緑7狙いという別手順もある。",
+              "references": [
+                {
+                  "label": "一撃：基本の打ち方・レア役停止形",
+                  "url": "https://1geki.jp/slot/l_zegapain3/2/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "左黒BARを狙う",
+                  "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_uchikata01.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_zegapain3/2/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "レア役・リール停止形の早見",
+          "body": "停止形は押す位置や押し順によって見え方が変わるため、一撃の例と照合。機種詳細の「打ち方・レア役」から画像と説明を比較できます。",
+          "tags": [
+            "レア役",
+            "停止形",
+            "リール",
+            "リーチ目",
+            "弱チェリー",
+            "強チェリー",
+            "スイカ",
+            "ゼーガ目"
+          ],
+          "source": "https://1geki.jp/slot/l_zegapain3/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "レア役の停止形",
+              "meaning": "通常のベル・リプレイ以外にも、機種ごとに特徴的な停止形があります。",
+              "cue": "左・中・右リールの図柄、ライン、テンパイ外れを見比べる。",
+              "references": [
+                {
+                  "label": "一撃：停止形の全パターンを確認",
+                  "url": "https://1geki.jp/slot/l_zegapain3/2/"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -602,6 +1045,105 @@
         ],
         "note": "液晶のCZ間ゲーム数と通常時ゲーム数は別。",
         "source": "https://1geki.jp/slot/l_zegapain3/3/"
+      },
+      "playGuide": {
+        "summary": "通常時 → シズノ覚醒CZ → ボーナス → ゼーガシステム → ボーナス／ゼーガバースト",
+        "source": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "normal": {
+          "badge": "左のみ目押し（黒BAR）",
+          "aim": "左黒BARを狙い、中・右は適当打ち。緑7狙いという別手順もある。",
+          "warning": "通常時の変則押しは避ける。天井ゲーム数の減算が行われない場合あり。",
+          "source": "https://1geki.jp/slot/l_zegapain3/2/",
+          "images": [
+            {
+              "label": "左黒BARを狙う",
+              "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_uchikata01.png?f=webp",
+              "source": "https://1geki.jp/slot/l_zegapain3/2/"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "label": "通常時",
+            "goal": "G数やレア役・ゼーガ目からシズノ覚醒ゾーンへ。",
+            "watch": "G数末尾50のサブ液晶の枠色・キャラ、狙え高確",
+            "aim": "左黒BAR、中右適当打ち。狙えカットインは指定図柄。",
+            "next": "シズノ覚醒ゾーン／エピソード直撃",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_zegapain3/49/"
+          },
+          {
+            "label": "CZ シズノ覚醒ゾーン",
+            "goal": "突破し、報酬レベルを上げる。",
+            "watch": "CZの段階・報酬レベル・ジャッジ",
+            "aim": "ナビ／図柄指示を優先。通常は左黒BAR。",
+            "next": "リザレクションボーナスなど",
+            "otherwise": "通常時・スルー回数確認",
+            "source": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B7%E3%82%BA%E3%83%8E%E8%A6%9A%E9%86%92%E3%82%BE%E3%83%BC%E3%83%B3"
+          },
+          {
+            "label": "ボーナス",
+            "goal": "ボーナス消化後のゼーガシステムに進む。",
+            "watch": "ボーナス残り枚数・レベル、カットイン",
+            "aim": "ナビに従い、指定図柄を狙う。ナビなし通常時の小役狙い。",
+            "next": "ゼーガシステム",
+            "otherwise": "終了後の表示へ",
+            "source": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "ゼーガシステム",
+            "goal": "ループ継続中に次のボーナスを目指す。",
+            "watch": "継続のジャッジ、ボーナス告知",
+            "aim": "ナビ・狙え指示を優先。ナビなし黒BAR。",
+            "next": "ボーナス再当選、報酬でゼーガバースト",
+            "otherwise": "転落後通常時",
+            "source": "https://1geki.jp/slot/l_zegapain3/81/"
+          },
+          {
+            "label": "ゼーガバースト／上位",
+            "goal": "ATの残りG数を伸ばし、次のボーナスへ。",
+            "watch": "AT残りG数、バトルゲージ、セブンインパクトなど",
+            "aim": "表示ナビ・指定図柄。ナビなし通常手順。",
+            "next": "ボーナスや特化ゾーン",
+            "otherwise": "終了後ゼーガシステム等へ",
+            "source": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "終了・転落後",
+            "goal": "ゼーガシステムの潜伏や短縮状態を確認する。",
+            "watch": "偵察ステージ、50G時のサブ液晶、CZ間G数",
+            "aim": "通常時の黒BAR狙い。",
+            "next": "CZ等の前兆",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_zegapain3/3/"
+          }
+        ],
+        "rare": [
+          {
+            "label": "弱チェリー",
+            "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_uchikata05.png?f=webp",
+            "source": "https://1geki.jp/slot/l_zegapain3/2/",
+            "meaning": "左チェリー、右中段ベル。"
+          },
+          {
+            "label": "強チェリー",
+            "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_uchikata06.png?f=webp",
+            "source": "https://1geki.jp/slot/l_zegapain3/2/",
+            "meaning": "左チェリー、右中段ボーナス図柄。"
+          },
+          {
+            "label": "スイカ",
+            "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_uchikata09.png?f=webp",
+            "source": "https://1geki.jp/slot/l_zegapain3/2/",
+            "meaning": "斜めのスイカ揃い。右青7も代用。"
+          },
+          {
+            "label": "ゼーガ目",
+            "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_uchikata03.png?f=webp",
+            "source": "https://1geki.jp/slot/l_zegapain3/2/",
+            "meaning": "右ENTANGLE図柄停止・小役外れの例。"
+          }
+        ]
       }
     },
     {
@@ -786,6 +1328,77 @@
               ]
             }
           ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "通常時の打ち方・狙う図柄",
+          "body": "左黒BARを狙い、中・右はどの停止形でも適当打ち。 全リールフリーは不可。左でスイカを取りこぼす恐れ。通常の変則押しはペナルティ。",
+          "tags": [
+            "打ち方",
+            "目押し",
+            "フリー打ち",
+            "適当打ち",
+            "狙う",
+            "BAR",
+            "白7",
+            "リール",
+            "押し順",
+            "初打ち"
+          ],
+          "source": "https://1geki.jp/slot/l_mh_sun/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "通常時の打ち方",
+              "meaning": "左のみ目押し（黒BAR）",
+              "cue": "左黒BARを狙い、中・右はどの停止形でも適当打ち。",
+              "references": [
+                {
+                  "label": "一撃：基本の打ち方・レア役停止形",
+                  "url": "https://1geki.jp/slot/l_mh_sun/2/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "左黒BARを狙う",
+                  "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_uchikata01.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_mh_sun/2/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "レア役・リール停止形の早見",
+          "body": "停止形は押す位置や押し順によって見え方が変わるため、一撃の例と照合。機種詳細の「打ち方・レア役」から画像と説明を比較できます。",
+          "tags": [
+            "レア役",
+            "停止形",
+            "リール",
+            "リーチ目",
+            "弱チェリー",
+            "強チェリー",
+            "スイカ",
+            "弱チャンス目",
+            "強チャンス目",
+            "キュリア揃い"
+          ],
+          "source": "https://1geki.jp/slot/l_mh_sun/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "レア役の停止形",
+              "meaning": "通常のベル・リプレイ以外にも、機種ごとに特徴的な停止形があります。",
+              "cue": "左・中・右リールの図柄、ライン、テンパイ外れを見比べる。",
+              "references": [
+                {
+                  "label": "一撃：停止形の全パターンを確認",
+                  "url": "https://1geki.jp/slot/l_mh_sun/2/"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -827,6 +1440,117 @@
         ],
         "note": "設定変更に関する追加条件は元記事のリセット仕様を参照。",
         "source": "https://1geki.jp/slot/l_mh_sun/3/"
+      },
+      "playGuide": {
+        "summary": "通常時 → ブレイクゾーン／アイルー福引 → AT → 盟勇クエスト討伐 → 上乗せ／上位CZ",
+        "source": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "normal": {
+          "badge": "左のみ目押し（黒BAR）",
+          "aim": "左黒BARを狙い、中・右はどの停止形でも適当打ち。",
+          "warning": "全リールフリーは不可。左でスイカを取りこぼす恐れ。通常の変則押しはペナルティ。",
+          "source": "https://1geki.jp/slot/l_mh_sun/2/",
+          "images": [
+            {
+              "label": "左黒BARを狙う",
+              "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_uchikata01.png?f=webp",
+              "source": "https://1geki.jp/slot/l_mh_sun/2/"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "label": "通常時",
+            "goal": "レア役やリプレイの規定回数からCZに入る。",
+            "watch": "ゲーム数、リプレイなどの回数、液晶のステージ",
+            "aim": "左黒BAR、中・右適当打ち。",
+            "next": "ブレイクゾーン・アイルー福引",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E5%9F%BA%E6%9C%AC%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0%E6%80%A7"
+          },
+          {
+            "label": "CZ ブレイクゾーン",
+            "goal": "アイコンなどからAT当選につながるクエストへ。",
+            "watch": "QUEST／モンスターアイコン、CZ残り・前兆",
+            "aim": "左黒BAR。ナビなら指示優先。",
+            "next": "クエスト→AT当選",
+            "otherwise": "通常時、CZスルーを確認",
+            "source": "https://1geki.jp/slot/l_mh_sun/47/"
+          },
+          {
+            "label": "CZ アイルー福引",
+            "goal": "福引の結果でATを目指す。",
+            "watch": "福引結果・AT告知",
+            "aim": "通常の小役狙い。ナビ優先。",
+            "next": "サンブレイクラッシュ",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%A2%E3%82%A4%E3%83%AB%E3%83%BC%E7%A6%8F%E5%BC%95"
+          },
+          {
+            "label": "AT サンブレイクラッシュ",
+            "goal": "上乗せにつながる盟勇クエストへ。",
+            "watch": "残りG数とクエスト発展演出、キュリア揃い",
+            "aim": "ナビ優先。狙え指示は指定図柄、ナビなし左黒BAR。",
+            "next": "盟勇クエストやボーナス",
+            "otherwise": "残りG数終了でAT終了",
+            "source": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "盟勇クエスト",
+            "goal": "モンスターを討伐して報酬・G数上乗せを獲得。",
+            "watch": "モンスターマスの色、参戦キャラ、討伐3G目のカットイン",
+            "aim": "ナビ・狙え指示優先。",
+            "next": "討伐成功で報酬と狩猟継続",
+            "otherwise": "マス消化でATへ戻る",
+            "source": "https://1geki.jp/slot/l_mh_sun/83/"
+          },
+          {
+            "label": "AT終了・上位CZ",
+            "goal": "一部で上位CZを経由してサンブレイクラッシュGへ。",
+            "watch": "終了画面のキャラ・エンタトロフィー、勇気の証明／滅浄の裁き表示",
+            "aim": "ナビ・図柄指示を優先。通常移行後は黒BAR。",
+            "next": "上位AT",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_mh_sun/6/"
+          }
+        ],
+        "rare": [
+          {
+            "label": "弱チェリー",
+            "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_uchikata06.png?f=webp",
+            "source": "https://1geki.jp/slot/l_mh_sun/2/",
+            "meaning": "左チェリー、右上段がキュリア以外。"
+          },
+          {
+            "label": "強チェリー",
+            "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_uchikata07.png?f=webp",
+            "source": "https://1geki.jp/slot/l_mh_sun/2/",
+            "meaning": "左チェリー、右上段キュリア。"
+          },
+          {
+            "label": "スイカ",
+            "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_uchikata09.png?f=webp",
+            "source": "https://1geki.jp/slot/l_mh_sun/2/",
+            "meaning": "右下がりのスイカ揃い。"
+          },
+          {
+            "label": "弱チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_uchikata03.png?f=webp",
+            "source": "https://1geki.jp/slot/l_mh_sun/2/",
+            "meaning": "中段リプレイ・リプレイ・ベル。"
+          },
+          {
+            "label": "強チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_uchikata10.png?f=webp",
+            "source": "https://1geki.jp/slot/l_mh_sun/2/",
+            "meaning": "スイカテンパイ外れ。"
+          },
+          {
+            "label": "キュリア揃い",
+            "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_uchikata04.png?f=webp",
+            "source": "https://1geki.jp/slot/l_mh_sun/2/",
+            "meaning": "キュリア図柄が一直線。"
+          }
+        ]
       }
     },
     {
@@ -968,6 +1692,77 @@
               ]
             }
           ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "通常時の打ち方・狙う図柄",
+          "body": "原則左リールから適当打ちでよい。右・中の位置を狙う必要はない。 中押し・逆押しのペナルティに注意。1枚役取得の特殊手順を試す場合は一撃の手順を参照。",
+          "tags": [
+            "打ち方",
+            "目押し",
+            "フリー打ち",
+            "適当打ち",
+            "狙う",
+            "BAR",
+            "白7",
+            "リール",
+            "押し順",
+            "初打ち"
+          ],
+          "source": "https://1geki.jp/slot/l_kanokari/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "通常時の打ち方",
+              "meaning": "フリー打ちOK（左から）",
+              "cue": "原則左リールから適当打ちでよい。右・中の位置を狙う必要はない。",
+              "references": [
+                {
+                  "label": "一撃：基本の打ち方・レア役停止形",
+                  "url": "https://1geki.jp/slot/l_kanokari/2/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "基本の打ち方",
+                  "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_uchikata01.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_kanokari/2/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "レア役・リール停止形の早見",
+          "body": "停止形は押す位置や押し順によって見え方が変わるため、一撃の例と照合。機種詳細の「打ち方・レア役」から画像と説明を比較できます。",
+          "tags": [
+            "レア役",
+            "停止形",
+            "リール",
+            "リーチ目",
+            "弱チャンス目",
+            "チャンス目",
+            "強チャンス目",
+            "ガチ恋目",
+            "最強目",
+            "チャンス目・中リール赤7狙い"
+          ],
+          "source": "https://1geki.jp/slot/l_kanokari/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "レア役の停止形",
+              "meaning": "通常のベル・リプレイ以外にも、機種ごとに特徴的な停止形があります。",
+              "cue": "左・中・右リールの図柄、ライン、テンパイ外れを見比べる。",
+              "references": [
+                {
+                  "label": "一撃：停止形の全パターンを確認",
+                  "url": "https://1geki.jp/slot/l_kanokari/2/"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -1027,6 +1822,117 @@
           }
         ],
         "source": "https://1geki.jp/slot/l_kanokari/3/"
+      },
+      "playGuide": {
+        "summary": "通常時 → レンカノ／妄想DT CZ → ボーナス → 1Gレンチャンス → 引き戻し → ボーナス",
+        "source": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "normal": {
+          "badge": "フリー打ちOK（左から）",
+          "aim": "原則左リールから適当打ちでよい。右・中の位置を狙う必要はない。",
+          "warning": "中押し・逆押しのペナルティに注意。1枚役取得の特殊手順を試す場合は一撃の手順を参照。",
+          "source": "https://1geki.jp/slot/l_kanokari/2/",
+          "images": [
+            {
+              "label": "基本の打ち方",
+              "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_uchikata01.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kanokari/2/"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "label": "通常時",
+            "goal": "レア役・G数でCZ、初当たりボーナスを目指す。",
+            "watch": "液晶ゲーム数、小役変換状態、CZ前兆",
+            "aim": "左からフリー打ち。",
+            "next": "レンカノチャレンジ・妄想DTチャレンジ",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "CZ レンカノ／妄想DT",
+            "goal": "チャレンジ突破で初当たりボーナスへ。",
+            "watch": "CZ種別・液晶のジャッジ、小役変換",
+            "aim": "左から適当打ち。指示が出たら従う。",
+            "next": "ボーナス",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "ボーナス",
+            "goal": "ボーナスを消化し、1G連・引き戻しへ。",
+            "watch": "ボーナス種別、赤7／金7指示、残りG数",
+            "aim": "ナビ優先。指定図柄を狙う。ナビなし通常時の左押し。",
+            "next": "1Gレンチャンス等",
+            "otherwise": "ボーナス終了後の表示へ",
+            "source": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "1Gレンチャンス",
+            "goal": "次のボーナスにつながる1G連を抽選。",
+            "watch": "画面の成功演出、ボーナス告知",
+            "aim": "ナビ・指定図柄優先。",
+            "next": "ボーナス連続",
+            "otherwise": "引き戻し区間",
+            "source": "https://1geki.jp/slot/l_kanokari/81/"
+          },
+          {
+            "label": "ななかりドリーム",
+            "goal": "金7揃いからG数上乗せを目指す特化ゾーン。",
+            "watch": "7狙いカットインと上乗せ告知",
+            "aim": "指定図柄を狙う。",
+            "next": "上乗せ・ボーナス",
+            "otherwise": "終了後の移行先",
+            "source": "https://1geki.jp/slot/l_kanokari/2/"
+          },
+          {
+            "label": "引き戻し／ユメカノ",
+            "goal": "ボーナス終了後の引き戻し。",
+            "watch": "液晶上部とG数の紫発光、66G以内の状態",
+            "aim": "通常は左からフリー。ナビ優先。",
+            "next": "ボーナス",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_kanokari/53/"
+          }
+        ],
+        "rare": [
+          {
+            "label": "弱チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_uchikata04.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kanokari/2/",
+            "meaning": "ラブハート・レンタルハート・ラブハート揃い。"
+          },
+          {
+            "label": "チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_uchikata05.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kanokari/2/",
+            "meaning": "ラブハートが一直線。"
+          },
+          {
+            "label": "強チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_uchikata06.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kanokari/2/",
+            "meaning": "和也・レンタルハート・千鶴の揃い。"
+          },
+          {
+            "label": "ガチ恋目",
+            "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_uchikata07.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kanokari/2/",
+            "meaning": "和也・ラブハート・千鶴。小役変換から。"
+          },
+          {
+            "label": "最強目",
+            "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_uchikata08.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kanokari/2/",
+            "meaning": "和也・赤7・千鶴。小役変換から。"
+          },
+          {
+            "label": "チャンス目・中リール赤7狙い",
+            "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_uchikata15.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kanokari/2/",
+            "meaning": "1枚役取得時の停止例。"
+          }
+        ]
       }
     },
     {
@@ -1200,6 +2106,81 @@
             }
           ],
           "sourceType": "section"
+        },
+        {
+          "cat": "打ち方",
+          "title": "通常時の打ち方・狙う図柄",
+          "body": "左青BARを狙い、スイカが停止したら中リールも青BAR目印でスイカ狙い。右は適当打ち。その他は中右適当打ち。 通常時の変則押しは避ける。スイカ取りこぼしに注意。",
+          "tags": [
+            "打ち方",
+            "目押し",
+            "フリー打ち",
+            "適当打ち",
+            "狙う",
+            "BAR",
+            "白7",
+            "リール",
+            "押し順",
+            "初打ち"
+          ],
+          "source": "https://1geki.jp/slot/l_toaru_index2/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "通常時の打ち方",
+              "meaning": "目押し必要（青BAR）",
+              "cue": "左青BARを狙い、スイカが停止したら中リールも青BAR目印でスイカ狙い。右は適当打ち。その他は中右適当打ち。",
+              "references": [
+                {
+                  "label": "一撃：基本の打ち方・レア役停止形",
+                  "url": "https://1geki.jp/slot/l_toaru_index2/2/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "左青BARを狙う",
+                  "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_uchikata01.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_toaru_index2/2/"
+                },
+                {
+                  "label": "スイカ停止時",
+                  "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_uchikata08.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_toaru_index2/2/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "レア役・リール停止形の早見",
+          "body": "停止形は押す位置や押し順によって見え方が変わるため、一撃の例と照合。機種詳細の「打ち方・レア役」から画像と説明を比較できます。",
+          "tags": [
+            "レア役",
+            "停止形",
+            "リール",
+            "リーチ目",
+            "幻想リプレイ",
+            "弱チェリー",
+            "強チェリー",
+            "スイカ",
+            "チャンス目"
+          ],
+          "source": "https://1geki.jp/slot/l_toaru_index2/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "レア役の停止形",
+              "meaning": "通常のベル・リプレイ以外にも、機種ごとに特徴的な停止形があります。",
+              "cue": "左・中・右リールの図柄、ライン、テンパイ外れを見比べる。",
+              "references": [
+                {
+                  "label": "一撃：停止形の全パターンを確認",
+                  "url": "https://1geki.jp/slot/l_toaru_index2/2/"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -1254,6 +2235,116 @@
         ],
         "note": "表示ゲーム数と実ゲーム数を混同しない。",
         "source": "https://1geki.jp/slot/l_toaru_index2/3/"
+      },
+      "playGuide": {
+        "summary": "通常時 → 超電磁砲／一方通行CZ → AT → バトルCZ → チャージゲーム／特化ゾーン",
+        "source": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "normal": {
+          "badge": "目押し必要（青BAR）",
+          "aim": "左青BARを狙い、スイカが停止したら中リールも青BAR目印でスイカ狙い。右は適当打ち。その他は中右適当打ち。",
+          "warning": "通常時の変則押しは避ける。スイカ取りこぼしに注意。",
+          "source": "https://1geki.jp/slot/l_toaru_index2/2/",
+          "images": [
+            {
+              "label": "左青BARを狙う",
+              "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_uchikata01.png?f=webp",
+              "source": "https://1geki.jp/slot/l_toaru_index2/2/"
+            },
+            {
+              "label": "スイカ停止時",
+              "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_uchikata08.png?f=webp",
+              "source": "https://1geki.jp/slot/l_toaru_index2/2/"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "label": "通常時",
+            "goal": "液晶G数に応じてCZ、実G数でATへの天井も。",
+            "watch": "左上実G数・右下液晶G数、ステージ移行アイキャッチ、幻想リプレイ",
+            "aim": "左青BAR、スイカ停止時は中にも青BARを目印に狙う。",
+            "next": "超電磁砲／一方通行CZ、加算ゾーン",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_toaru_index2/3/"
+          },
+          {
+            "label": "加算ゾーン・幻想変換",
+            "goal": "液晶G数の加算や、幻想リプレイ後の小役変換を確認。",
+            "watch": "幻想リプレイ入賞・変換状態表示、G数加算",
+            "aim": "ナビがなければ通常手順。",
+            "next": "CZ規定G数到達など",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_toaru_index2/45/"
+          },
+          {
+            "label": "CZ 超電磁砲／一方通行",
+            "goal": "ボーナス・AT当選を目指す。",
+            "watch": "CZ名、カットイン・停止フリーズなどの成功演出",
+            "aim": "押し順と指定図柄を優先。",
+            "next": "幻想殺しラッシュ",
+            "otherwise": "終了画面・PUSHで1枚絵確認後通常時",
+            "source": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "AT 幻想殺しラッシュ",
+            "goal": "残りG数を伸ばすバトルCZを目指す。",
+            "watch": "AT残りG数、規定G数・レア役、バトル発展",
+            "aim": "ナビ優先。ナビなし通常時の小役狙い。",
+            "next": "神の力／神の右席バトルなど",
+            "otherwise": "AT終了",
+            "source": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "バトル・チャージゲーム",
+            "goal": "勝利で特化ゾーン報酬を獲得。",
+            "watch": "バトル成否、キャラ、報酬ランク",
+            "aim": "ナビ・指定図柄を優先。",
+            "next": "とある運命の上乗遊技→特化ゾーン",
+            "otherwise": "ATへ戻る",
+            "source": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "AT・CZ終了",
+            "goal": "終了画面やCZ終了後の1枚絵・藤丸コインを区別する。",
+            "watch": "終了画面、コインの色、CZ終了時PUSH、引き戻しCZ表示",
+            "aim": "ナビが出たら従い、通常移行後は青BAR狙い。",
+            "next": "フィアンマバトルなど（該当時）",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_toaru_index2/7/"
+          }
+        ],
+        "rare": [
+          {
+            "label": "幻想リプレイ",
+            "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_uchikata03.png?f=webp",
+            "source": "https://1geki.jp/slot/l_toaru_index2/2/",
+            "meaning": "インデックス図柄を含んだリプレイ。"
+          },
+          {
+            "label": "弱チェリー",
+            "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_uchikata06.png?f=webp",
+            "source": "https://1geki.jp/slot/l_toaru_index2/2/",
+            "meaning": "左チェリーまたは赤7、右中段ベル。"
+          },
+          {
+            "label": "強チェリー",
+            "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_uchikata07.png?f=webp",
+            "source": "https://1geki.jp/slot/l_toaru_index2/2/",
+            "meaning": "左チェリーまたは赤7、右中段赤7・白BAR・ブランク。"
+          },
+          {
+            "label": "スイカ",
+            "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_uchikata09.png?f=webp",
+            "source": "https://1geki.jp/slot/l_toaru_index2/2/",
+            "meaning": "右下がりのスイカ揃い。"
+          },
+          {
+            "label": "チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_uchikata04.png?f=webp",
+            "source": "https://1geki.jp/slot/l_toaru_index2/2/",
+            "meaning": "リプレイ・ベル・スイカなどのテンパイ外れ。"
+          }
+        ]
       }
     },
     {
@@ -1534,6 +2625,75 @@
               ]
             }
           ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "通常時の打ち方・狙う図柄",
+          "body": "通常時もST中・ボーナス中も、ナビがないなら左から適当打ちでOK。 中押しや逆押しを通常時にしない。ナビ・図柄指定が出たら従う。",
+          "tags": [
+            "打ち方",
+            "目押し",
+            "フリー打ち",
+            "適当打ち",
+            "狙う",
+            "BAR",
+            "白7",
+            "リール",
+            "押し順",
+            "初打ち"
+          ],
+          "source": "https://1geki.jp/slot/l_kabaneri2/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "通常時の打ち方",
+              "meaning": "フリー打ちOK（左から）",
+              "cue": "通常時もST中・ボーナス中も、ナビがないなら左から適当打ちでOK。",
+              "references": [
+                {
+                  "label": "一撃：基本の打ち方・レア役停止形",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/2/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "左からフリー打ち",
+                  "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_uchikata01.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_kabaneri2/2/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "レア役・リール停止形の早見",
+          "body": "停止形は押す位置や押し順によって見え方が変わるため、一撃の例と照合。機種詳細の「打ち方・レア役」から画像と説明を比較できます。",
+          "tags": [
+            "レア役",
+            "停止形",
+            "リール",
+            "リーチ目",
+            "無名チャンス目",
+            "生駒チャンス目",
+            "カバネチャンス目",
+            "無名＋生駒"
+          ],
+          "source": "https://1geki.jp/slot/l_kabaneri2/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "レア役の停止形",
+              "meaning": "通常のベル・リプレイ以外にも、機種ごとに特徴的な停止形があります。",
+              "cue": "左・中・右リールの図柄、ライン、テンパイ外れを見比べる。",
+              "references": [
+                {
+                  "label": "一撃：停止形の全パターンを確認",
+                  "url": "https://1geki.jp/slot/l_kabaneri2/2/"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -1587,6 +2747,114 @@
           }
         ],
         "source": "https://1geki.jp/slot/l_kabaneri2/3/"
+      },
+      "playGuide": {
+        "summary": "通常時 → 3種のCZ／海門前兆 → 駿城・エピソードボーナス → ST → ボーナス連鎖",
+        "source": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "normal": {
+          "badge": "フリー打ちOK（左から）",
+          "aim": "通常時もST中・ボーナス中も、ナビがないなら左から適当打ちでOK。",
+          "warning": "中押しや逆押しを通常時にしない。ナビ・図柄指定が出たら従う。",
+          "source": "https://1geki.jp/slot/l_kabaneri2/2/",
+          "images": [
+            {
+              "label": "左からフリー打ち",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_uchikata01.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/2/"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "label": "通常時",
+            "goal": "3種のチャンス目からCZや海門前兆を目指す。",
+            "watch": "無名・生駒・カバネのカウンター、G数・周期、背景",
+            "aim": "左からフリー打ち。ナビ優先。",
+            "next": "無名・生駒・銅藍CZ／海門前兆",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_kabaneri2/41/"
+          },
+          {
+            "label": "CZ 無名・生駒・銅藍",
+            "goal": "CZごとの成功条件を満たし初当たりを目指す。",
+            "watch": "無名＝撃破数とコンボ、生駒＝専用演出、銅藍＝チャンス目とジャッジ",
+            "aim": "左からフリー打ち。ナビ・カットインは従う。",
+            "next": "ボーナス",
+            "otherwise": "通常時。黒煙り獲得を確認",
+            "source": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "駿城ボーナス",
+            "goal": "ボーナス中の抽選でST当選を目指す。",
+            "watch": "液晶の進行と最後のジャッジ、非当選時のトロフィー・黒煙り",
+            "aim": "ナビ優先。指示なければ左からフリー打ち。",
+            "next": "ST",
+            "otherwise": "通常時・雪月風花などの移行先",
+            "source": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E9%A7%BF%E5%9F%8E%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9"
+          },
+          {
+            "label": "エピソードボーナス",
+            "goal": "STに進む初当たりボーナス。",
+            "watch": "エピソードの種類、ナビ、終了時の移行先",
+            "aim": "ナビ・指定図柄を優先。",
+            "next": "ST／海門回想など",
+            "otherwise": "表示された移行先へ",
+            "source": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9"
+          },
+          {
+            "label": "ST",
+            "goal": "対応チャンス目等で次のボーナス当選を目指す。",
+            "watch": "残りG数、カバネリ高確ランプ、チャンス目",
+            "aim": "ナビ優先。ない場合は左からフリー打ち。",
+            "next": "カバネリアタック→カバネリボーナス→ST",
+            "otherwise": "終了画面、黒煙り、トロフィーを確認",
+            "source": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "カバネリボーナス",
+            "goal": "ボーナス中の上乗せや黒血漿ポイント等の抽選。",
+            "watch": "逆押しカットイン、残り枚数、サブ液晶・ボイス",
+            "aim": "逆押し等のナビには必ず従う。指定図柄を狙う。",
+            "next": "次のST",
+            "otherwise": "当否の告知へ",
+            "source": "https://1geki.jp/slot/l_kabaneri2/85/"
+          },
+          {
+            "label": "終了／景之ST・海門回想",
+            "goal": "通常STと上位STや、黒煙り解放の区別。",
+            "watch": "ST終了画面・左上トロフィー・黒煙りエフェクト・右下発光",
+            "aim": "ナビ優先。通常移行後は左からフリー。",
+            "next": "景之STや引き戻し等の表示があれば次区間",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_kabaneri2/53/"
+          }
+        ],
+        "rare": [
+          {
+            "label": "無名チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_uchikata02.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kabaneri2/2/",
+            "meaning": "左の無名図柄が停止しベル・リプレイ否定。"
+          },
+          {
+            "label": "生駒チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_uchikata03.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kabaneri2/2/",
+            "meaning": "右の生駒図柄が停止しベル・リプレイ否定。"
+          },
+          {
+            "label": "カバネチャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_uchikata04.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kabaneri2/2/",
+            "meaning": "中のカバネ図柄が停止しベル・リプレイ否定。"
+          },
+          {
+            "label": "無名＋生駒",
+            "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_uchikata05.png?f=webp",
+            "source": "https://1geki.jp/slot/l_kabaneri2/2/",
+            "meaning": "左の無名と右の生駒図柄の複合。"
+          }
+        ]
       }
     },
     {
@@ -1738,6 +3006,81 @@
               ]
             }
           ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "通常時の打ち方・狙う図柄",
+          "body": "左神拳BARまたは青BARを狙う。スイカ停止時は中・右も赤7を目印にスイカ狙い。他は中右適当打ち。 ナビ・図柄狙いカットインを優先。通常時の変則押しを避ける。",
+          "tags": [
+            "打ち方",
+            "目押し",
+            "フリー打ち",
+            "適当打ち",
+            "狙う",
+            "BAR",
+            "白7",
+            "リール",
+            "押し順",
+            "初打ち"
+          ],
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "通常時の打ち方",
+              "meaning": "目押し必要（神拳BAR／青BAR）",
+              "cue": "左神拳BARまたは青BARを狙う。スイカ停止時は中・右も赤7を目印にスイカ狙い。他は中右適当打ち。",
+              "references": [
+                {
+                  "label": "一撃：基本の打ち方・レア役停止形",
+                  "url": "https://1geki.jp/slot/l_hokuto_tensei2/2/"
+                }
+              ],
+              "images": [
+                {
+                  "label": "左神拳BARを狙う",
+                  "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_uchikata21.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/"
+                },
+                {
+                  "label": "スイカ停止時",
+                  "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_uchikata22.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cat": "打ち方",
+          "title": "レア役・リール停止形の早見",
+          "body": "停止形は押す位置や押し順によって見え方が変わるため、一撃の例と照合。機種詳細の「打ち方・レア役」から画像と説明を比較できます。",
+          "tags": [
+            "レア役",
+            "停止形",
+            "リール",
+            "リーチ目",
+            "弱チェリー",
+            "強チェリー",
+            "スイカ",
+            "チャンス目",
+            "勝舞揃い"
+          ],
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "レア役の停止形",
+              "meaning": "通常のベル・リプレイ以外にも、機種ごとに特徴的な停止形があります。",
+              "cue": "左・中・右リールの図柄、ライン、テンパイ外れを見比べる。",
+              "references": [
+                {
+                  "label": "一撃：停止形の全パターンを確認",
+                  "url": "https://1geki.jp/slot/l_hokuto_tensei2/2/"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -1778,6 +3121,116 @@
         ],
         "note": "データカウンターのG数ではなく液晶のあべし数。朝イチの加算にも注意。",
         "source": "https://1geki.jp/slot/l_hokuto_tensei2/3/"
+      },
+      "playGuide": {
+        "summary": "通常時 → 天破の刻であべし加算 → 闘神演舞 → 神拳勝舞 → 継続／天撃・裏闘神演舞",
+        "source": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC",
+        "normal": {
+          "badge": "目押し必要（神拳BAR／青BAR）",
+          "aim": "左神拳BARまたは青BARを狙う。スイカ停止時は中・右も赤7を目印にスイカ狙い。他は中右適当打ち。",
+          "warning": "ナビ・図柄狙いカットインを優先。通常時の変則押しを避ける。",
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/",
+          "images": [
+            {
+              "label": "左神拳BARを狙う",
+              "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_uchikata21.png?f=webp",
+              "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/"
+            },
+            {
+              "label": "スイカ停止時",
+              "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_uchikata22.png?f=webp",
+              "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "label": "通常時",
+            "goal": "液晶あべしを貯めて規定あべしや直撃でATを目指す。",
+            "watch": "液晶あべし数（データカウンターG数とは別）、ステージ、100Gごとの枠ランプ",
+            "aim": "左神拳BAR／青BAR。スイカ停止時は中右赤7目印で狙う。",
+            "next": "天破の刻・闘神演舞",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/41/"
+          },
+          {
+            "label": "天破の刻",
+            "goal": "あべし獲得の特化区間。",
+            "watch": "獲得あべし、継続・伝承モードの表示",
+            "aim": "通常時の小役狙い。指示が出たら従う。",
+            "next": "規定あべし到達でAT前兆など",
+            "otherwise": "通常時・伝承モード",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/49/"
+          },
+          {
+            "label": "AT 闘神演舞",
+            "goal": "G数を消化しながら勝舞魂を獲得。",
+            "watch": "残りG数、勝舞魂の個数、闘神レベル示唆",
+            "aim": "ナビ優先。ナビなし通常時の小役狙い。",
+            "next": "神拳勝舞・上乗せ特化ゾーン",
+            "otherwise": "継続バトルへ",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+          },
+          {
+            "label": "神拳勝舞",
+            "goal": "勝舞魂を使い継続バトルに勝つ。",
+            "watch": "残り勝舞魂、対戦相手・勝敗",
+            "aim": "ナビ・図柄狙い指示を優先。",
+            "next": "次セット闘神演舞",
+            "otherwise": "AT終了・天撃移行の表示に注目",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E7%A5%9E%E6%8B%B3%E5%8B%9D%E8%88%9E"
+          },
+          {
+            "label": "天撃・裏闘神演舞",
+            "goal": "上位CZの天撃成功で上位ATに進む。",
+            "watch": "天撃の勝敗、上位ATの表示",
+            "aim": "ナビ・指定図柄を優先。",
+            "next": "裏闘神演舞",
+            "otherwise": "表示された終了後の状態",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E5%A4%A9%E6%92%83"
+          },
+          {
+            "label": "AT終了",
+            "goal": "サブ液晶上のトロフィーと余剰あべしを確認。",
+            "watch": "サブ液晶上のトロフィー、液晶あべし数、次の状態",
+            "aim": "通常移行後は通常時の目押し手順。",
+            "next": "引き継ぎ／次の当たり表示",
+            "otherwise": "通常時",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/7/"
+          }
+        ],
+        "rare": [
+          {
+            "label": "弱チェリー",
+            "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_uchikata25.png?f=webp",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/",
+            "meaning": "左下段チェリー、右中段リプレイ。"
+          },
+          {
+            "label": "強チェリー",
+            "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_uchikata26.png?f=webp",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/",
+            "meaning": "左下段チェリー、右中段リプレイ以外。中段チェリーも強扱い。"
+          },
+          {
+            "label": "スイカ",
+            "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_uchikata29.png?f=webp",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/",
+            "meaning": "右下がりスイカ揃い。"
+          },
+          {
+            "label": "チャンス目",
+            "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_uchikata30.png?f=webp",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/",
+            "meaning": "スイカテンパイ外れ。"
+          },
+          {
+            "label": "勝舞揃い",
+            "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_uchikata31.png?f=webp",
+            "source": "https://1geki.jp/slot/l_hokuto_tensei2/2/",
+            "meaning": "勝舞図柄（神拳BAR代用）が斜め・下段に揃う。"
+          }
+        ]
       }
     }
   ]
