@@ -614,7 +614,152 @@
             }
           ]
         }
-      ]
+      ],
+      "signals": [
+        {
+          "phase": "前兆",
+          "name": "ココロトープのステージアップ",
+          "timing": "規定G数到達などでココロトープ中",
+          "appearance": "ステージが進む",
+          "level": "期待度アップ",
+          "target": "CZ期待度",
+          "meaning": "ステージ昇格ほど期待度が高く、連続演出成功でCZへ。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_bluereflection/45/",
+          "tags": [
+            "背景",
+            "ステージ",
+            "昇格"
+          ],
+          "images": [
+            {
+              "label": "ココロトープ",
+              "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou09.png?f=webp",
+              "source": "https://1geki.jp/slot/l_bluereflection/45/"
+            }
+          ]
+        },
+        {
+          "phase": "CZ",
+          "name": "完全告知モードのエモカットイン",
+          "timing": "クラック警戒モード・完全告知選択時",
+          "appearance": "専用カットイン",
+          "level": "告知・濃厚示唆",
+          "target": "AT当選の告知",
+          "meaning": "完全告知モードでエモカットインが発生すればAT当選の告知。ノーマルモードとは区別する。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_bluereflection/61/",
+          "tags": [
+            "カットイン",
+            "告知"
+          ],
+          "images": [
+            {
+              "label": "完全告知モードのエモカットイン",
+              "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou23.png?f=webp",
+              "source": "https://1geki.jp/slot/l_bluereflection/61/"
+            }
+          ]
+        },
+        {
+          "phase": "終了時",
+          "name": "ハルルナスタンプ",
+          "timing": "AT終了画面の左下",
+          "appearance": "「可」「吉」「良」「優」「極」",
+          "level": "設定濃厚示唆",
+          "target": "設定下限",
+          "meaning": "可＝2以上、吉＝3以上、良＝4以上、優＝5以上、極＝6の濃厚示唆。スタンプのない画面とは別。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_bluereflection/6/",
+          "tags": [
+            "終了画面",
+            "スタンプ",
+            "文字",
+            "金",
+            "設定6"
+          ],
+          "images": [
+            {
+              "label": "可スタンプ",
+              "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou57.png?f=webp",
+              "source": "https://1geki.jp/slot/l_bluereflection/6/"
+            },
+            {
+              "label": "良スタンプ",
+              "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou59.png?f=webp",
+              "source": "https://1geki.jp/slot/l_bluereflection/6/"
+            },
+            {
+              "label": "極スタンプ",
+              "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou61.png?f=webp",
+              "source": "https://1geki.jp/slot/l_bluereflection/6/"
+            }
+          ]
+        },
+        {
+          "phase": "終了時",
+          "name": "フリスペ！メッセージ",
+          "timing": "メッセージ開封時（リフレクションチャージ終了など）",
+          "appearance": "メッセージ中の奇・偶等",
+          "level": "設定・状態示唆",
+          "target": "奇偶・高設定・次のゾーン",
+          "meaning": "文字の意味だけでなく、設定示唆系・ゾーン系・恩恵告知系を区別。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_bluereflection/6/",
+          "tags": [
+            "奇数",
+            "偶数",
+            "メール"
+          ],
+          "images": [
+            {
+              "label": "メッセージ開封",
+              "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou18.png?f=webp",
+              "source": "https://1geki.jp/slot/l_bluereflection/49/"
+            },
+            {
+              "label": "奇数設定示唆のメッセージ例",
+              "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou62.png?f=webp",
+              "source": "https://1geki.jp/slot/l_bluereflection/6/"
+            }
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "phase": "通常時",
+          "name": "フリスペ！ログ",
+          "timing": "メッセージ開封後、内容を見直すとき",
+          "action": "メニューからフリスペ！ログを開く",
+          "result": "過去に開封したメッセージの履歴を確認できる。",
+          "source": "https://1geki.jp/slot/l_bluereflection/49/",
+          "images": [
+            {
+              "label": "フリスペ！ログ",
+              "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou19.png?f=webp",
+              "source": "https://1geki.jp/slot/l_bluereflection/49/"
+            }
+          ],
+          "type": "確認操作"
+        },
+        {
+          "phase": "CZ",
+          "name": "CZ告知モードの選択",
+          "timing": "クラック警戒モード突入画面",
+          "action": "十字キー上下で切り替える",
+          "result": "ノーマル・完全告知等の表示方式を変更。",
+          "source": "https://1geki.jp/slot/l_bluereflection/61/",
+          "images": [
+            {
+              "label": "CZのモード選択",
+              "url": "https://images.1geki.jp/machines/slot/l_bluereflection/l_bluereflection_ekishou21.png?f=webp",
+              "source": "https://1geki.jp/slot/l_bluereflection/61/"
+            }
+          ],
+          "type": "確認操作"
+        }
+      ],
+      "controlsNote": ""
     },
     {
       "id": "twin2",
@@ -1199,7 +1344,151 @@
             }
           ]
         }
-      ]
+      ],
+      "signals": [
+        {
+          "phase": "通常時",
+          "name": "カレンダーの赤丸",
+          "timing": "カレンダー演出発生時",
+          "appearance": "キャラの誕生日に赤丸",
+          "level": "告知・濃厚示唆",
+          "target": "ボーナス",
+          "meaning": "誕生日の日付に赤丸があるパターンはボーナス濃厚とされる。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_twinangel2/47/",
+          "tags": [
+            "日付",
+            "赤",
+            "カレンダー"
+          ],
+          "images": [
+            {
+              "label": "カレンダー（クルミ誕生日）",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou56.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/47/"
+            }
+          ]
+        },
+        {
+          "phase": "通常時",
+          "name": "変身演出",
+          "timing": "ツイン2モード通常時",
+          "appearance": "キャラの変身・3人ver.",
+          "level": "大チャンス",
+          "target": "ボーナス期待度",
+          "meaning": "変身演出自体が強いチャンスパターン。3人版は別パターンとして注目。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_twinangel2/47/",
+          "tags": [
+            "変身",
+            "キャラ",
+            "3人"
+          ],
+          "images": [
+            {
+              "label": "3人変身演出",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou57.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/47/"
+            }
+          ]
+        },
+        {
+          "phase": "前兆",
+          "name": "レッスンの連続",
+          "timing": "ツイン2モードのレッスン演出中",
+          "appearance": "同じレッスンが連続／レッスン4まで到達",
+          "level": "期待度アップ／濃厚示唆",
+          "target": "ボーナス",
+          "meaning": "同一レッスン連続や3段階目への発展がチャンス。4到達はボーナス濃厚示唆。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_twinangel2/47/",
+          "tags": [
+            "連続",
+            "レッスン"
+          ],
+          "images": [
+            {
+              "label": "同一レッスン連続",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou64.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/47/"
+            }
+          ]
+        },
+        {
+          "phase": "通常時",
+          "name": "遅れ・大遅れ・無音",
+          "timing": "レバーONやリール停止時",
+          "appearance": "音が遅れる／音が鳴らない",
+          "level": "告知・濃厚示唆",
+          "target": "ボーナス内部当選",
+          "meaning": "遅れはチェリー対応。チェリー否定や大遅れ、無音はボーナス濃厚とされる場合がある。適切な目押しで成立役と照合。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_twinangel2/47/",
+          "tags": [
+            "音",
+            "遅れ",
+            "ボイス",
+            "無音"
+          ],
+          "images": []
+        },
+        {
+          "phase": "ボーナス",
+          "name": "ロリロリBIGへの昇格",
+          "timing": "通常時の異色BB当選時",
+          "appearance": "特殊ボーナスタイトル",
+          "level": "設定・状態示唆",
+          "target": "昇格率の設定差",
+          "meaning": "昇格率は設定1・2 1.6%、3～5 2.3%、6 3.1%。単独の昇格で設定は断定できない。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_twinangel2/69/",
+          "tags": [
+            "ボーナス",
+            "ロリロリ"
+          ],
+          "images": [
+            {
+              "label": "ロリロリBIG突入時",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou28.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/69/"
+            },
+            {
+              "label": "ロリロリBIG中の背景例",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou29.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/69/"
+            }
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "phase": "ボーナス",
+          "name": "当選契機役を確認",
+          "timing": "ボーナス入賞直後",
+          "action": "PUSHボタンを押す",
+          "result": "契機となった役の表示を確認できる。",
+          "source": "https://1geki.jp/slot/l_twinangel2/61/",
+          "images": [
+            {
+              "label": "ボーナス入賞後の契機役確認",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou18.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/61/"
+            }
+          ],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "通常時",
+          "name": "演出モード切替",
+          "timing": "サブ液晶表示時",
+          "action": "サブ液晶の右下をタッチ",
+          "result": "ツイン2／BREAKを切替。演出法則を混同しない。",
+          "source": "https://1geki.jp/slot/l_twinangel2/47/",
+          "images": [],
+          "type": "確認操作"
+        }
+      ],
+      "controlsNote": ""
     },
     {
       "id": "zega",
@@ -1784,7 +2073,126 @@
             }
           ]
         }
-      ]
+      ],
+      "signals": [
+        {
+          "phase": "CZ",
+          "name": "鳥が右から出現／第3停止",
+          "timing": "シズノ覚醒ゾーン中、鳥演出・リール枠発光等",
+          "appearance": "鳥の出現方向・第3停止での発生",
+          "level": "期待度アップ",
+          "target": "レベルアップ",
+          "meaning": "鳥の基本は左。右からなら熱く、鳥・枠などが第3停止で発生する場合もチャンス。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_zegapain3/51/",
+          "tags": [
+            "鳥",
+            "右",
+            "第3停止",
+            "枠"
+          ],
+          "images": [
+            {
+              "label": "鳥演出",
+              "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou80.png?f=webp",
+              "source": "https://1geki.jp/slot/l_zegapain3/51/"
+            },
+            {
+              "label": "リール枠発光",
+              "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou81.png?f=webp",
+              "source": "https://1geki.jp/slot/l_zegapain3/51/"
+            }
+          ]
+        },
+        {
+          "phase": "CZ",
+          "name": "命名回想／粒子世界",
+          "timing": "シズノ覚醒ゾーンの道中",
+          "appearance": "専用の映像・粒子演出",
+          "level": "大チャンス",
+          "target": "ランクアップ",
+          "meaning": "命名回想はランクアップの可能性がかなり高く、粒子世界はWランクアップの大チャンス。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_zegapain3/51/",
+          "tags": [
+            "回想",
+            "粒子",
+            "画面"
+          ],
+          "images": [
+            {
+              "label": "命名回想",
+              "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou84.png?f=webp",
+              "source": "https://1geki.jp/slot/l_zegapain3/51/"
+            },
+            {
+              "label": "粒子世界",
+              "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou85.png?f=webp",
+              "source": "https://1geki.jp/slot/l_zegapain3/51/"
+            }
+          ]
+        },
+        {
+          "phase": "CZ",
+          "name": "キョウ追いかけの早期出現",
+          "timing": "シズノ覚醒ゾーンの最終G以外",
+          "appearance": "通常は最終Gのジャッジが道中で発生",
+          "level": "大チャンス",
+          "target": "昇格",
+          "meaning": "いつ発生したかで意味が異なる。最終Gの通常発生と区別。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_zegapain3/51/",
+          "tags": [
+            "キョウ",
+            "ジャッジ",
+            "途中"
+          ],
+          "images": [
+            {
+              "label": "キョウ追いかけ",
+              "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou86.png?f=webp",
+              "source": "https://1geki.jp/slot/l_zegapain3/51/"
+            }
+          ]
+        },
+        {
+          "phase": "通常時",
+          "name": "サブ液晶キャラ・枠色",
+          "timing": "データカウンタ下2桁が50Gの時",
+          "appearance": "枠とキャラクターの表示",
+          "level": "設定・状態示唆",
+          "target": "ゼーガシステムLV・CZスルー残りなど",
+          "meaning": "色だけで設定とは判断しない。人物による設定示唆もある。紫枠はZSレベル7または次回スルー天井濃厚。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_zegapain3/49/",
+          "tags": [
+            "紫",
+            "枠",
+            "サブ液晶",
+            "キャラ"
+          ],
+          "images": [
+            {
+              "label": "サブ液晶のキャラ表示例",
+              "url": "https://images.1geki.jp/machines/slot/l_zegapain3/l_zegapain3_ekishou04.png?f=webp",
+              "source": "https://1geki.jp/slot/l_zegapain3/49/"
+            }
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "phase": "AT・ST",
+          "name": "7を狙え煽りのPUSH",
+          "timing": "ゼーガバースト中、7を狙え煽り発生時",
+          "action": "PUSHを押す",
+          "result": "振動が発生すれば7揃い濃厚。振動なしで非当選とは断定しない。",
+          "source": "https://1geki.jp/slot/l_zegapain3/83/",
+          "images": [],
+          "type": "裏ボタン"
+        }
+      ],
+      "controlsNote": ""
     },
     {
       "id": "monster-sun",
@@ -2400,7 +2808,143 @@
             }
           ]
         }
-      ]
+      ],
+      "signals": [
+        {
+          "phase": "AT・ST",
+          "name": "YOU実体化",
+          "timing": "盟勇クエストの発展煽り中",
+          "appearance": "YOUが出現する映像",
+          "level": "大チャンス",
+          "target": "討伐パート発展",
+          "meaning": "発展期待度96.5%。レア役で発生すると発展と討伐濃厚示唆。",
+          "probability": "発展期待度96.5%",
+          "source": "https://1geki.jp/slot/l_mh_sun/83/",
+          "tags": [
+            "YOU",
+            "発展",
+            "実体化"
+          ],
+          "images": [
+            {
+              "label": "YOU実体化",
+              "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_ekishou181.png?f=webp",
+              "source": "https://1geki.jp/slot/l_mh_sun/83/"
+            }
+          ]
+        },
+        {
+          "phase": "AT・ST",
+          "name": "討伐3G目の狩れカットイン",
+          "timing": "盟勇クエスト討伐パート3G目",
+          "appearance": "狩れの文字色・キャラ",
+          "level": "期待度アップ／濃厚示唆",
+          "target": "討伐成功",
+          "meaning": "赤なら98.5%以上、金は成功濃厚。エンタライオンは成功かつ設定6濃厚示唆。チッチェは成功と剥ぎ取りラッシュ濃厚。",
+          "probability": "赤：98.5%以上",
+          "source": "https://1geki.jp/slot/l_mh_sun/83/",
+          "tags": [
+            "赤",
+            "金",
+            "エンタライオン",
+            "チッチェ",
+            "狩れ"
+          ],
+          "images": [
+            {
+              "label": "チッチェカットイン",
+              "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_ekishou182.png?f=webp",
+              "source": "https://1geki.jp/slot/l_mh_sun/83/"
+            }
+          ]
+        },
+        {
+          "phase": "AT・ST",
+          "name": "リオレウス戦のセリフ・オーラ",
+          "timing": "リオレウス討伐1G目と2G目",
+          "appearance": "1G目の特殊セリフ／2G目の赤・虹オーラ",
+          "level": "告知・濃厚示唆",
+          "target": "討伐成功・剥ぎ取り",
+          "meaning": "1G目に特定のブレスに関するセリフは成功濃厚。2G目赤オーラは成功濃厚、虹オーラは剥ぎ取りラッシュも濃厚示唆。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_mh_sun/83/",
+          "tags": [
+            "リオレウス",
+            "赤",
+            "虹",
+            "セリフ"
+          ],
+          "images": [
+            {
+              "label": "リオレウス：ご自慢のブレスはどうした？",
+              "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_ekishou183.png?f=webp",
+              "source": "https://1geki.jp/slot/l_mh_sun/83/"
+            },
+            {
+              "label": "リオレウス：虹オーラ",
+              "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_ekishou185.png?f=webp",
+              "source": "https://1geki.jp/slot/l_mh_sun/83/"
+            }
+          ]
+        },
+        {
+          "phase": "終了時",
+          "name": "エンタライオン終了画面",
+          "timing": "AT終了時",
+          "appearance": "ライオン型キャラクターが映るRESULT画面",
+          "level": "設定濃厚示唆",
+          "target": "設定6",
+          "meaning": "終了画面でのエンタライオンは設定6濃厚。討伐中の3G目カットインと出現場面を区別。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_mh_sun/6/",
+          "tags": [
+            "ライオン",
+            "設定6",
+            "終了"
+          ],
+          "images": [
+            {
+              "label": "エンタライオンの外見（終了画面の例・カットインとは別）",
+              "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_ekishou105.png?f=webp",
+              "source": "https://1geki.jp/slot/l_mh_sun/6/"
+            },
+            {
+              "label": "エンタライオンの終了画面",
+              "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_ekishou105.png?f=webp",
+              "source": "https://1geki.jp/slot/l_mh_sun/6/"
+            }
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "phase": "終了時",
+          "name": "CZ失敗後の次回BZレベル確認",
+          "timing": "通常時のクエストまたはアイルー福引失敗時",
+          "action": "PUSHボタンを押す",
+          "result": "スピーカーランプ青＝基本、黄＝HI以上期待度アップ、緑＝HI以上濃厚、赤＝SP濃厚の示唆。",
+          "source": "https://1geki.jp/slot/l_mh_sun/8/",
+          "images": [],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "CZ",
+          "name": "BZ継続ジャッジの確認",
+          "timing": "ブレイクゾーン継続ジャッジ時のレバーON～第1停止前",
+          "action": "PUSHボタンを押す",
+          "result": "スピーカーランプの白発光＝継続濃厚、赤発光＝継続＋レア役濃厚示唆。",
+          "source": "https://1geki.jp/slot/l_mh_sun/8/",
+          "images": [
+            {
+              "label": "ブレイクゾーン",
+              "url": "https://images.1geki.jp/machines/slot/l_mh_sun/l_mh_sun_ekishou11.png?f=webp",
+              "source": "https://1geki.jp/slot/l_mh_sun/8/"
+            }
+          ],
+          "type": "裏ボタン"
+        }
+      ],
+      "controlsNote": ""
     },
     {
       "id": "kanokari",
@@ -2977,7 +3521,109 @@
             }
           ]
         }
-      ]
+      ],
+      "signals": [
+        {
+          "phase": "CZ",
+          "name": "レンカノチャレンジのオーラ色",
+          "timing": "CZ消化中～最終ジャッジ",
+          "appearance": "液晶周囲の色が緑・赤・虹へ変化",
+          "level": "期待度アップ／濃厚示唆",
+          "target": "CZ突破・BB",
+          "meaning": "色の昇格に伴い期待度アップ。緑以上がチャンス、虹はBB以上濃厚示唆。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_kanokari/49/",
+          "tags": [
+            "緑",
+            "赤",
+            "虹",
+            "オーラ"
+          ],
+          "images": [
+            {
+              "label": "緑オーラ",
+              "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_ekishou25.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kanokari/49/"
+            },
+            {
+              "label": "赤オーラ",
+              "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_ekishou26.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kanokari/49/"
+            },
+            {
+              "label": "虹オーラ",
+              "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_ekishou27.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kanokari/49/"
+            }
+          ]
+        },
+        {
+          "phase": "CZ",
+          "name": "妄想DTヒロインルーレット",
+          "timing": "妄想DTチャレンジでルーレット発生時",
+          "appearance": "墨・千鶴が選択",
+          "level": "大チャンス",
+          "target": "CZ突破",
+          "meaning": "墨ならチャンス、千鶴なら大チャンスとされる。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_kanokari/51/",
+          "tags": [
+            "キャラ",
+            "墨",
+            "千鶴",
+            "ルーレット"
+          ],
+          "images": [
+            {
+              "label": "墨・千鶴ルーレット",
+              "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_ekishou29.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kanokari/51/"
+            }
+          ]
+        },
+        {
+          "phase": "CZ",
+          "name": "ミニヒロイン出現",
+          "timing": "レンカノチャレンジのボタン演出",
+          "appearance": "ボタン上に小さいヒロイン",
+          "level": "告知・濃厚示唆",
+          "target": "オーラ色昇格",
+          "meaning": "色の昇格濃厚示唆。BB当選の確定とは別。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_kanokari/49/",
+          "tags": [
+            "ミニキャラ",
+            "ボタン",
+            "昇格"
+          ],
+          "images": []
+        },
+        {
+          "phase": "終了時",
+          "name": "ユメカノモードの紫発光",
+          "timing": "ボーナス終了後の引き戻し区間",
+          "appearance": "液晶上部とG数が紫色に発光",
+          "level": "設定・状態示唆",
+          "target": "上位引き戻しモード",
+          "meaning": "通常のピンク発光と区別し、紫表示はユメカノモードの目印。設定差のある引き戻し率は出典で確認。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_kanokari/53/",
+          "tags": [
+            "紫",
+            "ピンク",
+            "引き戻し"
+          ],
+          "images": [
+            {
+              "label": "ユメカノモードの紫色の発光",
+              "url": "https://images.1geki.jp/machines/slot/l_kanokari/l_kanokari_ekishou34.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kanokari/53/"
+            }
+          ]
+        }
+      ],
+      "controls": [],
+      "controlsNote": "一撃の確認した記事では、明確な裏ボタンの手順は未確認。ミニヒロインやオーラの演出条件はチャンスアップに掲載。"
     },
     {
       "id": "index2",
@@ -3610,7 +4256,156 @@
             }
           ]
         }
-      ]
+      ],
+      "signals": [
+        {
+          "phase": "AT・ST",
+          "name": "神の力バトルの味方キャラ",
+          "timing": "神の力バトル突入・ルーレット告知時",
+          "appearance": "キャーリサ・カザキリ・一方通行・当麻",
+          "level": "期待度アップ／濃厚示唆",
+          "target": "バトル勝利",
+          "meaning": "味方ごとの総合勝利期待度はキャーリサ約42%、カザキリ約50%、一方通行約93%。当麻は勝利濃厚示唆＋スペシャルエピソード。",
+          "probability": "約42%／50%／93%（味方別）",
+          "source": "https://1geki.jp/slot/l_toaru_index2/83/",
+          "tags": [
+            "キャラ",
+            "当麻",
+            "一方通行",
+            "カザキリ"
+          ],
+          "images": [
+            {
+              "label": "キャーリサ＆傾国の女",
+              "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_ekishou39.png?f=webp",
+              "source": "https://1geki.jp/slot/l_toaru_index2/83/"
+            },
+            {
+              "label": "ヒューズ＝カザキリ",
+              "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_ekishou40.png?f=webp",
+              "source": "https://1geki.jp/slot/l_toaru_index2/83/"
+            },
+            {
+              "label": "一方通行",
+              "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_ekishou41.png?f=webp",
+              "source": "https://1geki.jp/slot/l_toaru_index2/83/"
+            },
+            {
+              "label": "上条当麻",
+              "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_ekishou42.png?f=webp",
+              "source": "https://1geki.jp/slot/l_toaru_index2/83/"
+            }
+          ]
+        },
+        {
+          "phase": "AT・ST",
+          "name": "バトル最終Gでのレア役",
+          "timing": "神の力・神の右席バトルの最終ゲーム",
+          "appearance": "レア役が成立",
+          "level": "告知・濃厚示唆",
+          "target": "バトル勝利",
+          "meaning": "対戦相手等にかかわらず最終Gのレア役は勝利濃厚示唆。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_toaru_index2/83/",
+          "tags": [
+            "レア役",
+            "最終G",
+            "バトル"
+          ],
+          "images": []
+        },
+        {
+          "phase": "通常時",
+          "name": "ステージ移行アイキャッチ",
+          "timing": "通常時のステージチェンジ時（本前兆中除外）",
+          "appearance": "登場キャラの画像",
+          "level": "状態・モード示唆",
+          "target": "滞在モード",
+          "meaning": "打ち止めなら天国準備以上濃厚、神裂なら天国準備以上＋恩恵獲得濃厚とされる。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_toaru_index2/53/",
+          "tags": [
+            "アイキャッチ",
+            "打ち止め",
+            "神裂"
+          ],
+          "images": [
+            {
+              "label": "アイキャッチ・打ち止め",
+              "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_ekishou143.png?f=webp",
+              "source": "https://1geki.jp/slot/l_toaru_index2/53/"
+            }
+          ]
+        },
+        {
+          "phase": "終了時",
+          "name": "藤丸コイン",
+          "timing": "AT終了時",
+          "appearance": "銅・銀・金・DANGER・虹のコイン",
+          "level": "設定濃厚示唆",
+          "target": "設定下限",
+          "meaning": "銅＝2以上、銀＝3以上、金＝4以上、DANGER＝5以上、虹＝6濃厚示唆。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_toaru_index2/0/",
+          "tags": [
+            "銅",
+            "銀",
+            "金",
+            "虹",
+            "DANGER"
+          ],
+          "images": [
+            {
+              "label": "藤丸コイン・DANGER柄",
+              "url": "https://images.1geki.jp/machines/slot/l_toaru_index2/l_toaru_index2_ekishou78.png?f=webp",
+              "source": "https://1geki.jp/slot/l_toaru_index2/0/"
+            }
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "phase": "通常時",
+          "name": "連続演出開始時の裏PUSH",
+          "timing": "規定G数契機の連続演出開始ゲーム・全リール停止後（通常時・AT中共通）",
+          "action": "PUSHを押す",
+          "result": "筐体振動が発生すれば連続演出成功濃厚。",
+          "source": "https://1geki.jp/slot/l_toaru_index2/8/",
+          "images": [],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "CZ",
+          "name": "レバーON直後のPUSH",
+          "timing": "CZ中のレバーON～第1停止前",
+          "action": "PUSHを押す",
+          "result": "筐体振動でAT濃厚示唆。",
+          "source": "https://1geki.jp/slot/l_toaru_index2/8/",
+          "images": [],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "AT・ST",
+          "name": "各バトルのジャッジ前PUSH",
+          "timing": "神の力・神の右席・フィアンマ各バトルのジャッジ前ゲーム、全リール停止後",
+          "action": "PUSHを押す",
+          "result": "筐体振動が発生すれば勝利濃厚示唆。",
+          "source": "https://1geki.jp/slot/l_toaru_index2/8/",
+          "images": [],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "終了時",
+          "name": "CZ終了時の1枚絵確認",
+          "timing": "プラスアクション・超電磁砲・一方通行終了時",
+          "action": "PUSHを押す",
+          "result": "1枚絵が出現し、残り液晶G数の示唆を確認できる。",
+          "source": "https://1geki.jp/slot/l_toaru_index2/7/",
+          "images": [],
+          "type": "確認操作"
+        }
+      ],
+      "controlsNote": ""
     },
     {
       "id": "kabaneri",
@@ -4401,7 +5196,225 @@
             }
           ]
         }
-      ]
+      ],
+      "signals": [
+        {
+          "phase": "前兆",
+          "name": "海門前兆移行時の黒煙・赤障子",
+          "timing": "カバネ最終防衛区域への移行時",
+          "appearance": "黒煙でのステージ移行、赤い障子",
+          "level": "大チャンス",
+          "target": "ボーナス期待度",
+          "meaning": "黒煙の移行は約96%、赤障子は激熱。穢れ獲得の黒煙りや枠エフェクトとは別の演出。",
+          "probability": "黒煙：約96%",
+          "source": "https://1geki.jp/slot/l_kabaneri2/55/",
+          "tags": [
+            "黒煙",
+            "赤障子",
+            "海門",
+            "移行"
+          ],
+          "images": []
+        },
+        {
+          "phase": "前兆",
+          "name": "リールバックランプ Vフラッシュ",
+          "timing": "海門前兆中にフラッシュした時",
+          "appearance": "リールのV型発光",
+          "level": "告知・濃厚示唆",
+          "target": "ボーナス",
+          "meaning": "海門前兆中のVフラッシュはボーナス濃厚。非前兆中の特殊バックランプとは区別。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_kabaneri2/55/",
+          "tags": [
+            "Vフラッシュ",
+            "発光",
+            "リール"
+          ],
+          "images": [
+            {
+              "label": "リールバックランプのVフラッシュ",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou192.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/55/"
+            }
+          ]
+        },
+        {
+          "phase": "前兆",
+          "name": "黒枠エフェクト",
+          "timing": "海門前兆中に枠が発光",
+          "appearance": "黒い枠エフェクト",
+          "level": "大チャンス",
+          "target": "本前兆期待度",
+          "meaning": "海門前兆中の黒エフェクトは激熱。青も本前兆期待度アップ。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_kabaneri2/55/",
+          "tags": [
+            "黒",
+            "青",
+            "枠",
+            "エフェクト"
+          ],
+          "images": [
+            {
+              "label": "黒枠エフェクト",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou147.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/55/"
+            }
+          ]
+        },
+        {
+          "phase": "前兆",
+          "name": "蝶の飛翔",
+          "timing": "海門前兆中",
+          "appearance": "青い蝶が停止／赤い蝶が出現または通過",
+          "level": "期待度アップ／濃厚示唆",
+          "target": "本前兆・EPボーナス",
+          "meaning": "青停止は本前兆期待度大幅アップ。赤はEP期待度も上がり、赤蝶通過はEPボーナス濃厚示唆。CZ前兆とは法則が異なる。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_kabaneri2/55/",
+          "tags": [
+            "赤",
+            "青",
+            "蝶"
+          ],
+          "images": [
+            {
+              "label": "蝶の飛翔（青・赤）",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou164.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/55/"
+            }
+          ]
+        },
+        {
+          "phase": "前兆",
+          "name": "私はカバネリ演出",
+          "timing": "カバネ最終防衛区域移行中",
+          "appearance": "専用の文字・カットイン演出",
+          "level": "大チャンス",
+          "target": "EPボーナス期待度",
+          "meaning": "移行中なら大チャンスでEP期待度も大幅上昇。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_kabaneri2/55/",
+          "tags": [
+            "文字",
+            "カットイン"
+          ],
+          "images": [
+            {
+              "label": "私はカバネリ演出",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou163.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/55/"
+            }
+          ]
+        },
+        {
+          "phase": "終了時",
+          "name": "黒煙りポイントの獲得と蓄積",
+          "timing": "CZ失敗・ボーナス失敗・ST終了などの告知時",
+          "appearance": "黒い煙・オレンジの火の粉／右下の白い光",
+          "level": "状態・モード示唆",
+          "target": "穢れ獲得・蓄積",
+          "meaning": "蓄積の示唆と、海門前兆の黒煙移行は別。黒煙り自体で設定を確定できない。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_kabaneri2/53/",
+          "tags": [
+            "黒煙",
+            "穢れ",
+            "光",
+            "白"
+          ],
+          "images": [
+            {
+              "label": "黒煙り獲得時の液晶",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou87.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/53/"
+            },
+            {
+              "label": "獲得量・大",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou107.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/53/"
+            },
+            {
+              "label": "蓄積示唆・小（右下の光）",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou108.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/53/"
+            },
+            {
+              "label": "蓄積示唆・大（広い光）",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou109.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/53/"
+            }
+          ]
+        },
+        {
+          "phase": "終了時",
+          "name": "ST終了画面",
+          "timing": "ST終了時",
+          "appearance": "全員集合・無名＋菖蒲（水着）",
+          "level": "設定・濃厚示唆",
+          "target": "高設定／設定6",
+          "meaning": "全員集合は高設定示唆、水着は設定6濃厚示唆。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_kabaneri2/0/",
+          "tags": [
+            "終了画面",
+            "設定6"
+          ],
+          "images": [
+            {
+              "label": "全員集合の終了画面",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou98.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/0/"
+            }
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "phase": "CZ",
+          "name": "規定撃破数の可視化",
+          "timing": "無名CZ突入画面の「カバネを撃破せよ！」表示時",
+          "action": "PUSHを押す",
+          "result": "成功すると表記が変化して規定撃破数が可視化される場合あり。",
+          "source": "https://1geki.jp/slot/l_kabaneri2/47/",
+          "images": [
+            {
+              "label": "無名CZ突入時の裏ボタン",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou183.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/47/"
+            }
+          ],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "CZ",
+          "name": "撃破数到達の告知",
+          "timing": "無名CZの第3停止後（撃破数表示時）",
+          "action": "PUSHを押す",
+          "result": "専用告知音が発生すれば規定撃破数到達濃厚示唆。",
+          "source": "https://1geki.jp/slot/l_kabaneri2/47/",
+          "images": [
+            {
+              "label": "無名CZの複数撃破・コンボ",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou134.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/47/"
+            }
+          ],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "ボーナス",
+          "name": "聞き逃した逆押しボイス",
+          "timing": "カバネリボーナスのボイス発生後、次ゲームのレバーON前",
+          "action": "サブ液晶タッチまたはPUSH",
+          "result": "設定示唆ボイスを再確認できる。",
+          "source": "https://1geki.jp/slot/l_kabaneri2/0/",
+          "images": [],
+          "type": "確認操作"
+        }
+      ],
+      "controlsNote": ""
     },
     {
       "id": "hokuto2",
@@ -4994,7 +6007,132 @@
             }
           ]
         }
-      ]
+      ],
+      "signals": [
+        {
+          "phase": "AT・ST",
+          "name": "神拳勝舞の相手キャラ",
+          "timing": "神拳勝舞のレバーON時",
+          "appearance": "シン～ジャギ・レイ・トキのキャラ",
+          "level": "期待度アップ／濃厚示唆",
+          "target": "勝利・AT継続",
+          "meaning": "シン＜サウザー＜シュウ＜ラオウ＜ジャギ＜レイ＝トキ。通常神拳勝舞のジャギはトータル88.3%、レイ・トキは勝利濃厚示唆。EXTRA・裏では数値が異なる。",
+          "probability": "ジャギ88.3%（通常）",
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/83/",
+          "tags": [
+            "シン",
+            "ジャギ",
+            "レイ",
+            "トキ",
+            "キャラ"
+          ],
+          "images": [
+            {
+              "label": "シン",
+              "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_ekishou23.png?f=webp",
+              "source": "https://1geki.jp/slot/l_hokuto_tensei2/83/"
+            },
+            {
+              "label": "ジャギ",
+              "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_ekishou27.png?f=webp",
+              "source": "https://1geki.jp/slot/l_hokuto_tensei2/83/"
+            },
+            {
+              "label": "レイ",
+              "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_ekishou28.png?f=webp",
+              "source": "https://1geki.jp/slot/l_hokuto_tensei2/83/"
+            }
+          ]
+        },
+        {
+          "phase": "通常時",
+          "name": "上部中央ランプBの金色点灯",
+          "timing": "通常時100G消化ごとのランプ示唆",
+          "appearance": "筐体上部中央Bが金色点灯",
+          "level": "設定濃厚示唆",
+          "target": "設定6",
+          "meaning": "B箇所の金点灯は設定6濃厚。A箇所の金は条件付きのモード／設定示唆なので場所を区別。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/53/",
+          "tags": [
+            "金",
+            "上部",
+            "ランプ",
+            "設定6"
+          ],
+          "images": [
+            {
+              "label": "筐体ランプ位置（A・B・C）",
+              "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_ekishou87.png?f=webp",
+              "source": "https://1geki.jp/slot/l_hokuto_tensei2/53/"
+            }
+          ]
+        },
+        {
+          "phase": "通常時",
+          "name": "入賞ランプAの金・紫色",
+          "timing": "100G消化ごとのランプ示唆",
+          "appearance": "筐体上部左右Aの金・紫色、点灯・点滅",
+          "level": "設定・状態示唆",
+          "target": "通常B/C以上、否定時に設定",
+          "meaning": "金点灯は通常B以上、金点滅は通常C以上示唆。否定で設定4以上濃厚。紫は同条件で設定6濃厚。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/53/",
+          "tags": [
+            "金",
+            "紫",
+            "点滅",
+            "モード"
+          ],
+          "images": [
+            {
+              "label": "筐体ランプ位置（A・B・C）",
+              "url": "https://images.1geki.jp/machines/slot/l_hokuto_tensei2/l_hokuto_tensei2_ekishou87.png?f=webp",
+              "source": "https://1geki.jp/slot/l_hokuto_tensei2/53/"
+            }
+          ]
+        },
+        {
+          "phase": "前兆",
+          "name": "ラオウのバトル演出",
+          "timing": "天命の刻の連続演出時",
+          "appearance": "ケンシロウではなくラオウのバトル",
+          "level": "期待度アップ",
+          "target": "連続演出成功",
+          "meaning": "ラオウのバトルはケンシロウのバトルよりチャンス。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/47/",
+          "tags": [
+            "ラオウ",
+            "ケンシロウ",
+            "バトル"
+          ],
+          "images": []
+        }
+      ],
+      "controls": [
+        {
+          "phase": "AT・ST",
+          "name": "神拳勝舞PUSHの代わりにMAXBET",
+          "timing": "神拳勝舞でPUSH出現時",
+          "action": "PUSHを押さずMAXBETを押す",
+          "result": "画面が変わらなければ勝利濃厚示唆。",
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/83/",
+          "images": [],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "前兆",
+          "name": "最終ゲームの第3停止ネジり",
+          "timing": "天命の刻の連続演出・最終ゲーム",
+          "action": "第3停止ボタンを長押し",
+          "result": "北斗七星／死兆星が出現した場合はATレベル示唆。",
+          "source": "https://1geki.jp/slot/l_hokuto_tensei2/47/",
+          "images": [],
+          "type": "裏ボタン"
+        }
+      ],
+      "controlsNote": ""
     },
     {
       "id": "lycoreco",
@@ -6127,7 +7265,186 @@
             "source": "https://1geki.jp/slot/l_lycoreco/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
           }
         ]
-      }
+      },
+      "signals": [
+        {
+          "phase": "前兆",
+          "name": "公園ステージ",
+          "timing": "通常時のレア役・規定G数前兆",
+          "appearance": "公園背景へ移行",
+          "level": "期待度アップ",
+          "target": "CZ・ラッシュ期待度",
+          "meaning": "リコリスステージより強い前兆。前兆の結果を別に確認。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_lycoreco/41/",
+          "tags": [
+            "背景",
+            "公園",
+            "ステージ"
+          ],
+          "images": [
+            {
+              "label": "公園ステージ",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou09.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/41/"
+            }
+          ]
+        },
+        {
+          "phase": "前兆",
+          "name": "前兆マップの色と10マス",
+          "timing": "前兆開始・サブ液晶のマップ進行時",
+          "appearance": "マップ色変化、緑3個以上、開始時10マス",
+          "level": "期待度アップ／濃厚示唆",
+          "target": "前兆・幼少期CZ・直撃",
+          "meaning": "色マスが増えるほど期待度アップ。緑3個以上は幼少期CZ期待度大幅アップ、開始時10マスは直撃濃厚示唆。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_lycoreco/41/",
+          "tags": [
+            "サブ液晶",
+            "緑",
+            "マス",
+            "マップ"
+          ],
+          "images": [
+            {
+              "label": "前兆中のマップ",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou10.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/41/"
+            }
+          ]
+        },
+        {
+          "phase": "前兆",
+          "name": "VSリコリス",
+          "timing": "通常時の連続演出発展時",
+          "appearance": "VSリコリスのタイトル",
+          "level": "大チャンス",
+          "target": "連続演出成功",
+          "meaning": "対戦相手別に期待度が異なり、VSリコリスは高期待度。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_lycoreco/41/",
+          "tags": [
+            "VS",
+            "キャラ",
+            "タイトル"
+          ],
+          "images": [
+            {
+              "label": "VSリコリス",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou14.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/41/"
+            }
+          ]
+        },
+        {
+          "phase": "終了時",
+          "name": "CZアイキャッチ千束B／クルミB",
+          "timing": "CZ終了後",
+          "appearance": "人物のアイキャッチのパターン",
+          "level": "期待度アップ／濃厚示唆",
+          "target": "CZ復活・天井短縮",
+          "meaning": "千束Bは復活濃厚、クルミBは天井短縮期待度が高い。ラッシュ終了画面と区別。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_lycoreco/51/",
+          "tags": [
+            "千束",
+            "クルミ",
+            "アイキャッチ",
+            "復活"
+          ],
+          "images": [
+            {
+              "label": "クルミB",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou135.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/51/"
+            },
+            {
+              "label": "千束B",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou137.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/51/"
+            }
+          ]
+        },
+        {
+          "phase": "終了時",
+          "name": "ラッシュ終了画面ロボ太・ハワイ",
+          "timing": "ラッシュ終了時",
+          "appearance": "ロボ太／ハワイの画像",
+          "level": "設定濃厚示唆",
+          "target": "設定4以上／設定6",
+          "meaning": "ロボ太＝4以上、ハワイ＝6濃厚示唆。私服はラッシュ対応キャラとの違いによる条件を確認。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_lycoreco/6/",
+          "tags": [
+            "設定4",
+            "設定6",
+            "ロボ太",
+            "ハワイ",
+            "私服"
+          ],
+          "images": [
+            {
+              "label": "千束私服",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou123.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/6/"
+            },
+            {
+              "label": "ロボ太",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou126.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/6/"
+            },
+            {
+              "label": "ハワイ",
+              "url": "https://images.1geki.jp/machines/slot/l_lycoreco/l_lycoreco_ekishou127.png?f=webp",
+              "source": "https://1geki.jp/slot/l_lycoreco/6/"
+            }
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "phase": "CZ",
+          "name": "リールロック中の隠しPUSH",
+          "timing": "オポジットバトルでリールロック中",
+          "action": "PUSHボタンを長押し",
+          "result": "特殊SE＋バイブで成功告知。発生しないだけで失敗とは判断しない。",
+          "source": "https://1geki.jp/slot/l_lycoreco/10/",
+          "images": [],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "CZ",
+          "name": "トレイセンサーで告知",
+          "timing": "オポジットバトルのリールロック中",
+          "action": "筐体下部のトレイセンサーに手をかざす",
+          "result": "特殊ボイスによる成功告知。",
+          "source": "https://1geki.jp/slot/l_lycoreco/10/",
+          "images": [],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "CZ",
+          "name": "幼少期CZの隠し操作",
+          "timing": "ファーストリコリスでフリーズ発生前",
+          "action": "PUSH押下／トレイセンサーに手をかざす",
+          "result": "PUSH時は特殊SE＋バイブ、センサー時は筐体上部の虹発光で成功告知。",
+          "source": "https://1geki.jp/slot/l_lycoreco/10/",
+          "images": [],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "AT・ST",
+          "name": "ラッシュ前兆中の告知",
+          "timing": "リコリスラッシュの前兆中",
+          "action": "サブ液晶をタッチ／トレイセンサーに手をかざす",
+          "result": "特殊ボイス／筐体上部虹発光で告知。発生なし＝ガセとは限らない。",
+          "source": "https://1geki.jp/slot/l_lycoreco/10/",
+          "images": [],
+          "type": "裏ボタン"
+        }
+      ],
+      "controlsNote": ""
     }
   ]
 }
