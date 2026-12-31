@@ -29,10 +29,24 @@
             "偶数",
             "設定示唆",
             "画像",
-            "メーター"
+            "メーター",
+            "フリスペ！メーター"
           ],
           "source": "https://p-town.dmm.com/machines/5131#anc-title-96391",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "フリスペ！メーター",
+              "meaning": "遊技中にたまる機種固有のメーター。満タンでメールが届く仕組み。",
+              "cue": "メーターが満タンになった後のメール画面。メニューで前回の内容も確認できる。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/5131#anc-title-96391"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "天井・やめ時",
@@ -43,10 +57,24 @@
             "CZ",
             "スルー",
             "朝イチ",
-            "リセット"
+            "リセット",
+            "CZ・スルー"
           ],
           "source": "https://p-town.dmm.com/machines/5131#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "CZ・スルー",
+              "meaning": "CZは当たりへのチャンス区間。スルーはCZが成功せず終わった回数。",
+              "cue": "ゲーム数表示と連続失敗数を別々に確認する。",
+              "references": [
+                {
+                  "label": "用語・条件の詳しい出典を見る",
+                  "url": "https://p-town.dmm.com/machines/5131#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "打ち方",
@@ -58,10 +86,24 @@
             "初打ち",
             "打ち方",
             "リール",
-            "画像"
+            "画像",
+            "白フラッシュ・押し順"
           ],
           "source": "https://p-town.dmm.com/machines/5131#anc-title-96343",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "白フラッシュ・押し順",
+              "meaning": "押し順はリールを止める順番。白フラッシュは光で知らせる演出。",
+              "cue": "通常時の話とAT中などの例外を区別する。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/5131#anc-title-96343"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "ゲーム性",
@@ -70,7 +112,8 @@
           "tags": [
             "初打ち",
             "初心者",
-            "シールド"
+            "シールド",
+            "CZ・AT"
           ],
           "flow": [
             "通常時",
@@ -80,7 +123,20 @@
           ],
           "source": "https://p-town.dmm.com/upload/machines/5131/flow.jpg?t=1798738538",
           "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5131"
+          "articleSource": "https://p-town.dmm.com/machines/5131",
+          "terms": [
+            {
+              "name": "CZ・AT",
+              "meaning": "通常時からCZ（チャンス区間）を経て、AT（押し順ナビでメダルを増やす区間）を目指す。",
+              "cue": "機種の流れを図で確認できる。",
+              "references": [
+                {
+                  "label": "ゲームフローの参考画像（元サイト）",
+                  "url": "https://p-town.dmm.com/upload/machines/5131/flow.jpg?t=1798738538"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -161,7 +217,20 @@
             "ゲーム数"
           ],
           "source": "https://p-town.dmm.com/machines/5101#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "天井",
+              "meaning": "一定のゲーム数・条件に達すると当たりなどの特典がある仕組み。本機はゲーム数天井がない。",
+              "cue": "何ゲーム回しても天井到達による当たりは設定されていない。",
+              "references": [
+                {
+                  "label": "用語・条件の詳しい出典を見る",
+                  "url": "https://p-town.dmm.com/machines/5101#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "設定示唆",
@@ -172,10 +241,24 @@
             "外れ",
             "出目",
             "設定差",
-            "ART"
+            "ART",
+            "純ハズレ"
           ],
           "source": "https://p-town.dmm.com/machines/5101#anc-title-96093",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "純ハズレ",
+              "meaning": "ART中にボーナス成立などを伴わない本当のハズレの出目。",
+              "cue": "リールの停止形や内部ボーナス成立の有無を区別する。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/5101#anc-title-96093"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "設定示唆",
@@ -185,10 +268,24 @@
             "異色",
             "ロリロリ",
             "ビッグ",
-            "ボーナス"
+            "ボーナス",
+            "異色BIG・ロリロリBIG"
           ],
           "source": "https://p-town.dmm.com/machines/5101#anc-title-96091",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "異色BIG・ロリロリBIG",
+              "meaning": "BIGはボーナスの種類。異色BIGとは異なる色のボーナス図柄が揃うもの。ロリロリBIGはそこから昇格することがある演出・ボーナス種別。",
+              "cue": "異色BIG当選・昇格の場面で確認する。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/5101#anc-title-96091"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "ゲーム性",
@@ -198,7 +295,8 @@
             "初打ち",
             "初心者",
             "ART",
-            "ボーナス"
+            "ボーナス",
+            "A＋ART"
           ],
           "flow": [
             "通常時",
@@ -207,7 +305,20 @@
           ],
           "source": "https://p-town.dmm.com/upload/machines/5101/flow.jpg?t=1798738531",
           "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5101"
+          "articleSource": "https://p-town.dmm.com/machines/5101",
+          "terms": [
+            {
+              "name": "A＋ART",
+              "meaning": "ボーナスと、押し順ナビなどで出玉を増やすARTを組み合わせた機種タイプ。",
+              "cue": "通常時・ボーナス・ARTへの移行を図で確認。",
+              "references": [
+                {
+                  "label": "ゲームフローの参考画像（元サイト）",
+                  "url": "https://p-town.dmm.com/upload/machines/5101/flow.jpg?t=1798738531"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -250,7 +361,20 @@
             "画像"
           ],
           "source": "https://p-town.dmm.com/machines/5109#anc-title-96085",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "サブ液晶",
+              "meaning": "主画面とは別の補助画面。キャラクターの表示が状態や設定の示唆を含む場合がある。",
+              "cue": "サブ液晶に表示される人物と連続回数を確認。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/5109#anc-title-96085"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "設定示唆",
@@ -262,10 +386,24 @@
             "タイトル",
             "森羅万象",
             "幻体",
-            "画面"
+            "画面",
+            "エピソード・直撃"
           ],
           "source": "https://p-town.dmm.com/machines/5109#anc-title-95862",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "エピソード・直撃",
+              "meaning": "エピソードはボーナスに関連したストーリー演出。直撃は通常のチャンス区間を経ず当選すること。",
+              "cue": "エピソード開始時のタイトル・番号に注目する。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/5109#anc-title-95862"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "天井・やめ時",
@@ -277,10 +415,24 @@
             "リセット",
             "朝イチ",
             "スルー",
-            "ゲーム数"
+            "ゲーム数",
+            "CZ間・CZスルー"
           ],
           "source": "https://p-town.dmm.com/machines/5109#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "CZ間・CZスルー",
+              "meaning": "CZ間は前のCZからのゲーム数。スルーはCZに失敗した回数。",
+              "cue": "液晶のCZ間カウンターと、通常時ゲーム数を区別する。",
+              "references": [
+                {
+                  "label": "用語・条件の詳しい出典を見る",
+                  "url": "https://p-town.dmm.com/machines/5109#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "ゲーム性",
@@ -290,7 +442,8 @@
             "初心者",
             "初打ち",
             "ボーナス",
-            "CZ"
+            "CZ",
+            "ゼーガシステム"
           ],
           "flow": [
             "通常時",
@@ -300,7 +453,20 @@
           ],
           "source": "https://p-town.dmm.com/upload/machines/5109/flow.jpg?t=1798738533",
           "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5109"
+          "articleSource": "https://p-town.dmm.com/machines/5109",
+          "terms": [
+            {
+              "name": "ゼーガシステム",
+              "meaning": "ボーナス終了後に移る機種固有の区間で、次のボーナスにつながる抽選が行われる。",
+              "cue": "ボーナスが終わった後の流れ・画面名を確認する。",
+              "references": [
+                {
+                  "label": "ゲームフローの参考画像（元サイト）",
+                  "url": "https://p-town.dmm.com/upload/machines/5109/flow.jpg?t=1798738533"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -412,7 +578,20 @@
             "画像"
           ],
           "source": "https://p-town.dmm.com/machines/5095#anc-title-94865",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "エンタライオン",
+              "meaning": "メーカーに関連するキャラクターで、特定の演出に現れる。カットインは画面にキャラが割り込んで表示される演出。",
+              "cue": "盟勇クエストの討伐パート3G目のカットインを確認。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/5095#anc-title-94865"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "設定示唆",
@@ -425,7 +604,20 @@
             "設定差"
           ],
           "source": "https://p-town.dmm.com/machines/5095#anc-title-94693",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "ブレイクゾーン",
+              "meaning": "本機のCZの一種。通常時に入り、ATへのチャンスになる。",
+              "cue": "CZの種類ごとの当選確率は解析表で確認できる。",
+              "references": [
+                {
+                  "label": "用語・条件の詳しい出典を見る",
+                  "url": "https://p-town.dmm.com/machines/5095#anc-title-94693"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "ゲーム性",
@@ -435,7 +627,8 @@
             "初打ち",
             "初心者",
             "CZ",
-            "盟勇"
+            "盟勇",
+            "サンブレイクラッシュ"
           ],
           "flow": [
             "通常時",
@@ -445,7 +638,20 @@
           ],
           "source": "https://p-town.dmm.com/upload/machines/5095/flow.jpg?t=1798738540",
           "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5095"
+          "articleSource": "https://p-town.dmm.com/machines/5095",
+          "terms": [
+            {
+              "name": "サンブレイクラッシュ",
+              "meaning": "本機のAT名称。モンスター討伐演出などで進行する。",
+              "cue": "通常時からCZ、ATへの流れを図で確認する。",
+              "references": [
+                {
+                  "label": "ゲームフローの参考画像（元サイト）",
+                  "url": "https://p-town.dmm.com/upload/machines/5095/flow.jpg?t=1798738540"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "演出・モード",
@@ -457,11 +663,25 @@
             "アイキャッチ",
             "トロフィー",
             "画像",
-            "画面"
+            "画面",
+            "AT終了画面・アイキャッチ"
           ],
           "kind": "link",
           "source": "https://p-town.dmm.com/machines/5095#anc-title-94173",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "AT終了画面・アイキャッチ",
+              "meaning": "AT終了時に表示される画面や、場面が切り替わる際の短い画像演出。",
+              "cue": "表示されたキャラや絵柄・タイミングを記録し、出典のパターンと照合。",
+              "references": [
+                {
+                  "label": "用語・条件の詳しい出典を見る",
+                  "url": "https://p-town.dmm.com/machines/5095#anc-title-94173"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "天井・やめ時",
@@ -472,10 +692,24 @@
             "ゲーム数",
             "朝イチ",
             "リセット",
-            "狙い目"
+            "狙い目",
+            "AT間・CZ間・CZスルー"
           ],
           "source": "https://p-town.dmm.com/machines/5095#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "AT間・CZ間・CZスルー",
+              "meaning": "AT間は前回ATから、CZ間は前回CZからのゲーム数。スルーはCZの連続失敗。",
+              "cue": "機種によって別の上限が設定される。",
+              "references": [
+                {
+                  "label": "用語・条件の詳しい出典を見る",
+                  "url": "https://p-town.dmm.com/machines/5095#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -543,10 +777,24 @@
             "BIG",
             "リセット",
             "朝イチ",
-            "スルー"
+            "スルー",
+            "REG・BIG"
           ],
           "source": "https://p-town.dmm.com/machines/5065#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "REG・BIG",
+              "meaning": "ボーナス種別。REGはレギュラーボーナス、BIGはビッグボーナスの略。",
+              "cue": "前回ボーナスの種類によって天井条件が異なるため、履歴で確認。",
+              "references": [
+                {
+                  "label": "用語・条件の詳しい出典を見る",
+                  "url": "https://p-town.dmm.com/machines/5065#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "設定示唆",
@@ -556,10 +804,24 @@
             "引き戻し",
             "ユメカノ",
             "モード",
-            "設定差"
+            "設定差",
+            "ユメカノモード・引き戻し"
           ],
           "source": "https://p-town.dmm.com/machines/5065#anc-title-94101",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "ユメカノモード・引き戻し",
+              "meaning": "モードは内部で管理される抽選状態。引き戻しは当たり終了後に再び当選すること。",
+              "cue": "引き戻し区間の種類を確認する。モードが不明なら断定しない。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/5065#anc-title-94101"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "打ち方",
@@ -571,10 +833,24 @@
             "打ち方",
             "小役",
             "初心者",
-            "画像"
+            "画像",
+            "リール・ナビ"
           ],
           "source": "https://p-town.dmm.com/machines/5065#anc-title-93487",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "リール・ナビ",
+              "meaning": "リールは回転する図柄の列。ナビは押し順や狙う図柄を知らせる表示。",
+              "cue": "実際のリール停止形と押し順を出典画像で確認できる。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/5065#anc-title-93487"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "ゲーム性",
@@ -584,7 +860,8 @@
             "CZ",
             "初心者",
             "初打ち",
-            "1G"
+            "1G",
+            "1Gレンチャンス"
           ],
           "flow": [
             "通常時",
@@ -594,7 +871,20 @@
           ],
           "source": "https://p-town.dmm.com/upload/machines/5065/flow.jpg?t=1798738543",
           "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5065"
+          "articleSource": "https://p-town.dmm.com/machines/5065",
+          "terms": [
+            {
+              "name": "1Gレンチャンス",
+              "meaning": "ボーナス後の連チャンにつながる機種固有の要素。",
+              "cue": "ボーナス終了後のゲームフローで位置を確認。",
+              "references": [
+                {
+                  "label": "ゲームフローの参考画像（元サイト）",
+                  "url": "https://p-town.dmm.com/upload/machines/5065/flow.jpg?t=1798738543"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -689,7 +979,20 @@
           ],
           "source": "https://p-town.dmm.com/upload/machines/5053/flow.jpg?t=1798738545",
           "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/5053"
+          "articleSource": "https://p-town.dmm.com/machines/5053",
+          "terms": [
+            {
+              "name": "幻想リプレイ",
+              "meaning": "本機特有のリプレイ。成立後の一定ゲーム中に小役の扱いが変化する仕組み。",
+              "cue": "発生後の変換状態と通常の抽選を区別する。",
+              "references": [
+                {
+                  "label": "ゲームフローの参考画像（元サイト）",
+                  "url": "https://p-town.dmm.com/upload/machines/5053/flow.jpg?t=1798738545"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "演出・モード",
@@ -703,11 +1006,25 @@
             "アイキャッチ",
             "画像",
             "画面",
-            "色"
+            "色",
+            "藤丸コイン・終了画面"
           ],
           "kind": "link",
           "source": "https://p-town.dmm.com/machines/5053#anc-title-92567",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "藤丸コイン・終了画面",
+              "meaning": "藤丸コインは機種内の示唆要素の一つ。AT終了画面はATが終わったときに表示される絵。",
+              "cue": "コインと終了画面は別の示唆なので、実際の画像と表示場面を照合。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/5053#anc-title-92567"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "天井・やめ時",
@@ -720,11 +1037,25 @@
             "疑似",
             "実ゲーム",
             "やめ時",
-            "狙い目"
+            "狙い目",
+            "表示ゲーム数・実ゲーム数"
           ],
           "kind": "link",
           "source": "https://p-town.dmm.com/machines/5053#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "表示ゲーム数・実ゲーム数",
+              "meaning": "表示ゲーム数は内部の加算を含む表示。実ゲーム数は実際の消化を示す別カウンター。",
+              "cue": "本機は右下と左上の数値を区別して確認する。",
+              "references": [
+                {
+                  "label": "用語・条件の詳しい出典を見る",
+                  "url": "https://p-town.dmm.com/machines/5053#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "演出・モード",
@@ -737,7 +1068,20 @@
             "画像"
           ],
           "source": "https://p-town.dmm.com/machines/5053#anc-title-92845",
-          "kind": "link"
+          "kind": "link",
+          "terms": [
+            {
+              "name": "アイキャッチ",
+              "meaning": "場面が切り替わる際などに短時間表示される画像演出。",
+              "cue": "画像の種類だけでなく発生したタイミングも出典で照合する。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/5053#anc-title-92845"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -825,7 +1169,8 @@
             "キリン",
             "虹",
             "設定示唆",
-            "画像"
+            "画像",
+            "サミートロフィー"
           ],
           "swatches": [
             [
@@ -855,7 +1200,20 @@
             ]
           ],
           "source": "https://p-town.dmm.com/machines/4930#anc-title-89025",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "サミートロフィー",
+              "meaning": "終了画面などに表示されるトロフィー型の示唆演出。色によって設定に関する意味が異なる。",
+              "cue": "ST終了後の画面にトロフィーが出現する。赤文字など別の演出とは区別。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/4930#anc-title-89025"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "設定示唆",
@@ -868,10 +1226,28 @@
             "周期",
             "CZ失敗",
             "駿城",
-            "ポイント"
+            "ポイント",
+            "黒煙りポイント（穢れ）"
           ],
           "source": "https://p-town.dmm.com/machines/4930#anc-title-94712",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "黒煙りポイント（穢れ）",
+              "meaning": "不利な抽選結果などを契機に内部で蓄積されるポイント。50ptに達した後の初当たりで解放され、景之ST以上の契機になる。",
+              "cue": "CZ失敗・駿城ボーナス終了・ST終了時などに告知。画面下から黒い煙が現れ、右下へ吸い込まれた後の光り方で蓄積の示唆を確認する。",
+              "references": [
+                {
+                  "label": "黒煙りの見た目・獲得と蓄積の実画像",
+                  "url": "https://p-town.dmm.com/machines/4930#anc-title-89008"
+                },
+                {
+                  "label": "黒煙りの蓄積示唆・演出例",
+                  "url": "https://p-town.dmm.com/machines/4930#anc-title-89433"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "ゲーム性",
@@ -882,7 +1258,8 @@
             "初心者",
             "通常時",
             "ST",
-            "チャンス目"
+            "チャンス目",
+            "チャンス目・ST"
           ],
           "flow": [
             "通常時",
@@ -892,7 +1269,20 @@
           ],
           "source": "https://p-town.dmm.com/upload/machines/4930/flow.jpg?t=1798738529",
           "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/4930"
+          "articleSource": "https://p-town.dmm.com/machines/4930",
+          "terms": [
+            {
+              "name": "チャンス目・ST",
+              "meaning": "チャンス目は特定のリール停止形。STはボーナスの連続当選を目指す機種内の区間。",
+              "cue": "チャンス目からCZ・ボーナス・STへ進む流れを確認する。",
+              "references": [
+                {
+                  "label": "ゲームフローの参考画像（元サイト）",
+                  "url": "https://p-town.dmm.com/upload/machines/4930/flow.jpg?t=1798738529"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "設定示唆",
@@ -905,9 +1295,23 @@
             "画面",
             "甲鉄城メンバー",
             "鉄下駄",
-            "設定"
+            "設定",
+            "ST終了画面"
           ],
-          "source": "https://p-town.dmm.com/machines/4930#anc-title-89029"
+          "source": "https://p-town.dmm.com/machines/4930#anc-title-89029",
+          "terms": [
+            {
+              "name": "ST終了画面",
+              "meaning": "STが終わる際に表示される画像。人物や場面によって設定の示唆がある。",
+              "cue": "出典には鉄下駄・甲鉄城メンバー・水着の画面例がある。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/4930#anc-title-89029"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "設定示唆",
@@ -920,10 +1324,24 @@
             "中吉",
             "大吉",
             "アイテム",
-            "画像"
+            "画像",
+            "おみくじ（アイテムくじ）"
           ],
           "source": "https://p-town.dmm.com/machines/4930#anc-title-89034",
-          "kind": "link"
+          "kind": "link",
+          "terms": [
+            {
+              "name": "おみくじ（アイテムくじ）",
+              "meaning": "通常時にサブ液晶で見られる機種固有のくじ演出。設定示唆とポイント示唆のくじが別にある。",
+              "cue": "アイテムくじの表示された絵や結果を参考画像と見比べる。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/4930#anc-title-89034"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "天井・やめ時",
@@ -934,10 +1352,24 @@
             "ゲーム数",
             "朝イチ",
             "リセット",
-            "狙い目"
+            "狙い目",
+            "周期・ゲーム数天井"
           ],
           "source": "https://p-town.dmm.com/machines/4930#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "周期・ゲーム数天井",
+              "meaning": "周期は機種内の一定条件ごとに行われる抽選単位。ゲーム数天井と周期天井は別々の条件。",
+              "cue": "現在のゲーム数と周期、前回ST終了時の状態を区別して確認する。",
+              "references": [
+                {
+                  "label": "用語・条件の詳しい出典を見る",
+                  "url": "https://p-town.dmm.com/machines/4930#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
@@ -1018,7 +1450,8 @@
             "初心者",
             "勝舞魂",
             "神拳勝舞",
-            "AT"
+            "AT",
+            "あべし・闘神演舞"
           ],
           "flow": [
             "通常時",
@@ -1028,7 +1461,20 @@
           ],
           "source": "https://p-town.dmm.com/upload/machines/4909/flow.jpg?t=1798738536",
           "sourceType": "image",
-          "articleSource": "https://p-town.dmm.com/machines/4909"
+          "articleSource": "https://p-town.dmm.com/machines/4909",
+          "terms": [
+            {
+              "name": "あべし・闘神演舞",
+              "meaning": "あべしは通常時に積算される機種独自のカウンター。闘神演舞はATの名称。",
+              "cue": "液晶のあべし数はデータカウンターの実ゲーム数と異なる。",
+              "references": [
+                {
+                  "label": "ゲームフローの参考画像（元サイト）",
+                  "url": "https://p-town.dmm.com/upload/machines/4909/flow.jpg?t=1798738536"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "演出・モード",
@@ -1043,11 +1489,25 @@
             "宝玉",
             "点滅",
             "前兆",
-            "画面"
+            "画面",
+            "筐体ランプ・宝玉"
           ],
           "kind": "link",
           "source": "https://p-town.dmm.com/machines/4909#anc-title-87538",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "筐体ランプ・宝玉",
+              "meaning": "筐体は遊技機本体。ランプや画面の宝玉の発光・点滅は状態の示唆を含む場合がある。",
+              "cue": "発光した場所とタイミングを画像付き記事で照合する。",
+              "references": [
+                {
+                  "label": "参照画像の掲載箇所を見る",
+                  "url": "https://p-town.dmm.com/machines/4909#anc-title-87538"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "設定示唆",
@@ -1060,11 +1520,25 @@
             "トロフィー",
             "設定",
             "示唆",
-            "画像"
+            "画像",
+            "サミートロフィー"
           ],
           "kind": "link",
           "source": "https://p-town.dmm.com/machines/4909#anc-title-88147",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "サミートロフィー",
+              "meaning": "トロフィー型の設定示唆表示。色によって意味が変わる場合がある。",
+              "cue": "終了時などの表示を機種別の出典で確認する。",
+              "references": [
+                {
+                  "label": "用語・条件の詳しい出典を見る",
+                  "url": "https://p-town.dmm.com/machines/4909#anc-title-88147"
+                }
+              ]
+            }
+          ]
         },
         {
           "cat": "天井・やめ時",
@@ -1075,10 +1549,24 @@
             "ゲーム数",
             "朝イチ",
             "リセット",
-            "狙い目"
+            "狙い目",
+            "あべし天井"
           ],
           "source": "https://p-town.dmm.com/machines/4909#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6",
-          "sourceType": "section"
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "あべし天井",
+              "meaning": "あべしカウンターが規定数に達した際の天井。単純な実ゲーム数天井とは違う。",
+              "cue": "液晶表示を確認し、設定変更後の条件と区別する。",
+              "references": [
+                {
+                  "label": "用語・条件の詳しい出典を見る",
+                  "url": "https://p-town.dmm.com/machines/4909#anc-title-ceiling-%E5%A4%A9%E4%BA%95%E7%AA%81%E5%85%A5%E6%9D%A1%E4%BB%B6"
+                }
+              ]
+            }
+          ]
         }
       ],
       "sections": {
