@@ -394,7 +394,142 @@
             "meaning": "中リールに青7またはBARのサンド目。"
           }
         ]
-      }
+      },
+      "glossary": [
+        {
+          "name": "ココロトープ",
+          "aliases": [],
+          "meaning": "通常時の規定ゲーム数に関係する前兆区間。CZの期待度を演出で示す。",
+          "cue": "液晶の前兆ステージ名・昇格演出。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "変身チャレンジ",
+          "aliases": [],
+          "meaning": "レア役などから突入するチャレンジ。1回成功でCZ、2回成功でATのルートがある。",
+          "cue": "液晶のチャレンジ・ジャッジ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E5%A4%89%E8%BA%AB%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+            }
+          ]
+        },
+        {
+          "name": "クラック警戒モード",
+          "aliases": [],
+          "meaning": "通常時に突入するATへのチャンスゾーン。",
+          "cue": "CZ名、液晶の成否。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_bluereflection/61/"
+            }
+          ]
+        },
+        {
+          "name": "リフレクションチャージ",
+          "aliases": [],
+          "meaning": "CZ失敗後などに移行する獲得区間。白フラッシュ時は通常時と押し順が異なる。",
+          "cue": "白く光るリール枠と、終了後のメッセージ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_bluereflection/63/"
+            }
+          ]
+        },
+        {
+          "name": "フリスペ！メーター",
+          "aliases": [
+            "フリスペ",
+            "フリスペ！",
+            "フリスペ！メッセージ"
+          ],
+          "meaning": "リプレイで蓄積し、一定量で未読メッセージを獲得するメーター。",
+          "cue": "リール右側、メニュー内の履歴を確認。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_bluereflection/49/"
+            }
+          ]
+        },
+        {
+          "name": "インファイトバトル",
+          "aliases": [],
+          "meaning": "AT中のバトル。敵のシールド破壊や勝利によってゲームが進む。",
+          "cue": "バトルの敵・シールドや勝敗を確認。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_bluereflection/81/"
+            }
+          ]
+        },
+        {
+          "name": "帝",
+          "aliases": [
+            "帝上乗せ",
+            "帝獲得"
+          ],
+          "meaning": "AT中に獲得する機種固有の要素。3個に達すると上位CZへのルートに関係する。",
+          "cue": "AT中の帝獲得数。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_bluereflection/81/"
+            }
+          ]
+        },
+        {
+          "name": "ラスボス撃破チャレンジ",
+          "aliases": [
+            "ラスボス撃破"
+          ],
+          "meaning": "上位CZ。2回成功で上位ATに進むルート。",
+          "cue": "撃破ジャッジ、指定図柄のカットイン。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_bluereflection/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "ハルルナスタンプ",
+          "aliases": [
+            "スタンプ"
+          ],
+          "meaning": "AT終了画面に現れる設定示唆のスタンプ。種類により意味が異なる。",
+          "cue": "終了画面の左下、文字と絵。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_bluereflection/6/"
+            }
+          ]
+        },
+        {
+          "name": "白フラッシュ",
+          "aliases": [
+            "リール枠白フラッシュ"
+          ],
+          "meaning": "AT・リフレクションチャージでリール枠が白く光る演出。通常時の左押しとは異なる例外がある。",
+          "cue": "リールの外枠。白発光時の具体的な押し順は打ち方で確認。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_bluereflection/2/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "twin2",
@@ -741,7 +876,140 @@
             "meaning": "ボーナス成立を示す停止形の一例。"
           }
         ]
-      }
+      },
+      "glossary": [
+        {
+          "name": "エンジェルチャンス",
+          "aliases": [],
+          "meaning": "ボーナス終了後のARTストック抽選区間。エンジェルチャレンジ移行を目指す。",
+          "cue": "黒服演出やリール停止形。順押し白7狙い。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B9"
+            }
+          ]
+        },
+        {
+          "name": "エンジェルチャレンジ",
+          "aliases": [],
+          "meaning": "ARTへの移行準備状態。押し順によってART突入を目指す。",
+          "cue": "押し順ナビとリプレイ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+            }
+          ]
+        },
+        {
+          "name": "エンジェルタイム",
+          "aliases": [],
+          "meaning": "1セット33GのART。ボーナスとセット継続を目指す。",
+          "cue": "液晶の残りG数、モード別演出、ナビ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "ロリロリBIG",
+          "aliases": [],
+          "meaning": "一部の異色BIGで突入するARTストック抽選に特徴があるボーナス。",
+          "cue": "突入タイトル画面や消化中の背景。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_twinangel2/69/"
+            }
+          ]
+        },
+        {
+          "name": "同色BIG",
+          "aliases": [
+            "同色BB"
+          ],
+          "meaning": "同じ色の7図柄が揃って始まるビッグボーナス。",
+          "cue": "入賞図柄を確認。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%83%93%E3%83%83%E3%82%B0%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9%EF%BC%BB%E5%90%8C%E8%89%B2BB%EF%BC%BD"
+            }
+          ]
+        },
+        {
+          "name": "異色BIG",
+          "aliases": [
+            "異色BB"
+          ],
+          "meaning": "異なる色の7図柄が組み合わさるビッグボーナス。",
+          "cue": "入賞図柄とボーナス告知。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%83%93%E3%83%83%E3%82%B0%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9%EF%BC%BB%E7%95%B0%E8%89%B2BB%EF%BC%BD"
+            }
+          ]
+        },
+        {
+          "name": "RT状態",
+          "aliases": [
+            "RT",
+            "RT状態"
+          ],
+          "meaning": "リプレイ確率などが変化する内部状態。ART準備や消化中に関係する。",
+          "cue": "押し順ナビ・移行演出を確認。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_twinangel2/2/"
+            }
+          ]
+        },
+        {
+          "name": "ジャッジバトル",
+          "aliases": [],
+          "meaning": "ART中にボーナスの当否などを告知する判定演出。",
+          "cue": "バトル勝敗や液晶表示。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "BREAKモード",
+          "aliases": [
+            "ツイン2モード"
+          ],
+          "meaning": "演出カスタムの種類。モードによってART中の表示や演出の進み方が異なる。",
+          "cue": "メニューとART中の液晶。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_twinangel2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "2連カバン",
+          "aliases": [
+            "カバン狙い"
+          ],
+          "meaning": "左リールに隣接するカバン図柄。MB中などの目押し手順で使う。",
+          "cue": "左リールの図柄位置を打ち方の画像と照合。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_twinangel2/2/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "zega",
@@ -1144,7 +1412,117 @@
             "meaning": "右ENTANGLE図柄停止・小役外れの例。"
           }
         ]
-      }
+      },
+      "glossary": [
+        {
+          "name": "シズノ覚醒ゾーン",
+          "aliases": [
+            "シズノ覚醒"
+          ],
+          "meaning": "通常時に入るレベルアップ型CZ。突破した報酬レベルで次のボーナスなどが変わる。",
+          "cue": "CZの報酬レベル、成否ジャッジ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "リザレクションボーナス",
+          "aliases": [],
+          "meaning": "シズノ覚醒ゾーン突破などから獲得するボーナス。消化後はゼーガシステムへ。",
+          "cue": "ボーナスタイトル、終了後の移行先。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "ゼーガシステム",
+          "aliases": [
+            "ZS",
+            "ゼーガシステムレベル"
+          ],
+          "meaning": "ボーナス終了後に入る連チャンのためのボーナス高確率区間。内部レベルや継続状態が関係する。",
+          "cue": "サブ液晶の色・人物、継続の判定。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_zegapain3/81/"
+            }
+          ]
+        },
+        {
+          "name": "ゼーガバースト",
+          "aliases": [
+            "ゼーガバースト是我"
+          ],
+          "meaning": "ゲーム数管理タイプのAT。次のボーナスや上乗せを目指す。",
+          "cue": "AT画面、残りG数、バトルゲージ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "セブンインパクト",
+          "aliases": [
+            "セブンインパクト是我"
+          ],
+          "meaning": "ボーナスやATの流れの中で出現する特化要素。是我版は上位の契機に関係する。",
+          "cue": "突入タイトルと液晶告知。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "ハル決戦",
+          "aliases": [],
+          "meaning": "勝利でゼーガシステム輪廻に進む上位CZ。",
+          "cue": "ハル決戦のバトル結果。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_zegapain3/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "カノウ・トオル",
+          "aliases": [],
+          "meaning": "サブ液晶のキャラ表示に登場し、設定2以上濃厚とされる示唆の一つ。",
+          "cue": "ゲーム数末尾50のサブ液晶。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_zegapain3/49/"
+            }
+          ]
+        },
+        {
+          "name": "ゼーガ目",
+          "aliases": [
+            "ENTANGLE",
+            "エンタングル図柄"
+          ],
+          "meaning": "右リールに専用図柄が止まり、小役を否定する停止形の例。",
+          "cue": "リールの停止形を画像と照合。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_zegapain3/2/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "monster-sun",
@@ -1551,7 +1929,145 @@
             "meaning": "キュリア図柄が一直線。"
           }
         ]
-      }
+      },
+      "glossary": [
+        {
+          "name": "アイルー福引",
+          "aliases": [],
+          "meaning": "通常時からAT当選を目指すCZのひとつ。",
+          "cue": "福引結果の液晶。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%A2%E3%82%A4%E3%83%AB%E3%83%BC%E7%A6%8F%E5%BC%95"
+            }
+          ]
+        },
+        {
+          "name": "QUESTアイコン",
+          "aliases": [
+            "クエストアイコン",
+            "QUEST",
+            "モンスターアイコン"
+          ],
+          "meaning": "ブレイクゾーンなどで獲得するアイコン。クエストなどへの発展に関係する。",
+          "cue": "液晶に表示されたアイコンの種類。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_mh_sun/47/"
+            }
+          ]
+        },
+        {
+          "name": "ブレイクゾーン",
+          "aliases": [],
+          "meaning": "通常時に突入するCZのひとつ。クエスト発展などからATを目指す。",
+          "cue": "アイコンやCZ中の演出。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_mh_sun/47/"
+            }
+          ]
+        },
+        {
+          "name": "サンブレイクラッシュ",
+          "aliases": [],
+          "meaning": "ゲーム数管理型AT。クエストでゲーム数上乗せを目指す。",
+          "cue": "残りG数、クエスト発展。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "盟勇クエスト",
+          "aliases": [
+            "盟勇",
+            "討伐パート"
+          ],
+          "meaning": "AT中の連続狩猟ゾーン。モンスターを討伐して上乗せ報酬などを獲得する。",
+          "cue": "参戦キャラ、モンスターマス、討伐ジャッジ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_mh_sun/83/"
+            }
+          ]
+        },
+        {
+          "name": "キュリア",
+          "aliases": [
+            "キュリア揃い",
+            "キュリア図柄"
+          ],
+          "meaning": "本機固有の図柄で、一直線に停止する揃いがある。",
+          "cue": "リールのキュリア図柄を停止形画像と照合。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_mh_sun/2/"
+            }
+          ]
+        },
+        {
+          "name": "剥ぎ取りラッシュ",
+          "aliases": [
+            "剥ぎ取り"
+          ],
+          "meaning": "モンスター討伐時などに移行する上乗せ特化ゾーン。",
+          "cue": "討伐報酬・ゾーン突入告知。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_mh_sun/83/"
+            }
+          ]
+        },
+        {
+          "name": "エンタトロフィー",
+          "aliases": [],
+          "meaning": "AT終了画面に表示されることがある設定示唆演出。色によって意味が異なる。",
+          "cue": "AT終了画面のトロフィー。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_mh_sun/6/"
+            }
+          ]
+        },
+        {
+          "name": "勇気の証明",
+          "aliases": [
+            "滅浄の裁き"
+          ],
+          "meaning": "通常AT終了時などに出現することがある上位CZ。",
+          "cue": "終了後のタイトル表示。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "サンブレイクラッシュG",
+          "aliases": [
+            "上位AT"
+          ],
+          "meaning": "サンブレイクラッシュの上位AT。",
+          "cue": "専用タイトル・通常ATとの差。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_mh_sun/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "kanokari",
@@ -1933,7 +2449,135 @@
             "meaning": "1枚役取得時の停止例。"
           }
         ]
-      }
+      },
+      "glossary": [
+        {
+          "name": "レンカノチャレンジ",
+          "aliases": [
+            "レンカノ"
+          ],
+          "meaning": "通常時に入るCZのひとつ。成功でボーナスを目指す。",
+          "cue": "液晶のチャレンジ名・成否。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "妄想DTチャレンジ",
+          "aliases": [
+            "妄想DT",
+            "デートチャレンジ"
+          ],
+          "meaning": "通常時に入る別のCZ。",
+          "cue": "液晶のCZタイトルとジャッジ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "小役変換",
+          "aliases": [
+            "変換状態",
+            "恋変換"
+          ],
+          "meaning": "通常の成立役の扱いが専用状態で変わる仕組み。",
+          "cue": "小役変換中の液晶やリール。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "1Gレンチャンス",
+          "aliases": [
+            "1G連"
+          ],
+          "meaning": "ボーナス後に次のボーナスへつながる抽選区間。",
+          "cue": "1G連の告知、ボーナスの再当選。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kanokari/81/"
+            }
+          ]
+        },
+        {
+          "name": "ななかりドリーム",
+          "aliases": [
+            "S級ななかりドリーム"
+          ],
+          "meaning": "金7揃いなどから入る上乗せ特化ゾーン。",
+          "cue": "カットイン、7図柄・上乗せ表示。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kanokari/2/"
+            }
+          ]
+        },
+        {
+          "name": "ユメカノモード",
+          "aliases": [
+            "ユメカノ"
+          ],
+          "meaning": "ボーナス終了後の引き戻しに関係する状態。",
+          "cue": "液晶上部やゲーム数の紫色発光。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kanokari/53/"
+            }
+          ]
+        },
+        {
+          "name": "ガチ恋ループ",
+          "aliases": [],
+          "meaning": "ボーナスと1G連・引き戻しを組み合わせた連続ボーナスの仕組み。",
+          "cue": "ボーナス終了後の遷移先を確認。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kanokari/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "REG",
+          "aliases": [
+            "レギュラー"
+          ],
+          "meaning": "ボーナス種別のひとつ。前回REGかBIGかでゲーム数天井条件が異なる。",
+          "cue": "前回ボーナス名・履歴。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kanokari/3/"
+            }
+          ]
+        },
+        {
+          "name": "BIG",
+          "aliases": [
+            "ビッグ"
+          ],
+          "meaning": "ボーナス種別のひとつ。REGと区別してボーナス履歴を確認。",
+          "cue": "ボーナスのタイトル・履歴。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kanokari/3/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "index2",
@@ -2345,7 +2989,157 @@
             "meaning": "リプレイ・ベル・スイカなどのテンパイ外れ。"
           }
         ]
-      }
+      },
+      "glossary": [
+        {
+          "name": "幻想変換状態",
+          "aliases": [
+            "幻想変換"
+          ],
+          "meaning": "幻想リプレイ成立後に小役をレア役相当に変換する状態。",
+          "cue": "幻想リプレイの停止と変換中の表示。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_toaru_index2/45/"
+            }
+          ]
+        },
+        {
+          "name": "とある数値の加算行為",
+          "aliases": [
+            "加算ゾーン",
+            "プラスアクション"
+          ],
+          "meaning": "右下の液晶ゲーム数を加算するゾーン。",
+          "cue": "右下の液晶G数の増加。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_toaru_index2/3/"
+            }
+          ]
+        },
+        {
+          "name": "超電磁砲チャンス",
+          "aliases": [
+            "超電磁砲",
+            "レールガンチャンス",
+            "レールガン"
+          ],
+          "meaning": "通常時からATを目指すCZの一つ。",
+          "cue": "CZタイトル、成否演出。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "一方通行チャンス",
+          "aliases": [
+            "アクセラレータチャンス"
+          ],
+          "meaning": "通常時のもう一つのCZ。",
+          "cue": "CZタイトルやジャッジ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "幻想殺しラッシュ",
+          "aliases": [
+            "幻想殺し",
+            "イマジンブレイカーラッシュ"
+          ],
+          "meaning": "ゲーム数管理型AT。特化ゾーンへつながるバトルを目指す。",
+          "cue": "残りG数、バトル発展。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "神の力バトル・神の右席バトル",
+          "aliases": [
+            "神の力",
+            "ガブリエルバトル",
+            "神の右席バトル",
+            "神の右席"
+          ],
+          "meaning": "AT中に発生するバトル。勝利から報酬決定パートへ進む。",
+          "cue": "バトルタイトルと勝敗。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "とある運命の上乗遊技",
+          "aliases": [
+            "チャージゲーム"
+          ],
+          "meaning": "バトル成功後などに移行する報酬決定パート。",
+          "cue": "報酬ランク、獲得したゾーン。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "自動書記",
+          "aliases": [
+            "ヨハネのペン"
+          ],
+          "meaning": "本機のゲーム数上乗せ特化ゾーンの一つ。",
+          "cue": "ゾーン突入名と上乗せ表示。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "フィアンマバトル",
+          "aliases": [
+            "フィアンマ"
+          ],
+          "meaning": "AT引き戻しのチャンスゾーン。",
+          "cue": "AT終了後の専用バトル表示。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_toaru_index2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "藤丸コイン",
+          "aliases": [
+            "デンジャー柄",
+            "DANGER柄"
+          ],
+          "meaning": "AT終了時に現れる場合があるコイン型の設定示唆。色や柄で意味が異なる。",
+          "cue": "終了画面のコイン。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_toaru_index2/0/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "kabaneri",
@@ -2855,7 +3649,187 @@
             "meaning": "左の無名と右の生駒図柄の複合。"
           }
         ]
-      }
+      },
+      "glossary": [
+        {
+          "name": "無名CZ",
+          "aliases": [],
+          "meaning": "通常時のチャンスゾーンの一つ。撃破数・コンボなどで成功を目指す。",
+          "cue": "CZタイトル、撃破数・コンボ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E7%84%A1%E5%90%8DCZ"
+            }
+          ]
+        },
+        {
+          "name": "生駒CZ",
+          "aliases": [],
+          "meaning": "通常時のチャンスゾーンの一つ。",
+          "cue": "CZタイトル、ジャッジ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E7%94%9F%E9%A7%92CZ"
+            }
+          ]
+        },
+        {
+          "name": "銅藍CZ",
+          "aliases": [
+            "銅藍"
+          ],
+          "meaning": "無名CZ・生駒CZの同時当選などから入る上位CZ。",
+          "cue": "CZタイトル・チャンス目。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E9%8A%85%E8%97%8D"
+            }
+          ]
+        },
+        {
+          "name": "海門前兆",
+          "aliases": [
+            "カバネ最終防衛区域"
+          ],
+          "meaning": "カバネポイントなどに関係するボーナス前兆。",
+          "cue": "液晶の海門前兆ステージ、カウンター。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/41/"
+            }
+          ]
+        },
+        {
+          "name": "駿城ボーナス",
+          "aliases": [
+            "駿城"
+          ],
+          "meaning": "初当たりボーナスの一つ。ST当選を目指す。",
+          "cue": "液晶のボーナス名称と成否ジャッジ。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E9%A7%BF%E5%9F%8E%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9"
+            }
+          ]
+        },
+        {
+          "name": "エピソードボーナス",
+          "aliases": [
+            "EPボーナス"
+          ],
+          "meaning": "初当たりのボーナスの一つでSTへ進む契機。",
+          "cue": "エピソード名と終了後の移行先。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9"
+            }
+          ]
+        },
+        {
+          "name": "カバネリアタック",
+          "aliases": [],
+          "meaning": "ST中のボーナス当選時に進む、払い出し枚数決定の要素。",
+          "cue": "突入名称・獲得枚数。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "カバネリボーナス",
+          "aliases": [],
+          "meaning": "ST中のボーナス。消化後はSTへ進む。",
+          "cue": "残り枚数、逆押しカットイン。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/85/"
+            }
+          ]
+        },
+        {
+          "name": "黒血漿ポイント",
+          "aliases": [
+            "黒血漿",
+            "黒血漿メーター"
+          ],
+          "meaning": "黒煙りポイントとは別の内部・画面上の蓄積要素で、ST中のボーナスなどに関係する。",
+          "cue": "黒血漿メーターと獲得告知。黒煙りの演出とは区別。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/85/"
+            }
+          ]
+        },
+        {
+          "name": "海門回想",
+          "aliases": [],
+          "meaning": "景之STにつながる上位側の契機の一つ。",
+          "cue": "海門回想のタイトルと液晶の移行先。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "景之ST",
+          "aliases": [
+            "真・景之ST",
+            "裏・景之ST"
+          ],
+          "meaning": "通常STとは別の上位・特別なSTの名称。真・裏はさらに別の区分。",
+          "cue": "突入時タイトル画面。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "カバネリ高確",
+          "aliases": [
+            "高確ランプ"
+          ],
+          "meaning": "対応するチャンス目に関わるST中の状態・ランプ。",
+          "cue": "ST中の高確ランプの点灯。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "黒煙りポイント（穢れ）",
+          "aliases": [
+            "黒煙りポイント",
+            "黒煙ポイント",
+            "黒煙り",
+            "黒煙",
+            "穢れ"
+          ],
+          "meaning": "失敗など不利な契機で内部に蓄積されるポイント。黒煙り出現そのものは設定確定ではない。",
+          "cue": "画面の黒い煙、火の粉、右下発光を実機例と照合。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_kabaneri2/53/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "hokuto2",
@@ -3231,7 +4205,153 @@
             "meaning": "勝舞図柄（神拳BAR代用）が斜め・下段に揃う。"
           }
         ]
-      }
+      },
+      "glossary": [
+        {
+          "name": "あべし",
+          "aliases": [
+            "あべし数",
+            "あべしポイント",
+            "余剰あべし"
+          ],
+          "meaning": "通常時などに獲得する独自のポイント。実ゲーム数とは別に初当たりの規定値を管理。",
+          "cue": "液晶のあべし表示。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/41/"
+            }
+          ]
+        },
+        {
+          "name": "天破の刻",
+          "aliases": [
+            "天破"
+          ],
+          "meaning": "あべしを獲得する特化ゾーン。",
+          "cue": "液晶の獲得あべし・終了後の状態。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/49/"
+            }
+          ]
+        },
+        {
+          "name": "伝承モード",
+          "aliases": [],
+          "meaning": "天破の刻への移行に関係する内部状態。",
+          "cue": "天破終了後の状態・演出。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/41/"
+            }
+          ]
+        },
+        {
+          "name": "闘神演舞",
+          "aliases": [],
+          "meaning": "1セット30GのAT。勝舞魂を獲得して継続バトルに備える。",
+          "cue": "残りG数・勝舞魂。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "勝舞魂",
+          "aliases": [],
+          "meaning": "神拳勝舞の継続バトルで使用する機種固有の要素。勝舞揃いはリール停止形の一つ。",
+          "cue": "魂の個数・勝舞図柄の停止を区別。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "神拳勝舞",
+          "aliases": [],
+          "meaning": "勝舞魂を使ってATのセット継続を目指すバトル。",
+          "cue": "残り魂・相手・勝敗。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E7%A5%9E%E6%8B%B3%E5%8B%9D%E8%88%9E"
+            }
+          ]
+        },
+        {
+          "name": "拳王強襲",
+          "aliases": [
+            "特闘"
+          ],
+          "meaning": "AT中の勝舞魂獲得に関係する特化ゾーン。",
+          "cue": "ゾーン名・獲得した勝舞魂。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "闘神レベル",
+          "aliases": [
+            "ATレベル"
+          ],
+          "meaning": "勝舞魂獲得などの抽選に関係する内部のレベル。",
+          "cue": "演出や状態示唆。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "天撃",
+          "aliases": [],
+          "meaning": "上位ATの裏闘神演舞への突入をかけたCZ。",
+          "cue": "天撃のタイトルと成否。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E5%A4%A9%E6%92%83"
+            }
+          ]
+        },
+        {
+          "name": "裏闘神演舞",
+          "aliases": [],
+          "meaning": "闘神演舞の上位AT。",
+          "cue": "突入タイトル・液晶表示。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/#:~:text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC"
+            }
+          ]
+        },
+        {
+          "name": "宝玉ランプ",
+          "aliases": [
+            "宝玉"
+          ],
+          "meaning": "筐体の位置・色・点滅で状態やあべしなどを示唆するランプ。",
+          "cue": "発光した位置と色を画像と照合。",
+          "references": [
+            {
+              "label": "一撃：関連する解説",
+              "url": "https://1geki.jp/slot/l_hokuto_tensei2/53/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
