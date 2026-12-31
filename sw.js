@@ -1,4 +1,4 @@
-const CACHE="slot-quick-guide-v11",OFFLINE_IMAGES="slot-offline-images-v1";const ASSETS=["./","index.html","app.js?v=11","style.css?v=11","catalog.json","manifest.webmanifest","icon.svg"];
+const CACHE="slot-quick-guide-v12",OFFLINE_IMAGES="slot-offline-images-v1";const ASSETS=["./","index.html","app.js?v=12","style.css?v=12","catalog.json","manifest.webmanifest","icon.svg"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(a=>Promise.all(a.filter(k=>k.startsWith("slot-quick-guide-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 function allowedImage(raw){try{const u=new URL(raw);return u.protocol==="https:"&&u.hostname==="images.1geki.jp"&&u.pathname.startsWith("/machines/slot/")&&!u.username&&!u.password}catch{return false}}
