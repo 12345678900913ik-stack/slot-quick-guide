@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "machines": [
     {
       "id": "blue",
@@ -1136,7 +1136,7 @@
       "type": "A＋ART",
       "payout": "97.9〜110.8%（完全攻略時）",
       "source": "https://1geki.jp/slot/l_twinangel2/",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "cards": [
         {
           "cat": "天井・やめ時",
@@ -1361,6 +1361,78 @@
           ],
           "source": "https://1geki.jp/slot/l_twinangel2/85/",
           "sourceType": "article"
+        },
+        {
+          "cat": "打ち方",
+          "title": "変則押し・あおい打ち",
+          "body": "中リール青7を始点とする打ち方。青7が中段に止まっても当たりとは限らない。カバン中段なら左右の白7を目印にフォロー。準備区間は順押し・ナビを優先。",
+          "tags": [
+            "あおい打ち",
+            "葵打ち",
+            "青7",
+            "目押し",
+            "変則押し"
+          ],
+          "source": "https://1geki.jp/slot/l_twinangel2/2/#:~:text=%E3%81%82%E3%81%8A%E3%81%84%E6%89%93%E3%81%A1%E6%89%8B%E9%A0%86",
+          "sourceType": "section",
+          "terms": [
+            {
+              "name": "あおい打ち",
+              "meaning": "中リールの青7を目印にする変則押しの一種。",
+              "cue": "中段青7のときは左青7・右赤7、中段カバンなら左右白7を目印にカバン。青7中段停止はハズレでも起こる。エンジェルチャンス中は順押し、ナビは優先。",
+              "references": [
+                {
+                  "label": "一撃：あおい打ち手順",
+                  "url": "https://1geki.jp/slot/l_twinangel2/2/#:~:text=%E3%81%82%E3%81%8A%E3%81%84%E6%89%93%E3%81%A1%E6%89%8B%E9%A0%86"
+                }
+              ],
+              "images": [
+                {
+                  "label": "最初に中リール青7",
+                  "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata46.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_twinangel2/2/"
+                },
+                {
+                  "label": "青7中段停止時",
+                  "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata47.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_twinangel2/2/"
+                },
+                {
+                  "label": "カバン中段停止時",
+                  "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata56.png?f=webp",
+                  "source": "https://1geki.jp/slot/l_twinangel2/2/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cat": "設定示唆",
+          "title": "特定ボーナスと当選契機の確認",
+          "body": "同時当選のうち特定の組合せに設定差が公表された。成立役とボーナス種別の対応、設定別の数値を比較表で確認できる。入賞後のPUSHでVランプが点滅。",
+          "tags": [
+            "同時当選",
+            "特定ボーナス",
+            "Vランプ",
+            "PUSH",
+            "チェリー",
+            "弱チャンス目"
+          ],
+          "source": "https://1geki.jp/slot/l_twinangel2/43/#:~:text=%E6%88%90%E7%AB%8B%E5%BD%B9%E3%81%94%E3%81%A8%E3%81%AE%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9%E5%90%8C%E6%99%82%E5%BD%93%E9%81%B8%E7%A2%BA%E7%8E%87",
+          "sourceType": "section"
+        },
+        {
+          "cat": "演出・モード",
+          "title": "DOT-BIG",
+          "body": "マイスロレベル50以上で使える同色BBの告知モード。選択画面ではサブ液晶をタッチ。",
+          "tags": [
+            "DOT-BIG",
+            "リリカ",
+            "マイスロ",
+            "同色BB"
+          ],
+          "source": "https://1geki.jp/slot/l_twinangel2/63/#:~:text=DOT-BIG",
+          "sourceType": "section"
         }
       ],
       "sections": {
@@ -1413,6 +1485,10 @@
               {
                 "label": "一撃：打ち方・停止形",
                 "url": "https://1geki.jp/slot/l_twinangel2/2/"
+              },
+              {
+                "label": "一撃：あおい打ち手順（中青7）",
+                "url": "https://1geki.jp/slot/l_twinangel2/2/#:~:text=%E3%81%82%E3%81%8A%E3%81%84%E6%89%93%E3%81%A1%E6%89%8B%E9%A0%86"
               }
             ]
           },
@@ -1718,6 +1794,64 @@
               "url": "https://1geki.jp/slot/l_twinangel2/67/"
             }
           ]
+        },
+        {
+          "name": "あおい打ち",
+          "meaning": "中リールの青7を目印にする変則押しの一種。",
+          "cue": "中段青7のときは左青7・右赤7、中段カバンなら左右白7を目印にカバン。青7中段停止はハズレでも起こる。エンジェルチャンス中は順押し、ナビは優先。",
+          "references": [
+            {
+              "label": "一撃：あおい打ち手順",
+              "url": "https://1geki.jp/slot/l_twinangel2/2/#:~:text=%E3%81%82%E3%81%8A%E3%81%84%E6%89%93%E3%81%A1%E6%89%8B%E9%A0%86"
+            }
+          ],
+          "images": [
+            {
+              "label": "最初に中リール青7",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata46.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/2/"
+            },
+            {
+              "label": "青7中段停止時",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata47.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/2/"
+            },
+            {
+              "label": "カバン中段停止時",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_uchikata56.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/2/"
+            }
+          ],
+          "aliases": [
+            "葵打ち",
+            "アオイ打ち"
+          ]
+        },
+        {
+          "name": "DOT-BIG",
+          "aliases": [
+            "ドットBIG"
+          ],
+          "meaning": "レベル条件を満たしたマイスロで選択できる同色BBの完全告知タイプ。",
+          "cue": "告知モード選択時にサブ液晶をタッチ。リリカの演出例を確認。",
+          "references": [
+            {
+              "label": "一撃：DOT-BIG",
+              "url": "https://1geki.jp/slot/l_twinangel2/63/#:~:text=DOT-BIG"
+            }
+          ],
+          "images": [
+            {
+              "label": "DOT-BIGのリリカ演出（例1）",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou126.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/63/"
+            },
+            {
+              "label": "DOT-BIGのリリカ演出（例2）",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou127.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/63/"
+            }
+          ]
         }
       ],
       "signals": [
@@ -1872,6 +2006,55 @@
             "ストック"
           ],
           "images": []
+        },
+        {
+          "phase": "終了時",
+          "name": "ボーナス終了ボイス",
+          "timing": "ボーナス終了時にサブ液晶タッチ",
+          "appearance": "選択キャラごとに異なる音声",
+          "level": "設定・状態示唆",
+          "target": "設定の奇偶またはART残ストック",
+          "meaning": "音声は奇数／偶数設定の示唆、残ストック弱／強の4系統。モードとキャラによりセリフが違うので元記事の表で照合。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_twinangel2/0/#:~:text=%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9%E7%B5%82%E4%BA%86%E6%99%82%E3%81%AE%E3%82%B5%E3%83%96%E6%B6%B2%E6%99%B6%E3%83%9C%E3%82%A4%E3%82%B9",
+          "tags": [
+            "サブ液晶",
+            "ボイス",
+            "奇数",
+            "偶数",
+            "残ストック"
+          ],
+          "images": []
+        },
+        {
+          "phase": "ボーナス",
+          "name": "DOT-BIG リリカ演出",
+          "timing": "DOT-BIG選択中の同色BB",
+          "appearance": "ドット絵のリリカ演出",
+          "level": "告知・濃厚示唆",
+          "target": "ARTストック",
+          "meaning": "マイスロLv50以上で選べる完全告知モードの演出。リリカ出現はストック獲得の濃厚示唆。設定を示すものではない。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_twinangel2/63/#:~:text=DOT-BIG",
+          "tags": [
+            "DOT-BIG",
+            "リリカ",
+            "ドット",
+            "同色BB",
+            "ストック"
+          ],
+          "images": [
+            {
+              "label": "DOT-BIGのリリカ演出（例1）",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou126.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/63/"
+            },
+            {
+              "label": "DOT-BIGのリリカ演出（例2）",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou127.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/63/"
+            }
+          ]
         }
       ],
       "controls": [
@@ -1880,13 +2063,18 @@
           "name": "当選契機役を確認",
           "timing": "ボーナス入賞直後",
           "action": "PUSHボタンを押す",
-          "result": "契機となった役の表示を確認できる。",
-          "source": "https://1geki.jp/slot/l_twinangel2/61/",
+          "result": "筐体上部Vランプの点滅色で契機役を確認。白＝単独、青＝リプレイ、黄＝ベル、緑＝カバン、赤＝チェリー、ピンク＝弱チャンス目、紫＝チャンス目、虹＝白7揃い。",
+          "source": "https://1geki.jp/slot/l_twinangel2/43/#:~:text=%E5%A5%91%E6%A9%9F%E5%BD%B9%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
           "images": [
             {
               "label": "ボーナス入賞後の契機役確認",
               "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou18.png?f=webp",
               "source": "https://1geki.jp/slot/l_twinangel2/61/"
+            },
+            {
+              "label": "ボーナス契機チェック用ランプ",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou125.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/0/"
             }
           ],
           "type": "裏ボタン"
@@ -1899,6 +2087,37 @@
           "result": "ツイン2／BREAKを切替。演出法則を混同しない。",
           "source": "https://1geki.jp/slot/l_twinangel2/47/",
           "images": [],
+          "type": "確認操作"
+        },
+        {
+          "phase": "終了時",
+          "name": "ボーナス終了時のサブ液晶タッチ",
+          "timing": "ボーナス終了時",
+          "action": "サブ液晶をタッチ",
+          "result": "選択中のキャラに応じたボイスで、奇数・偶数設定またはART残ストックの示唆（弱・強）を確認。キャラ別セリフ表は一撃へ。",
+          "source": "https://1geki.jp/slot/l_twinangel2/0/#:~:text=%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9%E7%B5%82%E4%BA%86%E6%99%82%E3%81%AE%E3%82%B5%E3%83%96%E6%B6%B2%E6%99%B6%E3%83%9C%E3%82%A4%E3%82%B9",
+          "images": [],
+          "type": "裏ボタン"
+        },
+        {
+          "phase": "ボーナス",
+          "name": "DOT-BIGの選択",
+          "timing": "マイスロLv50以上、同色BBの告知モード選択画面",
+          "action": "サブ液晶をタッチ",
+          "result": "DOT-BIGを選択できる。リリカ演出はストックの濃厚示唆。",
+          "source": "https://1geki.jp/slot/l_twinangel2/63/#:~:text=DOT-BIG",
+          "images": [
+            {
+              "label": "DOT-BIGのリリカ演出（例1）",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou126.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/63/"
+            },
+            {
+              "label": "DOT-BIGのリリカ演出（例2）",
+              "url": "https://images.1geki.jp/machines/slot/l_twinangel2/l_twinangel2_ekishou127.png?f=webp",
+              "source": "https://1geki.jp/slot/l_twinangel2/63/"
+            }
+          ],
           "type": "確認操作"
         }
       ],
@@ -2200,6 +2419,110 @@
           "source": "https://1geki.jp/slot/l_twinangel2/0/#:~:text=%E3%83%AD%E3%83%AA%E3%83%AD%E3%83%AABIG%E3%83%BB%E8%B6%85MB%E3%81%AE%E6%98%87%E6%A0%BC%E7%8E%87",
           "article": "https://1geki.jp/slot/l_twinangel2/0/",
           "heading": "ロリロリBIG・超MBの昇格率"
+        },
+        {
+          "name": "特定ボーナスの同時当選（契機役別）",
+          "group": "初当たり",
+          "columns": [
+            "弱チャンス目",
+            "カバン",
+            "チェリー",
+            "ベル"
+          ],
+          "rows": [
+            [
+              "1/819.2",
+              "1/4096.0",
+              "1/668.7",
+              "1/8192.0"
+            ],
+            [
+              "1/789.6",
+              "1/3855.1",
+              "1/648.9",
+              "1/6553.6"
+            ],
+            [
+              "1/762.0",
+              "1/3640.9",
+              "1/630.2",
+              "1/5461.3"
+            ],
+            [
+              "1/612.5",
+              "1/3449.3",
+              "1/524.3",
+              "1/4681.1"
+            ],
+            [
+              "1/595.8",
+              "1/3276.8",
+              "1/512.0",
+              "1/4096.0"
+            ],
+            [
+              "1/580.0",
+              "1/3120.8",
+              "1/500.3",
+              "1/3640.9"
+            ]
+          ],
+          "condition": "特定のボーナスと小役が同じゲームで成立する実質確率。小役成立時の条件付き当選率とは異なる。対象の組合せは元記事を参照。",
+          "source": "https://1geki.jp/slot/l_twinangel2/43/#:~:text=%E7%89%B9%E5%AE%9A%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9%E3%81%AE%E5%90%8C%E6%99%82%E5%BD%93%E9%81%B8%E7%A2%BA%E7%8E%87",
+          "article": "https://1geki.jp/slot/l_twinangel2/43/",
+          "heading": "特定ボーナスの同時当選確率"
+        },
+        {
+          "name": "単独・その他の同時当選（全設定共通）",
+          "group": "初当たり",
+          "columns": [
+            "単独",
+            "リプレイ",
+            "チャンス目",
+            "下段白7揃い"
+          ],
+          "rows": [
+            [
+              "1/8192.0",
+              "1/5461.3",
+              "1/431.2",
+              "1/5461.3"
+            ],
+            [
+              "1/8192.0",
+              "1/5461.3",
+              "1/431.2",
+              "1/5461.3"
+            ],
+            [
+              "1/8192.0",
+              "1/5461.3",
+              "1/431.2",
+              "1/5461.3"
+            ],
+            [
+              "1/8192.0",
+              "1/5461.3",
+              "1/431.2",
+              "1/5461.3"
+            ],
+            [
+              "1/8192.0",
+              "1/5461.3",
+              "1/431.2",
+              "1/5461.3"
+            ],
+            [
+              "1/8192.0",
+              "1/5461.3",
+              "1/431.2",
+              "1/5461.3"
+            ]
+          ],
+          "condition": "設定による差は公表表上なし。弱チャンス目とチャンス目を区別。",
+          "source": "https://1geki.jp/slot/l_twinangel2/43/#:~:text=%E5%85%A8%E8%A8%AD%E5%AE%9A%E5%85%B1%E9%80%9A%E3%81%AE%E5%90%8C%E6%99%82%E5%BD%93%E9%81%B8%E3%83%BB%E5%8D%98%E7%8B%AC%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9",
+          "article": "https://1geki.jp/slot/l_twinangel2/43/",
+          "heading": "全設定共通の同時当選・単独ボーナス"
         }
       ],
       "settingNote": "終了画面やトロフィーの示唆は別の設定示唆メニューで確認できます。トロフィー出現率の表は記事の記載に矛盾があるため未採用。"
