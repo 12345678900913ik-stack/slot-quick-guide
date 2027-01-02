@@ -6965,7 +6965,7 @@
       "type": "ST",
       "payout": "97.5〜114.9%",
       "source": "https://1geki.jp/slot/l_kabaneri2/",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "cards": [
         {
           "cat": "設定示唆",
@@ -7809,14 +7809,14 @@
         },
         {
           "phase": "前兆",
-          "name": "蝶の飛翔",
+          "name": "蝶の飛翔（海門前兆）",
           "timing": "海門前兆中",
           "appearance": "青い蝶が停止／赤い蝶が出現または通過",
           "level": "期待度アップ／濃厚示唆",
           "target": "本前兆・EPボーナス",
-          "meaning": "青停止は本前兆期待度大幅アップ。赤はEP期待度も上がり、赤蝶通過はEPボーナス濃厚示唆。CZ前兆とは法則が異なる。",
+          "meaning": "青い蝶が止まると本前兆の期待が高まる。赤い蝶はEPボーナスにも期待でき、止まらず通過する場合はEPボーナス濃厚示唆。CZ前兆の法則とは別。",
           "probability": "",
-          "source": "https://1geki.jp/slot/l_kabaneri2/55/",
+          "source": "https://1geki.jp/slot/l_kabaneri2/55/#dynamic_header_24",
           "tags": [
             "赤",
             "青",
@@ -7826,7 +7826,31 @@
             {
               "label": "蝶の飛翔（青・赤）",
               "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou164.png?f=webp",
-              "source": "https://1geki.jp/slot/l_kabaneri2/55/"
+              "source": "https://1geki.jp/slot/l_kabaneri2/55/#dynamic_header_24"
+            }
+          ]
+        },
+        {
+          "phase": "前兆",
+          "name": "蝶の飛翔（CZ前兆）",
+          "timing": "CZ前兆中（無名CZ・生駒CZなどの突入前）",
+          "appearance": "青・赤の蝶が対応ランプへ飛ぶ。停止位置を確認。",
+          "level": "期待度アップ",
+          "target": "CZ本前兆・銅藍CZ",
+          "meaning": "対応するランプで止まればCZ本前兆の期待が高まる。無名CZ前兆で生駒ランプに向かうと銅藍CZの期待度が上がる。海門前兆時の色の法則とは別。",
+          "probability": "",
+          "source": "https://1geki.jp/slot/l_kabaneri2/55/#dynamic_header_35",
+          "tags": [
+            "赤",
+            "青",
+            "蝶",
+            "ランプ"
+          ],
+          "images": [
+            {
+              "label": "蝶の飛翔（青・赤）",
+              "url": "https://images.1geki.jp/machines/slot/l_kabaneri2/l_kabaneri2_ekishou164.png?f=webp",
+              "source": "https://1geki.jp/slot/l_kabaneri2/55/#dynamic_header_35"
             }
           ]
         },
